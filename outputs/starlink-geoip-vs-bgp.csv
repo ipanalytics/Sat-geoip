@@ -11478,6 +11478,7 @@ prefix,geoip_country,geoip_region,geoip_city,in_pops_csv,pop_code,bgp_announced,
 2605:59c7:f007::/48,,,,false,,false,14593,bgp_only
 2605:59c7:f009::/48,US,US-TX,Starbase,false,,false,,planned_not_announced
 2605:59c7:f00a::/48,CA,CA-QC,Kuujjuaq,false,,true,14593,announced
+2605:59c7:f014::/48,,,,false,,false,14593,bgp_only
 2605:59c7:f015::/48,,,,false,,false,45700,bgp_only
 2605:59c7:f017::/48,,,,false,,false,45700,bgp_only
 2605:59c7:f018::/48,US,US-CA,Vandenburg,false,,true,14593,announced
