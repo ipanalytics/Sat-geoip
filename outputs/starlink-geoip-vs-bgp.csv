@@ -3451,7 +3451,7 @@ prefix,geoip_country,geoip_region,geoip_city,in_pops_csv,pop_code,bgp_announced,
 179.65.205.0/24,ID,ID-JI,Surabaya,true,srbaidn2,true,45700,announced
 179.65.206.0/23,,,,false,,false,45700,bgp_only
 179.65.206.0/24,ID,ID-JI,Surabaya,true,srbaidn2,false,,planned_not_announced
-179.65.207.0/24,ID,ID-JI,Surabaya,true,srbaidn2,true,45700,announced
+179.65.207.0/24,ID,ID-JI,Surabaya,true,srbaidn2,false,,planned_not_announced
 179.65.208.0/23,,,,false,,false,45700,bgp_only
 179.65.208.0/24,ID,ID-KR,Batam,true,btmmidn1,false,,planned_not_announced
 179.65.209.0/24,ID,ID-KR,Batam,true,btmmidn1,false,,planned_not_announced
@@ -3721,7 +3721,7 @@ prefix,geoip_country,geoip_region,geoip_city,in_pops_csv,pop_code,bgp_announced,
 202.65.227.0/24,ID,ID-JK,Jakarta,true,jtnaidn2,false,,planned_not_announced
 202.65.228.0/23,,,,false,,false,45700,bgp_only
 202.65.228.0/24,ID,ID-JI,Surabaya,true,srbaidn2,false,,planned_not_announced
-202.65.229.0/24,ID,ID-JI,Surabaya,true,srbaidn2,true,45700,announced
+202.65.229.0/24,ID,ID-JI,Surabaya,true,srbaidn2,false,,planned_not_announced
 202.65.230.0/23,,,,false,,false,45700,bgp_only
 202.65.230.0/24,ID,ID-JI,Surabaya,true,srbaidn2,false,,planned_not_announced
 202.65.231.0/24,ID,ID-JI,Surabaya,true,srbaidn2,true,45700,announced
@@ -11789,6 +11789,7 @@ prefix,geoip_country,geoip_region,geoip_city,in_pops_csv,pop_code,bgp_announced,
 2605:59ca:8700::/40,SZ,SZ-HH,Mbabane,true,jhngzaf1,true,14593,announced
 2605:59ca:8800::/40,LS,LS-A,Maseru,true,jhngzaf1,true,14593,announced
 2605:59ca:8900::/40,MW,MW-LI,Lilongwe,true,jhngzaf1,true,14593,announced
+2605:59ca:8900::/41,,,,false,,false,14593,bgp_only
 2605:59ca:8980::/41,,,,false,,false,14593,bgp_only
 2605:59ca:8a00::/40,US,US-WA,Seattle,false,,true,14593,announced
 2605:59ca:8b00::/40,MQ,,Fort-de-France,true,mmmiflx1,true,14593,announced

@@ -1,2 +1,5 @@
 prefix,change_type,changed_at,operator,previous_operator,bgp_state,previous_bgp_state,origin_asn,previous_origin_asn,pop_code,previous_pop_code,geoip_country,previous_geoip_country,geoip_region,previous_geoip_region,geoip_city,previous_geoip_city
-2605:59c7:f014::/48,new,2026-11-29T11:55:18Z,starlink,,bgp_only,,14593,,,,,,,,,
+179.65.207.0/24,changed,2026-11-30T13:37:03Z,starlink,starlink,planned_not_announced,announced,,45700,srbaidn2,srbaidn2,ID,ID,ID-JI,ID-JI,Surabaya,Surabaya
+202.65.229.0/24,changed,2026-11-30T13:37:03Z,starlink,starlink,planned_not_announced,announced,,45700,srbaidn2,srbaidn2,ID,ID,ID-JI,ID-JI,Surabaya,Surabaya
+157.211.88.0/22,new,2026-11-30T13:37:03Z,nbn_sky_muster,,bgp_only,,4764,,,,,,,,,
+2605:59ca:8900::/41,new,2026-11-30T13:37:03Z,starlink,,bgp_only,,14593,,,,,,,,,
