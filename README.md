@@ -65,10 +65,10 @@ The resolver applies fixed precedence rules:
 <!-- SAT_GEOIP_STATS_START -->
 | Dataset metric | Count |
 |---|---:|
-| Prefixes | 24936 |
-| Announced prefixes | 11657 |
-| GeoFeed-only prefixes | 13279 |
-| BGP-only prefixes | 10515 |
+| Prefixes | 19461 |
+| Announced prefixes | 6085 |
+| GeoFeed-only prefixes | 13376 |
+| BGP-only prefixes | 5040 |
 | Prefixes with PoP assignment | 4161 |
 | Ground station claims | 0 |
 
@@ -83,7 +83,7 @@ The resolver applies fixed precedence rules:
 | `carnival` | 1 |
 | `castor_marine` | 6 |
 | `china_satcom` | 77 |
-| `esa` | 81 |
+| `esa` | 80 |
 | `eutelsat_skylogic` | 273 |
 | `gazprom_space_systems` | 54 |
 | `gilat_telecom` | 232 |
@@ -116,31 +116,24 @@ The resolver applies fixed precedence rules:
 | `sky_perfect_jsat` | 6 |
 | `spacex_infrastructure` | 1 |
 | `speedcast` | 113 |
-| `starlink` | 16150 |
+| `starlink` | 16151 |
 | `swarm` | 1 |
 | `tampnet` | 6 |
-| `telesat` | 44 |
-| `telespazio` | 13 |
-| `thales_avionics` | 1 |
-| `thuraya` | 10 |
-| `turksat` | 981 |
-| `usap` | 19 |
-| `viasat` | 5062 |
-| `yahsat` | 89 |
+| `telesat` | 36 |
+| `viasat` | 708 |
 
 ### Orbit Classes
 
 | Name | Count |
 |---|---:|
 | `deep_space` | 15 |
-| `geo` | 2733 |
-| `geo_mss` | 29 |
-| `geo_or_hybrid_satellite` | 5437 |
+| `geo` | 1650 |
+| `geo_or_hybrid_satellite` | 1075 |
 | `geo_or_multi_orbit` | 94 |
 | `hybrid_satellite_offshore` | 6 |
-| `leo` | 16189 |
+| `leo` | 16190 |
 | `meo` | 21 |
-| `mixed_satellite` | 412 |
+| `mixed_satellite` | 410 |
 <!-- SAT_GEOIP_STATS_END -->
 
 The checked-in `outputs/` directory is generated from live public feeds. The example evidence fixture remains in the repository to exercise acceptance cases and deterministic tests.
