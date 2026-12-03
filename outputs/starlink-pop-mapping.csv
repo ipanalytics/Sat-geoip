@@ -1776,6 +1776,8 @@ prefix,pop_code,pop_iata,source
 179.238.188.0/24,mmmiflx1,mia,starlink_pops_csv
 179.238.189.0/24,mmmiflx1,mia,starlink_pops_csv
 179.238.19.0/24,frtabra1,for,starlink_pops_csv
+179.238.190.0/24,limaper1,lim,starlink_pops_csv
+179.238.191.0/24,limaper1,lim,starlink_pops_csv
 179.238.2.0/24,bgtacol1,bog,starlink_pops_csv
 179.238.20.0/24,splobra1,gru,starlink_pops_csv
 179.238.21.0/24,splobra1,gru,starlink_pops_csv
@@ -2718,13 +2720,13 @@ prefix,pop_code,pop_iata,source
 2605:59c0:b300::/40,atlagax1,atl,starlink_pops_csv
 2605:59c0:b400::/40,sttlwax1,sea,starlink_pops_csv
 2605:59c0:b500::/40,sttlwax1,sea,starlink_pops_csv
-2605:59c0:b600::/40,mmmiflx1,mia,starlink_pops_csv
-2605:59c0:b700::/40,mmmiflx1,mia,starlink_pops_csv
+2605:59c0:b600::/40,snjnprx1,sju,starlink_pops_csv
+2605:59c0:b700::/40,snjnprx1,sju,starlink_pops_csv
 2605:59c0:b800::/38,snjnprx1,sju,starlink_pops_csv
-2605:59c0:bc00::/40,mmmiflx1,mia,starlink_pops_csv
-2605:59c0:bd00::/40,mmmiflx1,mia,starlink_pops_csv
-2605:59c0:be00::/40,mmmiflx1,mia,starlink_pops_csv
-2605:59c0:bf00::/40,mmmiflx1,mia,starlink_pops_csv
+2605:59c0:bc00::/40,snjnprx1,sju,starlink_pops_csv
+2605:59c0:bd00::/40,snjnprx1,sju,starlink_pops_csv
+2605:59c0:be00::/40,snjnprx1,sju,starlink_pops_csv
+2605:59c0:bf00::/40,snjnprx1,sju,starlink_pops_csv
 2605:59c0:c00::/40,chcoilx1,ord,starlink_pops_csv
 2605:59c0:d00::/40,ashnvax2,iad,starlink_pops_csv
 2605:59c0:e00::/40,lgosnga1,los,starlink_pops_csv
@@ -3840,8 +3842,6 @@ prefix,pop_code,pop_iata,source
 9.246.171.0/24,lndngbr1,lhr,starlink_pops_csv
 9.246.172.0/24,dohaqat1,doh,starlink_pops_csv
 9.246.173.0/24,dohaqat1,doh,starlink_pops_csv
-9.246.174.0/24,mlnnita1,mxp,starlink_pops_csv
-9.246.175.0/24,mlnnita1,mxp,starlink_pops_csv
 9.246.176.0/24,sfiabgr1,sof,starlink_pops_csv
 9.246.177.0/24,sfiabgr1,sof,starlink_pops_csv
 9.246.178.0/24,dohaqat1,doh,starlink_pops_csv
@@ -3878,6 +3878,8 @@ prefix,pop_code,pop_iata,source
 9.246.205.0/24,sfiabgr1,sof,starlink_pops_csv
 9.246.206.0/24,sfiabgr1,sof,starlink_pops_csv
 9.246.207.0/24,sfiabgr1,sof,starlink_pops_csv
+9.246.208.0/24,nrbiken1,nbo,starlink_pops_csv
+9.246.209.0/24,nrbiken1,nbo,starlink_pops_csv
 9.246.21.0/24,mdrdesp1,mad,starlink_pops_csv
 9.246.22.0/24,sfiabgr1,sof,starlink_pops_csv
 9.246.23.0/24,sfiabgr1,sof,starlink_pops_csv

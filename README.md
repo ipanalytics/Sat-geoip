@@ -65,11 +65,11 @@ The resolver applies fixed precedence rules:
 <!-- SAT_GEOIP_STATS_START -->
 | Dataset metric | Count |
 |---|---:|
-| Prefixes | 19461 |
-| Announced prefixes | 6085 |
-| GeoFeed-only prefixes | 13376 |
-| BGP-only prefixes | 5040 |
-| Prefixes with PoP assignment | 4161 |
+| Prefixes | 24930 |
+| Announced prefixes | 11647 |
+| GeoFeed-only prefixes | 13283 |
+| BGP-only prefixes | 10504 |
+| Prefixes with PoP assignment | 4163 |
 | Ground station claims | 0 |
 
 ### Operators
@@ -77,7 +77,7 @@ The resolver applies fixed precedence rules:
 | Name | Count |
 |---|---:|
 | `anuvu` | 74 |
-| `avanti` | 23 |
+| `avanti` | 22 |
 | `bentley_walker` | 28 |
 | `caprock` | 3 |
 | `carnival` | 1 |
@@ -116,24 +116,31 @@ The resolver applies fixed precedence rules:
 | `sky_perfect_jsat` | 6 |
 | `spacex_infrastructure` | 1 |
 | `speedcast` | 113 |
-| `starlink` | 16151 |
+| `starlink` | 16158 |
 | `swarm` | 1 |
 | `tampnet` | 6 |
-| `telesat` | 36 |
-| `viasat` | 708 |
+| `telesat` | 44 |
+| `telespazio` | 13 |
+| `thales_avionics` | 1 |
+| `thuraya` | 10 |
+| `turksat` | 983 |
+| `usap` | 19 |
+| `viasat` | 5049 |
+| `yahsat` | 88 |
 
 ### Orbit Classes
 
 | Name | Count |
 |---|---:|
 | `deep_space` | 15 |
-| `geo` | 1650 |
-| `geo_or_hybrid_satellite` | 1075 |
+| `geo` | 2733 |
+| `geo_mss` | 29 |
+| `geo_or_hybrid_satellite` | 5424 |
 | `geo_or_multi_orbit` | 94 |
 | `hybrid_satellite_offshore` | 6 |
-| `leo` | 16190 |
+| `leo` | 16197 |
 | `meo` | 21 |
-| `mixed_satellite` | 410 |
+| `mixed_satellite` | 411 |
 <!-- SAT_GEOIP_STATS_END -->
 
 The checked-in `outputs/` directory is generated from live public feeds. The example evidence fixture remains in the repository to exercise acceptance cases and deterministic tests.

@@ -4,12 +4,12 @@ Generated artifacts for the current sat-geoip dataset build.
 
 | Metric | Count |
 |---|---:|
-| Prefixes | 19461 |
-| Announced prefixes | 6085 |
-| GeoFeed-only prefixes | 13376 |
-| BGP-only prefixes | 5040 |
-| Prefixes with PoP assignment | 4161 |
-| Active user claims | 6085 |
+| Prefixes | 24930 |
+| Announced prefixes | 11647 |
+| GeoFeed-only prefixes | 13283 |
+| BGP-only prefixes | 10504 |
+| Prefixes with PoP assignment | 4163 |
+| Active user claims | 11647 |
 | Ground station claims | 0 |
 
 ## Operators
@@ -17,7 +17,7 @@ Generated artifacts for the current sat-geoip dataset build.
 | Name | Count |
 |---|---:|
 | `anuvu` | 74 |
-| `avanti` | 23 |
+| `avanti` | 22 |
 | `bentley_walker` | 28 |
 | `caprock` | 3 |
 | `carnival` | 1 |
@@ -56,11 +56,17 @@ Generated artifacts for the current sat-geoip dataset build.
 | `sky_perfect_jsat` | 6 |
 | `spacex_infrastructure` | 1 |
 | `speedcast` | 113 |
-| `starlink` | 16151 |
+| `starlink` | 16158 |
 | `swarm` | 1 |
 | `tampnet` | 6 |
-| `telesat` | 36 |
-| `viasat` | 708 |
+| `telesat` | 44 |
+| `telespazio` | 13 |
+| `thales_avionics` | 1 |
+| `thuraya` | 10 |
+| `turksat` | 983 |
+| `usap` | 19 |
+| `viasat` | 5049 |
+| `yahsat` | 88 |
 
 
 ## Orbit Classes
@@ -68,28 +74,29 @@ Generated artifacts for the current sat-geoip dataset build.
 | Name | Count |
 |---|---:|
 | `deep_space` | 15 |
-| `geo` | 1650 |
-| `geo_or_hybrid_satellite` | 1075 |
+| `geo` | 2733 |
+| `geo_mss` | 29 |
+| `geo_or_hybrid_satellite` | 5424 |
 | `geo_or_multi_orbit` | 94 |
 | `hybrid_satellite_offshore` | 6 |
-| `leo` | 16190 |
+| `leo` | 16197 |
 | `meo` | 21 |
-| `mixed_satellite` | 410 |
+| `mixed_satellite` | 411 |
 
 
 ## Quality Flags
 
 | Name | Count |
 |---|---:|
-| `bgp_announced` | 6085 |
-| `bgp_not_announced` | 13376 |
+| `bgp_announced` | 11647 |
+| `bgp_not_announced` | 13283 |
 | `geoip_invalid_country_city_pair` | 103 |
-| `geoip_valid` | 14421 |
-| `origin_asn_expected` | 6085 |
-| `pop_missing` | 10260 |
-| `pop_present` | 4161 |
-| `prefix_only_in_bgp` | 5040 |
-| `prefix_only_in_geofeed` | 13376 |
-| `ptr_missing` | 4161 |
+| `geoip_valid` | 14426 |
+| `origin_asn_expected` | 11647 |
+| `pop_missing` | 10263 |
+| `pop_present` | 4163 |
+| `prefix_only_in_bgp` | 10504 |
+| `prefix_only_in_geofeed` | 13283 |
+| `ptr_missing` | 4163 |
 
 

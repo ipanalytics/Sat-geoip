@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-01T21:03:17Z",
+  "generated_at": "2026-12-03T02:13:17Z",
   "stats": {
-    "total_prefixes": 19461,
-    "announced_prefixes": 6085,
-    "geofeed_only_prefixes": 13376,
-    "bgp_only_prefixes": 5040,
-    "prefixes_with_pop": 4161,
+    "total_prefixes": 24930,
+    "announced_prefixes": 11647,
+    "geofeed_only_prefixes": 13283,
+    "bgp_only_prefixes": 10504,
+    "prefixes_with_pop": 4163,
     "operators": {
       "anuvu": 74,
-      "avanti": 23,
+      "avanti": 22,
       "bentley_walker": 28,
       "caprock": 3,
       "carnival": 1,
@@ -47,36 +47,43 @@
       "sky_perfect_jsat": 6,
       "spacex_infrastructure": 1,
       "speedcast": 113,
-      "starlink": 16151,
+      "starlink": 16158,
       "swarm": 1,
       "tampnet": 6,
-      "telesat": 36,
-      "viasat": 708
+      "telesat": 44,
+      "telespazio": 13,
+      "thales_avionics": 1,
+      "thuraya": 10,
+      "turksat": 983,
+      "usap": 19,
+      "viasat": 5049,
+      "yahsat": 88
     },
     "orbit_classes": {
       "deep_space": 15,
-      "geo": 1650,
-      "geo_or_hybrid_satellite": 1075,
+      "geo": 2733,
+      "geo_mss": 29,
+      "geo_or_hybrid_satellite": 5424,
       "geo_or_multi_orbit": 94,
       "hybrid_satellite_offshore": 6,
-      "leo": 16190,
+      "leo": 16197,
       "meo": 21,
-      "mixed_satellite": 410
+      "mixed_satellite": 411
     },
     "quality_flags": {
-      "bgp_announced": 6085,
-      "bgp_not_announced": 13376,
+      "bgp_announced": 11647,
+      "bgp_not_announced": 13283,
       "geoip_invalid_country_city_pair": 103,
-      "geoip_valid": 14421,
-      "origin_asn_expected": 6085,
-      "pop_missing": 10260,
-      "pop_present": 4161,
-      "prefix_only_in_bgp": 5040,
-      "prefix_only_in_geofeed": 13376,
-      "ptr_missing": 4161
+      "geoip_valid": 14426,
+      "origin_asn_expected": 11647,
+      "pop_missing": 10263,
+      "pop_present": 4163,
+      "prefix_only_in_bgp": 10504,
+      "prefix_only_in_geofeed": 13283,
+      "ptr_missing": 4163
     },
     "ground_station_claims": 0,
-    "active_user_claims": 6085
+    "active_user_claims": 11647
   },
   "countries": [
     {
@@ -84,7 +91,7 @@
       "lat": 38.3403,
       "lon": -90.4952,
       "prefixes": 5846,
-      "announced": 260,
+      "announced": 264,
       "operators": {
         "starlink": 5818,
         "viasat": 28
@@ -95,7 +102,7 @@
       "lat": 48.1921,
       "lon": -90.535,
       "prefixes": 704,
-      "announced": 48,
+      "announced": 49,
       "operators": {
         "starlink": 693,
         "viasat": 11
@@ -117,7 +124,7 @@
       "lat": 50.6545,
       "lon": 10.1856,
       "prefixes": 452,
-      "announced": 8,
+      "announced": 9,
       "operators": {
         "starlink": 424,
         "viasat": 28
@@ -138,7 +145,7 @@
       "lat": 46.9882,
       "lon": 2.4937,
       "prefixes": 378,
-      "announced": 8,
+      "announced": 46,
       "operators": {
         "starlink": 289,
         "viasat": 89
@@ -149,7 +156,7 @@
       "lat": -32.2804,
       "lon": 144.1281,
       "prefixes": 324,
-      "announced": 39,
+      "announced": 42,
       "operators": {
         "starlink": 307,
         "viasat": 17
@@ -160,7 +167,7 @@
       "lat": 20.1913,
       "lon": -99.2544,
       "prefixes": 298,
-      "announced": 14,
+      "announced": 19,
       "operators": {
         "starlink": 284,
         "viasat": 14
@@ -171,7 +178,7 @@
       "lat": 52.8462,
       "lon": -1.8421,
       "prefixes": 278,
-      "announced": 8,
+      "announced": 16,
       "operators": {
         "starlink": 228,
         "viasat": 50
@@ -203,7 +210,7 @@
       "lat": 43.4412,
       "lon": 11.5686,
       "prefixes": 222,
-      "announced": 6,
+      "announced": 22,
       "operators": {
         "starlink": 103,
         "viasat": 119
@@ -211,10 +218,10 @@
     },
     {
       "country": "ES",
-      "lat": 40.5432,
-      "lon": -3.2305,
+      "lat": 40.5434,
+      "lon": -3.2297,
       "prefixes": 190,
-      "announced": 6,
+      "announced": 16,
       "operators": {
         "starlink": 126,
         "viasat": 64
@@ -245,7 +252,7 @@
       "lat": 58.9676,
       "lon": 15.3696,
       "prefixes": 146,
-      "announced": 3,
+      "announced": 4,
       "operators": {
         "starlink": 143,
         "viasat": 3
@@ -253,8 +260,8 @@
     },
     {
       "country": "ID",
-      "lat": -3.8134,
-      "lon": 112.5928,
+      "lat": -3.8182,
+      "lon": 112.578,
       "prefixes": 126,
       "announced": 10,
       "operators": {
@@ -265,10 +272,10 @@
       "country": "CL",
       "lat": -35.2682,
       "lon": -71.8187,
-      "prefixes": 114,
+      "prefixes": 116,
       "announced": 17,
       "operators": {
-        "starlink": 105,
+        "starlink": 107,
         "viasat": 9
       }
     },
@@ -369,25 +376,25 @@
       }
     },
     {
+      "country": "KR",
+      "lat": 36.1012,
+      "lon": 127.4353,
+      "prefixes": 61,
+      "announced": 3,
+      "operators": {
+        "starlink": 58,
+        "viasat": 3
+      }
+    },
+    {
       "country": "GR",
       "lat": 38.8247,
       "lon": 23.1928,
       "prefixes": 61,
-      "announced": 8,
+      "announced": 10,
       "operators": {
         "starlink": 41,
         "viasat": 20
-      }
-    },
-    {
-      "country": "KR",
-      "lat": 36.1012,
-      "lon": 127.4353,
-      "prefixes": 58,
-      "announced": 2,
-      "operators": {
-        "starlink": 55,
-        "viasat": 3
       }
     },
     {
@@ -405,7 +412,7 @@
       "lat": 53.2007,
       "lon": -7.3796,
       "prefixes": 47,
-      "announced": 2,
+      "announced": 3,
       "operators": {
         "starlink": 22,
         "viasat": 25
@@ -464,13 +471,13 @@
       }
     },
     {
-      "country": "SD",
-      "lat": 14.3771,
-      "lon": 31.4513,
-      "prefixes": 36,
-      "announced": 21,
+      "country": "YE",
+      "lat": 14.8994,
+      "lon": 45.1242,
+      "prefixes": 37,
+      "announced": 12,
       "operators": {
-        "starlink": 36
+        "starlink": 37
       }
     },
     {
@@ -482,6 +489,16 @@
       "operators": {
         "starlink": 32,
         "viasat": 4
+      }
+    },
+    {
+      "country": "SD",
+      "lat": 14.3771,
+      "lon": 31.4513,
+      "prefixes": 36,
+      "announced": 21,
+      "operators": {
+        "starlink": 36
       }
     },
     {
@@ -517,21 +534,11 @@
       }
     },
     {
-      "country": "YE",
-      "lat": 14.8994,
-      "lon": 45.1242,
-      "prefixes": 35,
-      "announced": 12,
-      "operators": {
-        "starlink": 35
-      }
-    },
-    {
       "country": "MA",
       "lat": 32.8499,
       "lon": -6.371,
       "prefixes": 34,
-      "announced": 3,
+      "announced": 6,
       "operators": {
         "starlink": 22,
         "viasat": 12
@@ -581,16 +588,6 @@
       }
     },
     {
-      "country": "ZA",
-      "lat": -28.6046,
-      "lon": 27.238,
-      "prefixes": 29,
-      "announced": 1,
-      "operators": {
-        "starlink": 29
-      }
-    },
-    {
       "country": "AZ",
       "lat": 40.3558,
       "lon": 47.7041,
@@ -602,13 +599,13 @@
       }
     },
     {
-      "country": "QA",
-      "lat": 25.3873,
-      "lon": 51.4263,
-      "prefixes": 28,
-      "announced": 7,
+      "country": "ZA",
+      "lat": -28.6046,
+      "lon": 27.238,
+      "prefixes": 29,
+      "announced": 1,
       "operators": {
-        "starlink": 28
+        "starlink": 29
       }
     },
     {
@@ -622,11 +619,21 @@
       }
     },
     {
+      "country": "QA",
+      "lat": 25.3873,
+      "lon": 51.4263,
+      "prefixes": 28,
+      "announced": 7,
+      "operators": {
+        "starlink": 28
+      }
+    },
+    {
       "country": "HU",
       "lat": 47.3244,
       "lon": 19.5251,
       "prefixes": 27,
-      "announced": 5,
+      "announced": 6,
       "operators": {
         "starlink": 24,
         "viasat": 3
@@ -654,17 +661,6 @@
       }
     },
     {
-      "country": "HR",
-      "lat": 45.1364,
-      "lon": 16.409,
-      "prefixes": 26,
-      "announced": 3,
-      "operators": {
-        "starlink": 19,
-        "viasat": 7
-      }
-    },
-    {
       "country": "FI",
       "lat": 61.7125,
       "lon": 24.7698,
@@ -680,7 +676,7 @@
       "lat": 49.7537,
       "lon": 15.7076,
       "prefixes": 25,
-      "announced": 2,
+      "announced": 3,
       "operators": {
         "starlink": 23,
         "viasat": 2
@@ -708,14 +704,14 @@
       }
     },
     {
-      "country": "GT",
-      "lat": 14.9193,
-      "lon": -90.8506,
-      "prefixes": 23,
-      "announced": 2,
+      "country": "HR",
+      "lat": 45.1364,
+      "lon": 16.409,
+      "prefixes": 24,
+      "announced": 3,
       "operators": {
-        "starlink": 21,
-        "viasat": 2
+        "starlink": 17,
+        "viasat": 7
       }
     },
     {
@@ -729,13 +725,14 @@
       }
     },
     {
-      "country": "PK",
-      "lat": 30.5909,
-      "lon": 71.276,
-      "prefixes": 22,
-      "announced": 0,
+      "country": "GT",
+      "lat": 14.9193,
+      "lon": -90.8506,
+      "prefixes": 23,
+      "announced": 2,
       "operators": {
-        "starlink": 22
+        "starlink": 21,
+        "viasat": 2
       }
     },
     {
@@ -744,16 +741,6 @@
       "lon": 57.2215,
       "prefixes": 22,
       "announced": 0,
-      "operators": {
-        "starlink": 22
-      }
-    },
-    {
-      "country": "PY",
-      "lat": -25.2571,
-      "lon": -56.6764,
-      "prefixes": 22,
-      "announced": 5,
       "operators": {
         "starlink": 22
       }
@@ -769,14 +756,33 @@
       }
     },
     {
-      "country": "SG",
-      "lat": 1.3407,
-      "lon": 103.8304,
-      "prefixes": 21,
-      "announced": 2,
+      "country": "PY",
+      "lat": -25.2571,
+      "lon": -56.6764,
+      "prefixes": 22,
+      "announced": 5,
       "operators": {
-        "starlink": 11,
-        "viasat": 10
+        "starlink": 22
+      }
+    },
+    {
+      "country": "PK",
+      "lat": 30.5909,
+      "lon": 71.276,
+      "prefixes": 22,
+      "announced": 0,
+      "operators": {
+        "starlink": 22
+      }
+    },
+    {
+      "country": "TR",
+      "lat": 38.9023,
+      "lon": 34.793,
+      "prefixes": 21,
+      "announced": 0,
+      "operators": {
+        "starlink": 21
       }
     },
     {
@@ -791,13 +797,24 @@
       }
     },
     {
-      "country": "TR",
-      "lat": 38.9007,
-      "lon": 34.797,
+      "country": "SG",
+      "lat": 1.3407,
+      "lon": 103.8304,
       "prefixes": 21,
-      "announced": 0,
+      "announced": 2,
       "operators": {
-        "starlink": 21
+        "starlink": 11,
+        "viasat": 10
+      }
+    },
+    {
+      "country": "GH",
+      "lat": 6.6813,
+      "lon": -1.0274,
+      "prefixes": 20,
+      "announced": 6,
+      "operators": {
+        "starlink": 20
       }
     },
     {
@@ -812,16 +829,6 @@
       }
     },
     {
-      "country": "GH",
-      "lat": 6.6813,
-      "lon": -1.0274,
-      "prefixes": 20,
-      "announced": 6,
-      "operators": {
-        "starlink": 20
-      }
-    },
-    {
       "country": "DO",
       "lat": 18.9276,
       "lon": -70.5513,
@@ -829,6 +836,16 @@
       "announced": 3,
       "operators": {
         "starlink": 20
+      }
+    },
+    {
+      "country": "CD",
+      "lat": -3.3802,
+      "lon": 23.5225,
+      "prefixes": 19,
+      "announced": 5,
+      "operators": {
+        "starlink": 19
       }
     },
     {
@@ -843,11 +860,22 @@
       }
     },
     {
-      "country": "CD",
-      "lat": -3.3802,
-      "lon": 23.5225,
+      "country": "SK",
+      "lat": 48.6223,
+      "lon": 18.6936,
       "prefixes": 19,
-      "announced": 5,
+      "announced": 4,
+      "operators": {
+        "starlink": 15,
+        "viasat": 4
+      }
+    },
+    {
+      "country": "BD",
+      "lat": 23.6399,
+      "lon": 90.2529,
+      "prefixes": 19,
+      "announced": 3,
       "operators": {
         "starlink": 19
       }
@@ -873,24 +901,13 @@
       }
     },
     {
-      "country": "SK",
-      "lat": 48.6223,
-      "lon": 18.6936,
-      "prefixes": 19,
-      "announced": 3,
+      "country": "BO",
+      "lat": -17.5202,
+      "lon": -65.4578,
+      "prefixes": 18,
+      "announced": 5,
       "operators": {
-        "starlink": 15,
-        "viasat": 4
-      }
-    },
-    {
-      "country": "BD",
-      "lat": 23.6399,
-      "lon": 90.2529,
-      "prefixes": 19,
-      "announced": 3,
-      "operators": {
-        "starlink": 19
+        "starlink": 18
       }
     },
     {
@@ -905,16 +922,6 @@
       }
     },
     {
-      "country": "BO",
-      "lat": -17.5202,
-      "lon": -65.4578,
-      "prefixes": 18,
-      "announced": 5,
-      "operators": {
-        "starlink": 18
-      }
-    },
-    {
       "country": "HT",
       "lat": 18.9857,
       "lon": -72.7278,
@@ -922,16 +929,6 @@
       "announced": 2,
       "operators": {
         "starlink": 18
-      }
-    },
-    {
-      "country": "RO",
-      "lat": 45.8037,
-      "lon": 25.1314,
-      "prefixes": 17,
-      "announced": 3,
-      "operators": {
-        "starlink": 17
       }
     },
     {
@@ -946,11 +943,11 @@
       }
     },
     {
-      "country": "PA",
-      "lat": 8.4633,
-      "lon": -80.6983,
+      "country": "RO",
+      "lat": 45.8037,
+      "lon": 25.1314,
       "prefixes": 17,
-      "announced": 4,
+      "announced": 3,
       "operators": {
         "starlink": 17
       }
@@ -966,11 +963,21 @@
       }
     },
     {
-      "country": "SI",
-      "lat": 46.2218,
-      "lon": 14.9753,
+      "country": "PA",
+      "lat": 8.4633,
+      "lon": -80.6983,
+      "prefixes": 17,
+      "announced": 4,
+      "operators": {
+        "starlink": 17
+      }
+    },
+    {
+      "country": "MN",
+      "lat": 47.4797,
+      "lon": 102.5492,
       "prefixes": 16,
-      "announced": 3,
+      "announced": 2,
       "operators": {
         "starlink": 16
       }
@@ -987,11 +994,11 @@
       }
     },
     {
-      "country": "MN",
-      "lat": 47.4797,
-      "lon": 102.5492,
+      "country": "SI",
+      "lat": 46.2218,
+      "lon": 14.9753,
       "prefixes": 16,
-      "announced": 2,
+      "announced": 3,
       "operators": {
         "starlink": 16
       }
@@ -1037,14 +1044,13 @@
       }
     },
     {
-      "country": "AL",
-      "lat": 41.0955,
-      "lon": 20.0065,
+      "country": "CR",
+      "lat": 9.9588,
+      "lon": -84.2347,
       "prefixes": 14,
-      "announced": 2,
+      "announced": 4,
       "operators": {
-        "starlink": 12,
-        "viasat": 2
+        "starlink": 14
       }
     },
     {
@@ -1058,31 +1064,32 @@
       }
     },
     {
-      "country": "MG",
-      "lat": -19.2511,
-      "lon": 47.3288,
-      "prefixes": 14,
-      "announced": 4,
-      "operators": {
-        "starlink": 14
-      }
-    },
-    {
-      "country": "CR",
-      "lat": 9.9588,
-      "lon": -84.2347,
-      "prefixes": 14,
-      "announced": 4,
-      "operators": {
-        "starlink": 14
-      }
-    },
-    {
       "country": "LR",
       "lat": 6.4732,
       "lon": -9.2619,
       "prefixes": 14,
       "announced": 3,
+      "operators": {
+        "starlink": 14
+      }
+    },
+    {
+      "country": "AL",
+      "lat": 41.0955,
+      "lon": 20.0065,
+      "prefixes": 14,
+      "announced": 3,
+      "operators": {
+        "starlink": 12,
+        "viasat": 2
+      }
+    },
+    {
+      "country": "MG",
+      "lat": -19.2511,
+      "lon": 47.3288,
+      "prefixes": 14,
+      "announced": 4,
       "operators": {
         "starlink": 14
       }
@@ -1128,13 +1135,14 @@
       }
     },
     {
-      "country": "LB",
-      "lat": 33.7765,
-      "lon": 35.7071,
+      "country": "HK",
+      "lat": 22.325,
+      "lon": 114.1655,
       "prefixes": 12,
-      "announced": 1,
+      "announced": 0,
       "operators": {
-        "starlink": 12
+        "starlink": 3,
+        "viasat": 9
       }
     },
     {
@@ -1148,22 +1156,21 @@
       }
     },
     {
-      "country": "HK",
-      "lat": 22.325,
-      "lon": 114.1655,
-      "prefixes": 12,
-      "announced": 0,
-      "operators": {
-        "starlink": 3,
-        "viasat": 9
-      }
-    },
-    {
       "country": "TD",
       "lat": 12.0259,
       "lon": 17.5535,
       "prefixes": 12,
       "announced": 5,
+      "operators": {
+        "starlink": 12
+      }
+    },
+    {
+      "country": "SO",
+      "lat": 6.029,
+      "lon": 45.3949,
+      "prefixes": 12,
+      "announced": 3,
       "operators": {
         "starlink": 12
       }
@@ -1190,16 +1197,6 @@
       }
     },
     {
-      "country": "SO",
-      "lat": 6.029,
-      "lon": 45.3949,
-      "prefixes": 12,
-      "announced": 3,
-      "operators": {
-        "starlink": 12
-      }
-    },
-    {
       "country": "SN",
       "lat": 14.5769,
       "lon": -15.5147,
@@ -1210,8 +1207,18 @@
       }
     },
     {
+      "country": "LB",
+      "lat": 33.7765,
+      "lon": 35.7071,
+      "prefixes": 12,
+      "announced": 1,
+      "operators": {
+        "starlink": 12
+      }
+    },
+    {
       "country": "EE",
-      "lat": 58.9284,
+      "lat": 58.9285,
       "lon": 25.4022,
       "prefixes": 11,
       "announced": 2,
@@ -1225,6 +1232,16 @@
       "lon": -148.4835,
       "prefixes": 11,
       "announced": 2,
+      "operators": {
+        "starlink": 11
+      }
+    },
+    {
+      "country": "RS",
+      "lat": 44.7419,
+      "lon": 20.4052,
+      "prefixes": 11,
+      "announced": 1,
       "operators": {
         "starlink": 11
       }
@@ -1250,31 +1267,11 @@
       }
     },
     {
-      "country": "RS",
-      "lat": 44.7419,
-      "lon": 20.4052,
-      "prefixes": 11,
-      "announced": 1,
-      "operators": {
-        "starlink": 11
-      }
-    },
-    {
-      "country": "ML",
-      "lat": 14.0248,
-      "lon": -5.4452,
+      "country": "DJ",
+      "lat": 11.6361,
+      "lon": 42.7762,
       "prefixes": 10,
-      "announced": 2,
-      "operators": {
-        "starlink": 10
-      }
-    },
-    {
-      "country": "MD",
-      "lat": 47.0073,
-      "lon": 28.7418,
-      "prefixes": 10,
-      "announced": 2,
+      "announced": 3,
       "operators": {
         "starlink": 10
       }
@@ -1290,9 +1287,9 @@
       }
     },
     {
-      "country": "IS",
-      "lat": 64.6084,
-      "lon": -20.2749,
+      "country": "SV",
+      "lat": 13.69,
+      "lon": -88.9266,
       "prefixes": 10,
       "announced": 1,
       "operators": {
@@ -1310,11 +1307,41 @@
       }
     },
     {
+      "country": "MD",
+      "lat": 47.0073,
+      "lon": 28.7418,
+      "prefixes": 10,
+      "announced": 2,
+      "operators": {
+        "starlink": 10
+      }
+    },
+    {
       "country": "NP",
       "lat": 27.855,
       "lon": 84.2897,
       "prefixes": 10,
       "announced": 2,
+      "operators": {
+        "starlink": 10
+      }
+    },
+    {
+      "country": "ML",
+      "lat": 14.0248,
+      "lon": -5.4452,
+      "prefixes": 10,
+      "announced": 2,
+      "operators": {
+        "starlink": 10
+      }
+    },
+    {
+      "country": "IS",
+      "lat": 64.6084,
+      "lon": -20.2749,
+      "prefixes": 10,
+      "announced": 1,
       "operators": {
         "starlink": 10
       }
@@ -1340,59 +1367,9 @@
       }
     },
     {
-      "country": "SV",
-      "lat": 13.69,
-      "lon": -88.9266,
-      "prefixes": 10,
-      "announced": 1,
-      "operators": {
-        "starlink": 10
-      }
-    },
-    {
-      "country": "DJ",
-      "lat": 11.6361,
-      "lon": 42.7762,
-      "prefixes": 10,
-      "announced": 3,
-      "operators": {
-        "starlink": 10
-      }
-    },
-    {
-      "country": "AM",
-      "lat": 40.3124,
-      "lon": 44.5749,
-      "prefixes": 9,
-      "announced": 1,
-      "operators": {
-        "starlink": 9
-      }
-    },
-    {
-      "country": "UZ",
-      "lat": 40.6017,
-      "lon": 67.2159,
-      "prefixes": 9,
-      "announced": 1,
-      "operators": {
-        "starlink": 9
-      }
-    },
-    {
       "country": "MV",
       "lat": 3.1586,
       "lon": 73.2816,
-      "prefixes": 9,
-      "announced": 1,
-      "operators": {
-        "starlink": 9
-      }
-    },
-    {
-      "country": "BS",
-      "lat": 24.9696,
-      "lon": -76.7525,
       "prefixes": 9,
       "announced": 1,
       "operators": {
@@ -1410,19 +1387,19 @@
       }
     },
     {
-      "country": "AO",
-      "lat": -10.8986,
-      "lon": 15.9694,
+      "country": "BW",
+      "lat": -22.9287,
+      "lon": 25.7977,
       "prefixes": 9,
-      "announced": 2,
+      "announced": 3,
       "operators": {
         "starlink": 9
       }
     },
     {
-      "country": "CM",
-      "lat": 5.7459,
-      "lon": 11.5358,
+      "country": "BJ",
+      "lat": 8.095,
+      "lon": 2.2268,
       "prefixes": 9,
       "announced": 2,
       "operators": {
@@ -1440,19 +1417,9 @@
       }
     },
     {
-      "country": "NU",
-      "lat": -19.0529,
-      "lon": -169.9196,
-      "prefixes": 9,
-      "announced": 1,
-      "operators": {
-        "starlink": 9
-      }
-    },
-    {
-      "country": "VU",
-      "lat": -16.3279,
-      "lon": 167.83,
+      "country": "UZ",
+      "lat": 40.6017,
+      "lon": 67.2159,
       "prefixes": 9,
       "announced": 1,
       "operators": {
@@ -1471,19 +1438,9 @@
       }
     },
     {
-      "country": "BW",
-      "lat": -22.9287,
-      "lon": 25.7977,
-      "prefixes": 9,
-      "announced": 3,
-      "operators": {
-        "starlink": 9
-      }
-    },
-    {
-      "country": "LI",
-      "lat": 47.1696,
-      "lon": 9.5244,
+      "country": "VU",
+      "lat": -16.3279,
+      "lon": 167.83,
       "prefixes": 9,
       "announced": 1,
       "operators": {
@@ -1491,11 +1448,41 @@
       }
     },
     {
-      "country": "BJ",
-      "lat": 8.095,
-      "lon": 2.2268,
+      "country": "AM",
+      "lat": 40.3124,
+      "lon": 44.5749,
+      "prefixes": 9,
+      "announced": 1,
+      "operators": {
+        "starlink": 9
+      }
+    },
+    {
+      "country": "BS",
+      "lat": 24.9696,
+      "lon": -76.7525,
+      "prefixes": 9,
+      "announced": 1,
+      "operators": {
+        "starlink": 9
+      }
+    },
+    {
+      "country": "CM",
+      "lat": 5.7459,
+      "lon": 11.5358,
       "prefixes": 9,
       "announced": 2,
+      "operators": {
+        "starlink": 9
+      }
+    },
+    {
+      "country": "NU",
+      "lat": -19.0529,
+      "lon": -169.9196,
+      "prefixes": 9,
+      "announced": 1,
       "operators": {
         "starlink": 9
       }
@@ -1521,79 +1508,29 @@
       }
     },
     {
-      "country": "GW",
-      "lat": 11.9539,
-      "lon": -15.3486,
-      "prefixes": 8,
+      "country": "AO",
+      "lat": -10.8986,
+      "lon": 15.9694,
+      "prefixes": 9,
       "announced": 2,
       "operators": {
-        "starlink": 8
+        "starlink": 9
       }
     },
     {
-      "country": "BT",
-      "lat": 27.2992,
-      "lon": 90.2622,
-      "prefixes": 8,
-      "announced": 2,
-      "operators": {
-        "starlink": 8
-      }
-    },
-    {
-      "country": "SL",
-      "lat": 8.3559,
-      "lon": -11.7988,
-      "prefixes": 8,
-      "announced": 2,
-      "operators": {
-        "starlink": 8
-      }
-    },
-    {
-      "country": "YT",
-      "lat": -12.8085,
-      "lon": 45.155,
-      "prefixes": 8,
-      "announced": 3,
-      "operators": {
-        "starlink": 8
-      }
-    },
-    {
-      "country": "MU",
-      "lat": -20.0904,
-      "lon": 57.7056,
-      "prefixes": 8,
+      "country": "LI",
+      "lat": 47.1696,
+      "lon": 9.5244,
+      "prefixes": 9,
       "announced": 1,
       "operators": {
-        "starlink": 8
+        "starlink": 9
       }
     },
     {
       "country": "UG",
       "lat": 0.8231,
       "lon": 32.0672,
-      "prefixes": 8,
-      "announced": 2,
-      "operators": {
-        "starlink": 8
-      }
-    },
-    {
-      "country": "CG",
-      "lat": -1.979,
-      "lon": 14.637,
-      "prefixes": 8,
-      "announced": 2,
-      "operators": {
-        "starlink": 8
-      }
-    },
-    {
-      "country": "CV",
-      "lat": 15.7039,
-      "lon": -23.905,
       "prefixes": 8,
       "announced": 2,
       "operators": {
@@ -1611,11 +1548,91 @@
       }
     },
     {
+      "country": "BT",
+      "lat": 27.2992,
+      "lon": 90.2622,
+      "prefixes": 8,
+      "announced": 2,
+      "operators": {
+        "starlink": 8
+      }
+    },
+    {
+      "country": "TN",
+      "lat": 35.6435,
+      "lon": 10.0209,
+      "prefixes": 8,
+      "announced": 1,
+      "operators": {
+        "starlink": 8
+      }
+    },
+    {
+      "country": "CV",
+      "lat": 15.7039,
+      "lon": -23.905,
+      "prefixes": 8,
+      "announced": 2,
+      "operators": {
+        "starlink": 8
+      }
+    },
+    {
       "country": "MR",
       "lat": 17.3489,
       "lon": -12.5605,
       "prefixes": 8,
       "announced": 2,
+      "operators": {
+        "starlink": 8
+      }
+    },
+    {
+      "country": "FM",
+      "lat": 6.9571,
+      "lon": 151.7573,
+      "prefixes": 8,
+      "announced": 1,
+      "operators": {
+        "starlink": 8
+      }
+    },
+    {
+      "country": "CG",
+      "lat": -1.979,
+      "lon": 14.637,
+      "prefixes": 8,
+      "announced": 2,
+      "operators": {
+        "starlink": 8
+      }
+    },
+    {
+      "country": "YT",
+      "lat": -12.8085,
+      "lon": 45.155,
+      "prefixes": 8,
+      "announced": 3,
+      "operators": {
+        "starlink": 8
+      }
+    },
+    {
+      "country": "GM",
+      "lat": 13.424,
+      "lon": -15.7039,
+      "prefixes": 8,
+      "announced": 2,
+      "operators": {
+        "starlink": 8
+      }
+    },
+    {
+      "country": "MU",
+      "lat": -20.0905,
+      "lon": 57.7059,
+      "prefixes": 8,
+      "announced": 1,
       "operators": {
         "starlink": 8
       }
@@ -1641,29 +1658,9 @@
       }
     },
     {
-      "country": "TN",
-      "lat": 35.6435,
-      "lon": 10.0209,
-      "prefixes": 8,
-      "announced": 1,
-      "operators": {
-        "starlink": 8
-      }
-    },
-    {
-      "country": "FM",
-      "lat": 6.9571,
-      "lon": 151.7573,
-      "prefixes": 8,
-      "announced": 1,
-      "operators": {
-        "starlink": 8
-      }
-    },
-    {
-      "country": "GM",
-      "lat": 13.424,
-      "lon": -15.7039,
+      "country": "GW",
+      "lat": 11.9539,
+      "lon": -15.3486,
       "prefixes": 8,
       "announced": 2,
       "operators": {
@@ -1671,60 +1668,19 @@
       }
     },
     {
-      "country": "GY",
-      "lat": 6.3915,
-      "lon": -58.1278,
-      "prefixes": 7,
-      "announced": 1,
-      "operators": {
-        "starlink": 5,
-        "viasat": 2
-      }
-    },
-    {
-      "country": "NC",
-      "lat": -21.7726,
-      "lon": 166.0496,
-      "prefixes": 7,
-      "announced": 1,
-      "operators": {
-        "starlink": 7
-      }
-    },
-    {
-      "country": "BA",
-      "lat": 44.3648,
-      "lon": 17.8425,
-      "prefixes": 7,
-      "announced": 1,
-      "operators": {
-        "starlink": 7
-      }
-    },
-    {
-      "country": "SZ",
-      "lat": -26.5048,
-      "lon": 31.4313,
-      "prefixes": 7,
+      "country": "SL",
+      "lat": 8.3559,
+      "lon": -11.7988,
+      "prefixes": 8,
       "announced": 2,
       "operators": {
-        "starlink": 7
+        "starlink": 8
       }
     },
     {
       "country": "KI",
       "lat": 1.766,
       "lon": 85.9935,
-      "prefixes": 7,
-      "announced": 1,
-      "operators": {
-        "starlink": 7
-      }
-    },
-    {
-      "country": "FJ",
-      "lat": -17.3735,
-      "lon": 155.8553,
       "prefixes": 7,
       "announced": 1,
       "operators": {
@@ -1742,37 +1698,6 @@
       }
     },
     {
-      "country": "BI",
-      "lat": -3.3608,
-      "lon": 29.7778,
-      "prefixes": 7,
-      "announced": 2,
-      "operators": {
-        "starlink": 7
-      }
-    },
-    {
-      "country": "TT",
-      "lat": 10.474,
-      "lon": -61.3973,
-      "prefixes": 7,
-      "announced": 2,
-      "operators": {
-        "starlink": 7
-      }
-    },
-    {
-      "country": "GE",
-      "lat": 42.2196,
-      "lon": 42.9211,
-      "prefixes": 7,
-      "announced": 1,
-      "operators": {
-        "starlink": 6,
-        "viasat": 1
-      }
-    },
-    {
       "country": "GF",
       "lat": 4.9395,
       "lon": -52.9819,
@@ -1783,9 +1708,30 @@
       }
     },
     {
-      "country": "RW",
-      "lat": -2.0531,
-      "lon": 29.6295,
+      "country": "SR",
+      "lat": 5.7345,
+      "lon": -55.2729,
+      "prefixes": 7,
+      "announced": 1,
+      "operators": {
+        "starlink": 7
+      }
+    },
+    {
+      "country": "GY",
+      "lat": 6.3915,
+      "lon": -58.1278,
+      "prefixes": 7,
+      "announced": 1,
+      "operators": {
+        "starlink": 5,
+        "viasat": 2
+      }
+    },
+    {
+      "country": "SZ",
+      "lat": -26.5048,
+      "lon": 31.4313,
       "prefixes": 7,
       "announced": 2,
       "operators": {
@@ -1793,11 +1739,22 @@
       }
     },
     {
-      "country": "PW",
-      "lat": 7.145,
-      "lon": 134.2585,
+      "country": "GE",
+      "lat": 42.2022,
+      "lon": 42.8939,
       "prefixes": 7,
       "announced": 1,
+      "operators": {
+        "starlink": 6,
+        "viasat": 1
+      }
+    },
+    {
+      "country": "RW",
+      "lat": -2.0531,
+      "lon": 29.6295,
+      "prefixes": 7,
+      "announced": 2,
       "operators": {
         "starlink": 7
       }
@@ -1813,9 +1770,19 @@
       }
     },
     {
-      "country": "SR",
-      "lat": 5.7345,
-      "lon": -55.2729,
+      "country": "BA",
+      "lat": 44.3648,
+      "lon": 17.8425,
+      "prefixes": 7,
+      "announced": 1,
+      "operators": {
+        "starlink": 7
+      }
+    },
+    {
+      "country": "NC",
+      "lat": -21.7726,
+      "lon": 166.0496,
       "prefixes": 7,
       "announced": 1,
       "operators": {
@@ -1833,9 +1800,19 @@
       }
     },
     {
-      "country": "SB",
-      "lat": -9.1702,
-      "lon": 159.7894,
+      "country": "BI",
+      "lat": -3.3608,
+      "lon": 29.7778,
+      "prefixes": 7,
+      "announced": 2,
+      "operators": {
+        "starlink": 7
+      }
+    },
+    {
+      "country": "PW",
+      "lat": 7.145,
+      "lon": 134.2585,
       "prefixes": 7,
       "announced": 1,
       "operators": {
@@ -1843,13 +1820,33 @@
       }
     },
     {
-      "country": "MT",
-      "lat": 35.9168,
-      "lon": 14.4314,
-      "prefixes": 6,
+      "country": "FJ",
+      "lat": -17.3735,
+      "lon": 155.8553,
+      "prefixes": 7,
+      "announced": 1,
+      "operators": {
+        "starlink": 7
+      }
+    },
+    {
+      "country": "TT",
+      "lat": 10.474,
+      "lon": -61.3973,
+      "prefixes": 7,
       "announced": 2,
       "operators": {
-        "starlink": 6
+        "starlink": 7
+      }
+    },
+    {
+      "country": "SB",
+      "lat": -9.1702,
+      "lon": 159.7894,
+      "prefixes": 7,
+      "announced": 1,
+      "operators": {
+        "starlink": 7
       }
     },
     {
@@ -1863,11 +1860,11 @@
       }
     },
     {
-      "country": "ME",
-      "lat": 42.5604,
-      "lon": 19.2194,
+      "country": "MT",
+      "lat": 35.9168,
+      "lon": 14.4314,
       "prefixes": 6,
-      "announced": 1,
+      "announced": 2,
       "operators": {
         "starlink": 6
       }
@@ -1876,16 +1873,6 @@
       "country": "BN",
       "lat": 4.8513,
       "lon": 114.8091,
-      "prefixes": 6,
-      "announced": 1,
-      "operators": {
-        "starlink": 6
-      }
-    },
-    {
-      "country": "GP",
-      "lat": 16.182,
-      "lon": -61.5611,
       "prefixes": 6,
       "announced": 1,
       "operators": {
@@ -1903,19 +1890,29 @@
       }
     },
     {
-      "country": "IM",
-      "lat": 54.2153,
-      "lon": -4.5448,
-      "prefixes": 5,
+      "country": "ME",
+      "lat": 42.5604,
+      "lon": 19.2194,
+      "prefixes": 6,
       "announced": 1,
       "operators": {
-        "starlink": 5
+        "starlink": 6
       }
     },
     {
-      "country": "GI",
-      "lat": 36.1333,
-      "lon": -5.3521,
+      "country": "GP",
+      "lat": 16.182,
+      "lon": -61.5611,
+      "prefixes": 6,
+      "announced": 1,
+      "operators": {
+        "starlink": 6
+      }
+    },
+    {
+      "country": "BQ",
+      "lat": 14.1985,
+      "lon": -66.3565,
       "prefixes": 5,
       "announced": 1,
       "operators": {
@@ -1933,49 +1930,9 @@
       }
     },
     {
-      "country": "AG",
-      "lat": 17.133,
-      "lon": -61.7933,
-      "prefixes": 5,
-      "announced": 1,
-      "operators": {
-        "starlink": 5
-      }
-    },
-    {
-      "country": "BL",
-      "lat": 17.895,
-      "lon": -62.851,
-      "prefixes": 5,
-      "announced": 1,
-      "operators": {
-        "starlink": 5
-      }
-    },
-    {
-      "country": "LC",
-      "lat": 13.9192,
-      "lon": -60.9638,
-      "prefixes": 5,
-      "announced": 1,
-      "operators": {
-        "starlink": 5
-      }
-    },
-    {
-      "country": "NA",
-      "lat": -21.5424,
-      "lon": 17.0912,
-      "prefixes": 5,
-      "announced": 1,
-      "operators": {
-        "starlink": 5
-      }
-    },
-    {
-      "country": "TG",
-      "lat": 8.2302,
-      "lon": 0.9747,
+      "country": "TV",
+      "lat": -7.6932,
+      "lon": 178.2864,
       "prefixes": 5,
       "announced": 1,
       "operators": {
@@ -1993,9 +1950,9 @@
       }
     },
     {
-      "country": "VG",
-      "lat": 18.4375,
-      "lon": -64.5278,
+      "country": "MF",
+      "lat": 18.0707,
+      "lon": -63.0655,
       "prefixes": 5,
       "announced": 1,
       "operators": {
@@ -2003,19 +1960,9 @@
       }
     },
     {
-      "country": "FK",
-      "lat": -51.6938,
-      "lon": -57.857,
-      "prefixes": 5,
-      "announced": 2,
-      "operators": {
-        "starlink": 5
-      }
-    },
-    {
-      "country": "JE",
-      "lat": 49.212,
-      "lon": -2.0984,
+      "country": "NA",
+      "lat": -21.5424,
+      "lon": 17.0912,
       "prefixes": 5,
       "announced": 1,
       "operators": {
@@ -2033,186 +1980,6 @@
       }
     },
     {
-      "country": "KY",
-      "lat": 19.3641,
-      "lon": -81.1339,
-      "prefixes": 5,
-      "announced": 1,
-      "operators": {
-        "starlink": 5
-      }
-    },
-    {
-      "country": "LS",
-      "lat": -29.5553,
-      "lon": 27.9458,
-      "prefixes": 5,
-      "announced": 1,
-      "operators": {
-        "starlink": 5
-      }
-    },
-    {
-      "country": "ER",
-      "lat": 14.984,
-      "lon": 38.8709,
-      "prefixes": 5,
-      "announced": 1,
-      "operators": {
-        "starlink": 5
-      }
-    },
-    {
-      "country": "AX",
-      "lat": 60.1969,
-      "lon": 20.184,
-      "prefixes": 5,
-      "announced": 1,
-      "operators": {
-        "starlink": 5
-      }
-    },
-    {
-      "country": "KN",
-      "lat": 17.29,
-      "lon": -62.7258,
-      "prefixes": 5,
-      "announced": 1,
-      "operators": {
-        "starlink": 5
-      }
-    },
-    {
-      "country": "GA",
-      "lat": -0.8416,
-      "lon": 11.6769,
-      "prefixes": 5,
-      "announced": 1,
-      "operators": {
-        "starlink": 5
-      }
-    },
-    {
-      "country": "PM",
-      "lat": 46.9383,
-      "lon": -56.2793,
-      "prefixes": 5,
-      "announced": 1,
-      "operators": {
-        "starlink": 5
-      }
-    },
-    {
-      "country": "CK",
-      "lat": -21.216,
-      "lon": -159.7544,
-      "prefixes": 5,
-      "announced": 1,
-      "operators": {
-        "starlink": 5
-      }
-    },
-    {
-      "country": "NR",
-      "lat": -0.5262,
-      "lon": 166.9327,
-      "prefixes": 5,
-      "announced": 1,
-      "operators": {
-        "starlink": 5
-      }
-    },
-    {
-      "country": "SM",
-      "lat": 43.9375,
-      "lon": 12.4594,
-      "prefixes": 5,
-      "announced": 1,
-      "operators": {
-        "starlink": 5
-      }
-    },
-    {
-      "country": "BZ",
-      "lat": 17.4897,
-      "lon": -88.5848,
-      "prefixes": 5,
-      "announced": 1,
-      "operators": {
-        "starlink": 5
-      }
-    },
-    {
-      "country": "KH",
-      "lat": 12.1823,
-      "lon": 104.7097,
-      "prefixes": 5,
-      "announced": 1,
-      "operators": {
-        "starlink": 5
-      }
-    },
-    {
-      "country": "VC",
-      "lat": 13.1932,
-      "lon": -61.2047,
-      "prefixes": 5,
-      "announced": 1,
-      "operators": {
-        "starlink": 5
-      }
-    },
-    {
-      "country": "WF",
-      "lat": -13.962,
-      "lon": -177.4813,
-      "prefixes": 5,
-      "announced": 1,
-      "operators": {
-        "starlink": 5
-      }
-    },
-    {
-      "country": "GQ",
-      "lat": 1.7453,
-      "lon": 9.8563,
-      "prefixes": 5,
-      "announced": 1,
-      "operators": {
-        "starlink": 5
-      }
-    },
-    {
-      "country": "DM",
-      "lat": 15.4129,
-      "lon": -61.3559,
-      "prefixes": 5,
-      "announced": 1,
-      "operators": {
-        "starlink": 5
-      }
-    },
-    {
-      "country": "SX",
-      "lat": 18.0373,
-      "lon": -63.0547,
-      "prefixes": 5,
-      "announced": 1,
-      "operators": {
-        "starlink": 5
-      }
-    },
-    {
-      "country": "LA",
-      "lat": 18.3181,
-      "lon": 103.8367,
-      "prefixes": 5,
-      "announced": 1,
-      "operators": {
-        "starlink": 5
-      }
-    },
-    {
       "country": "BB",
       "lat": 13.1788,
       "lon": -59.5728,
@@ -2223,109 +1990,9 @@
       }
     },
     {
-      "country": "KM",
-      "lat": -11.9509,
-      "lon": 43.8576,
-      "prefixes": 5,
-      "announced": 1,
-      "operators": {
-        "starlink": 5
-      }
-    },
-    {
-      "country": "GD",
-      "lat": 12.1784,
-      "lon": -61.6601,
-      "prefixes": 5,
-      "announced": 1,
-      "operators": {
-        "starlink": 5
-      }
-    },
-    {
-      "country": "TK",
-      "lat": -9.0426,
-      "lon": -171.8702,
-      "prefixes": 5,
-      "announced": 1,
-      "operators": {
-        "starlink": 5
-      }
-    },
-    {
-      "country": "TV",
-      "lat": -7.6932,
-      "lon": 178.2864,
-      "prefixes": 5,
-      "announced": 1,
-      "operators": {
-        "starlink": 5
-      }
-    },
-    {
-      "country": "TC",
-      "lat": 21.7592,
-      "lon": -72.0596,
-      "prefixes": 5,
-      "announced": 1,
-      "operators": {
-        "starlink": 5
-      }
-    },
-    {
-      "country": "FO",
-      "lat": 61.9902,
-      "lon": -6.8192,
-      "prefixes": 5,
-      "announced": 1,
-      "operators": {
-        "starlink": 5
-      }
-    },
-    {
-      "country": "MH",
-      "lat": 8.2493,
-      "lon": 168.9882,
-      "prefixes": 5,
-      "announced": 1,
-      "operators": {
-        "starlink": 5
-      }
-    },
-    {
-      "country": "AW",
-      "lat": 12.5248,
-      "lon": -69.996,
-      "prefixes": 5,
-      "announced": 1,
-      "operators": {
-        "starlink": 5
-      }
-    },
-    {
-      "country": "MS",
-      "lat": 16.7567,
-      "lon": -62.2136,
-      "prefixes": 5,
-      "announced": 1,
-      "operators": {
-        "starlink": 5
-      }
-    },
-    {
-      "country": "ST",
-      "lat": 0.3465,
-      "lon": 6.7166,
-      "prefixes": 5,
-      "announced": 1,
-      "operators": {
-        "starlink": 5
-      }
-    },
-    {
-      "country": "TL",
-      "lat": -8.7956,
-      "lon": 125.7281,
+      "country": "JE",
+      "lat": 49.212,
+      "lon": -2.0984,
       "prefixes": 5,
       "announced": 1,
       "operators": {
@@ -2343,9 +2010,9 @@
       }
     },
     {
-      "country": "CW",
-      "lat": 12.1706,
-      "lon": -68.9665,
+      "country": "KH",
+      "lat": 12.1823,
+      "lon": 104.7097,
       "prefixes": 5,
       "announced": 1,
       "operators": {
@@ -2353,9 +2020,9 @@
       }
     },
     {
-      "country": "MC",
-      "lat": 43.7378,
-      "lon": 7.4235,
+      "country": "TK",
+      "lat": -9.0426,
+      "lon": -171.8702,
       "prefixes": 5,
       "announced": 1,
       "operators": {
@@ -2363,9 +2030,9 @@
       }
     },
     {
-      "country": "SC",
-      "lat": -4.6059,
-      "lon": 55.5149,
+      "country": "AG",
+      "lat": 17.133,
+      "lon": -61.7933,
       "prefixes": 5,
       "announced": 1,
       "operators": {
@@ -2373,9 +2040,9 @@
       }
     },
     {
-      "country": "MF",
-      "lat": 18.0707,
-      "lon": -63.0655,
+      "country": "SM",
+      "lat": 43.9375,
+      "lon": 12.4594,
       "prefixes": 5,
       "announced": 1,
       "operators": {
@@ -2383,9 +2050,9 @@
       }
     },
     {
-      "country": "AD",
-      "lat": 42.5293,
-      "lon": 1.5549,
+      "country": "LA",
+      "lat": 18.3181,
+      "lon": 103.8367,
       "prefixes": 5,
       "announced": 1,
       "operators": {
@@ -2403,6 +2070,116 @@
       }
     },
     {
+      "country": "GI",
+      "lat": 36.1333,
+      "lon": -5.3521,
+      "prefixes": 5,
+      "announced": 1,
+      "operators": {
+        "starlink": 5
+      }
+    },
+    {
+      "country": "AD",
+      "lat": 42.5293,
+      "lon": 1.5549,
+      "prefixes": 5,
+      "announced": 1,
+      "operators": {
+        "starlink": 5
+      }
+    },
+    {
+      "country": "AW",
+      "lat": 12.5248,
+      "lon": -69.996,
+      "prefixes": 5,
+      "announced": 1,
+      "operators": {
+        "starlink": 5
+      }
+    },
+    {
+      "country": "FO",
+      "lat": 61.9902,
+      "lon": -6.8192,
+      "prefixes": 5,
+      "announced": 1,
+      "operators": {
+        "starlink": 5
+      }
+    },
+    {
+      "country": "KY",
+      "lat": 19.3641,
+      "lon": -81.1339,
+      "prefixes": 5,
+      "announced": 1,
+      "operators": {
+        "starlink": 5
+      }
+    },
+    {
+      "country": "LC",
+      "lat": 13.9192,
+      "lon": -60.9638,
+      "prefixes": 5,
+      "announced": 1,
+      "operators": {
+        "starlink": 5
+      }
+    },
+    {
+      "country": "TC",
+      "lat": 21.7592,
+      "lon": -72.0596,
+      "prefixes": 5,
+      "announced": 1,
+      "operators": {
+        "starlink": 5
+      }
+    },
+    {
+      "country": "LS",
+      "lat": -29.5553,
+      "lon": 27.9458,
+      "prefixes": 5,
+      "announced": 1,
+      "operators": {
+        "starlink": 5
+      }
+    },
+    {
+      "country": "KM",
+      "lat": -11.9509,
+      "lon": 43.8576,
+      "prefixes": 5,
+      "announced": 1,
+      "operators": {
+        "starlink": 5
+      }
+    },
+    {
+      "country": "WF",
+      "lat": -13.962,
+      "lon": -177.4813,
+      "prefixes": 5,
+      "announced": 1,
+      "operators": {
+        "starlink": 5
+      }
+    },
+    {
+      "country": "MH",
+      "lat": 8.2493,
+      "lon": 168.9882,
+      "prefixes": 5,
+      "announced": 1,
+      "operators": {
+        "starlink": 5
+      }
+    },
+    {
       "country": "AS",
       "lat": -14.1099,
       "lon": -170.5475,
@@ -2413,9 +2190,239 @@
       }
     },
     {
-      "country": "BQ",
-      "lat": 14.1985,
-      "lon": -66.3565,
+      "country": "AX",
+      "lat": 60.1969,
+      "lon": 20.184,
+      "prefixes": 5,
+      "announced": 1,
+      "operators": {
+        "starlink": 5
+      }
+    },
+    {
+      "country": "GD",
+      "lat": 12.1784,
+      "lon": -61.6601,
+      "prefixes": 5,
+      "announced": 1,
+      "operators": {
+        "starlink": 5
+      }
+    },
+    {
+      "country": "ST",
+      "lat": 0.3465,
+      "lon": 6.7166,
+      "prefixes": 5,
+      "announced": 1,
+      "operators": {
+        "starlink": 5
+      }
+    },
+    {
+      "country": "ER",
+      "lat": 14.984,
+      "lon": 38.8709,
+      "prefixes": 5,
+      "announced": 1,
+      "operators": {
+        "starlink": 5
+      }
+    },
+    {
+      "country": "DM",
+      "lat": 15.4129,
+      "lon": -61.3559,
+      "prefixes": 5,
+      "announced": 1,
+      "operators": {
+        "starlink": 5
+      }
+    },
+    {
+      "country": "IM",
+      "lat": 54.2153,
+      "lon": -4.5448,
+      "prefixes": 5,
+      "announced": 1,
+      "operators": {
+        "starlink": 5
+      }
+    },
+    {
+      "country": "GQ",
+      "lat": 1.7453,
+      "lon": 9.8563,
+      "prefixes": 5,
+      "announced": 1,
+      "operators": {
+        "starlink": 5
+      }
+    },
+    {
+      "country": "MC",
+      "lat": 43.7378,
+      "lon": 7.4235,
+      "prefixes": 5,
+      "announced": 1,
+      "operators": {
+        "starlink": 5
+      }
+    },
+    {
+      "country": "MS",
+      "lat": 16.7567,
+      "lon": -62.2136,
+      "prefixes": 5,
+      "announced": 1,
+      "operators": {
+        "starlink": 5
+      }
+    },
+    {
+      "country": "CK",
+      "lat": -21.216,
+      "lon": -159.7544,
+      "prefixes": 5,
+      "announced": 1,
+      "operators": {
+        "starlink": 5
+      }
+    },
+    {
+      "country": "SC",
+      "lat": -4.6059,
+      "lon": 55.5149,
+      "prefixes": 5,
+      "announced": 1,
+      "operators": {
+        "starlink": 5
+      }
+    },
+    {
+      "country": "BL",
+      "lat": 17.895,
+      "lon": -62.851,
+      "prefixes": 5,
+      "announced": 1,
+      "operators": {
+        "starlink": 5
+      }
+    },
+    {
+      "country": "SX",
+      "lat": 18.0373,
+      "lon": -63.0547,
+      "prefixes": 5,
+      "announced": 1,
+      "operators": {
+        "starlink": 5
+      }
+    },
+    {
+      "country": "FK",
+      "lat": -51.6938,
+      "lon": -57.857,
+      "prefixes": 5,
+      "announced": 2,
+      "operators": {
+        "starlink": 5
+      }
+    },
+    {
+      "country": "TG",
+      "lat": 8.2302,
+      "lon": 0.9747,
+      "prefixes": 5,
+      "announced": 1,
+      "operators": {
+        "starlink": 5
+      }
+    },
+    {
+      "country": "TL",
+      "lat": -8.7956,
+      "lon": 125.7281,
+      "prefixes": 5,
+      "announced": 1,
+      "operators": {
+        "starlink": 5
+      }
+    },
+    {
+      "country": "GA",
+      "lat": -0.8416,
+      "lon": 11.6769,
+      "prefixes": 5,
+      "announced": 1,
+      "operators": {
+        "starlink": 5
+      }
+    },
+    {
+      "country": "VC",
+      "lat": 13.1932,
+      "lon": -61.2047,
+      "prefixes": 5,
+      "announced": 1,
+      "operators": {
+        "starlink": 5
+      }
+    },
+    {
+      "country": "KN",
+      "lat": 17.29,
+      "lon": -62.7258,
+      "prefixes": 5,
+      "announced": 1,
+      "operators": {
+        "starlink": 5
+      }
+    },
+    {
+      "country": "NR",
+      "lat": -0.5262,
+      "lon": 166.9327,
+      "prefixes": 5,
+      "announced": 1,
+      "operators": {
+        "starlink": 5
+      }
+    },
+    {
+      "country": "BZ",
+      "lat": 17.4897,
+      "lon": -88.5848,
+      "prefixes": 5,
+      "announced": 1,
+      "operators": {
+        "starlink": 5
+      }
+    },
+    {
+      "country": "CW",
+      "lat": 12.1706,
+      "lon": -68.9665,
+      "prefixes": 5,
+      "announced": 1,
+      "operators": {
+        "starlink": 5
+      }
+    },
+    {
+      "country": "VG",
+      "lat": 18.4375,
+      "lon": -64.5278,
+      "prefixes": 5,
+      "announced": 1,
+      "operators": {
+        "starlink": 5
+      }
+    },
+    {
+      "country": "PM",
+      "lat": 46.9383,
+      "lon": -56.2793,
       "prefixes": 5,
       "announced": 1,
       "operators": {
@@ -2433,21 +2440,11 @@
       }
     },
     {
-      "country": "BY",
-      "lat": 53.5699,
-      "lon": 27.8174,
+      "country": "SH",
+      "lat": -19.2146,
+      "lon": -9.5404,
       "prefixes": 3,
-      "announced": 0,
-      "operators": {
-        "starlink": 3
-      }
-    },
-    {
-      "country": "CU",
-      "lat": 22.068,
-      "lon": -79.9181,
-      "prefixes": 3,
-      "announced": 0,
+      "announced": 1,
       "operators": {
         "starlink": 3
       }
@@ -2463,21 +2460,11 @@
       }
     },
     {
-      "country": "PN",
-      "lat": -25.066,
-      "lon": -130.1015,
+      "country": "CU",
+      "lat": 22.068,
+      "lon": -79.9181,
       "prefixes": 3,
-      "announced": 1,
-      "operators": {
-        "starlink": 3
-      }
-    },
-    {
-      "country": "SH",
-      "lat": -19.2146,
-      "lon": -9.5404,
-      "prefixes": 3,
-      "announced": 1,
+      "announced": 0,
       "operators": {
         "starlink": 3
       }
@@ -2486,6 +2473,26 @@
       "country": "SJ",
       "lat": 74.5727,
       "lon": 3.4641,
+      "prefixes": 3,
+      "announced": 1,
+      "operators": {
+        "starlink": 3
+      }
+    },
+    {
+      "country": "BY",
+      "lat": 53.5699,
+      "lon": 27.8174,
+      "prefixes": 3,
+      "announced": 0,
+      "operators": {
+        "starlink": 3
+      }
+    },
+    {
+      "country": "PN",
+      "lat": -25.066,
+      "lon": -130.1015,
       "prefixes": 3,
       "announced": 1,
       "operators": {
@@ -2513,9 +2520,9 @@
       }
     },
     {
-      "country": "KP",
-      "lat": 40.1723,
-      "lon": 127.2297,
+      "country": "MO",
+      "lat": 22.1553,
+      "lon": 113.5533,
       "prefixes": 1,
       "announced": 0,
       "operators": {
@@ -2523,9 +2530,9 @@
       }
     },
     {
-      "country": "MO",
-      "lat": 22.1553,
-      "lon": 113.5533,
+      "country": "KP",
+      "lat": 40.1723,
+      "lon": 127.2297,
       "prefixes": 1,
       "announced": 0,
       "operators": {
@@ -2550,20 +2557,9 @@
       "lat": 25.796,
       "lon": -80.2898,
       "country": "US",
-      "prefixes": 193,
+      "prefixes": 187,
       "operators": {
-        "starlink": 193
-      }
-    },
-    {
-      "code": "sfiabgr1",
-      "iata": "SOF",
-      "lat": 42.6964,
-      "lon": 23.4177,
-      "country": "BG",
-      "prefixes": 159,
-      "operators": {
-        "starlink": 159
+        "starlink": 187
       }
     },
     {
@@ -2572,6 +2568,17 @@
       "lat": 50.0267,
       "lon": 8.5584,
       "country": "DE",
+      "prefixes": 159,
+      "operators": {
+        "starlink": 159
+      }
+    },
+    {
+      "code": "sfiabgr1",
+      "iata": "SOF",
+      "lat": 42.6964,
+      "lon": 23.4177,
+      "country": "BG",
       "prefixes": 159,
       "operators": {
         "starlink": 159
@@ -2633,6 +2640,17 @@
       }
     },
     {
+      "code": "nrbiken1",
+      "iata": "NBO",
+      "lat": -1.3189,
+      "lon": 36.9282,
+      "country": "KE",
+      "prefixes": 119,
+      "operators": {
+        "starlink": 119
+      }
+    },
+    {
       "code": "sntochl1",
       "iata": "SCL",
       "lat": -33.3903,
@@ -2644,14 +2662,14 @@
       }
     },
     {
-      "code": "nrbiken1",
-      "iata": "NBO",
-      "lat": -1.3189,
-      "lon": 36.9282,
-      "country": "KE",
-      "prefixes": 117,
+      "code": "lndngbr1",
+      "iata": "LHR",
+      "lat": 51.4707,
+      "lon": -0.4599,
+      "country": "GB",
+      "prefixes": 108,
       "operators": {
-        "starlink": 117
+        "starlink": 108
       }
     },
     {
@@ -2660,17 +2678,6 @@
       "lat": 33.6367,
       "lon": -84.4281,
       "country": "US",
-      "prefixes": 108,
-      "operators": {
-        "starlink": 108
-      }
-    },
-    {
-      "code": "lndngbr1",
-      "iata": "LHR",
-      "lat": 51.4707,
-      "lon": -0.4599,
-      "country": "GB",
       "prefixes": 108,
       "operators": {
         "starlink": 108
@@ -2721,17 +2728,6 @@
       }
     },
     {
-      "code": "mlnnita1",
-      "iata": "MXP",
-      "lat": 45.6306,
-      "lon": 8.7281,
-      "country": "IT",
-      "prefixes": 95,
-      "operators": {
-        "starlink": 95
-      }
-    },
-    {
       "code": "qrtomex1",
       "iata": "QRO",
       "lat": 20.6188,
@@ -2759,6 +2755,17 @@
       "lat": 40.7772,
       "lon": -73.8726,
       "country": "US",
+      "prefixes": 93,
+      "operators": {
+        "starlink": 93
+      }
+    },
+    {
+      "code": "mlnnita1",
+      "iata": "MXP",
+      "lat": 45.6306,
+      "lon": 8.7281,
+      "country": "IT",
       "prefixes": 93,
       "operators": {
         "starlink": 93
@@ -2864,17 +2871,6 @@
       }
     },
     {
-      "code": "mntlcan1",
-      "iata": "YUL",
-      "lat": 45.4678,
-      "lon": -73.7423,
-      "country": "CA",
-      "prefixes": 59,
-      "operators": {
-        "starlink": 59
-      }
-    },
-    {
       "code": "sltyutx1",
       "iata": "PVU",
       "lat": 40.2189,
@@ -2886,14 +2882,14 @@
       }
     },
     {
-      "code": "dnvrcox1",
-      "iata": "DEN",
-      "lat": 39.86,
-      "lon": -104.6738,
-      "country": "US",
-      "prefixes": 58,
+      "code": "mntlcan1",
+      "iata": "YUL",
+      "lat": 45.4678,
+      "lon": -73.7423,
+      "country": "CA",
+      "prefixes": 59,
       "operators": {
-        "starlink": 58
+        "starlink": 59
       }
     },
     {
@@ -2902,9 +2898,20 @@
       "lat": -12.0219,
       "lon": -77.1143,
       "country": "PE",
-      "prefixes": 56,
+      "prefixes": 58,
       "operators": {
-        "starlink": 56
+        "starlink": 58
+      }
+    },
+    {
+      "code": "dnvrcox1",
+      "iata": "DEN",
+      "lat": 39.86,
+      "lon": -104.6738,
+      "country": "US",
+      "prefixes": 58,
+      "operators": {
+        "starlink": 58
       }
     },
     {
@@ -3062,11 +3069,11 @@
       }
     },
     {
-      "code": "mclntxx1",
-      "iata": "MFE",
-      "lat": 26.1761,
-      "lon": -98.238,
-      "country": "US",
+      "code": "prtebra1",
+      "iata": "POA",
+      "lat": -29.994,
+      "lon": -51.1675,
+      "country": "BR",
       "prefixes": 22,
       "operators": {
         "starlink": 22
@@ -3084,25 +3091,14 @@
       }
     },
     {
-      "code": "prtebra1",
-      "iata": "POA",
-      "lat": -29.994,
-      "lon": -51.1675,
-      "country": "BR",
+      "code": "mclntxx1",
+      "iata": "MFE",
+      "lat": 26.1761,
+      "lon": -98.238,
+      "country": "US",
       "prefixes": 22,
       "operators": {
         "starlink": 22
-      }
-    },
-    {
-      "code": "srbaidn2",
-      "iata": "SUB",
-      "lat": -7.3798,
-      "lon": 112.787,
-      "country": "ID",
-      "prefixes": 21,
-      "operators": {
-        "starlink": 21
       }
     },
     {
@@ -3111,6 +3107,17 @@
       "lat": 19.0887,
       "lon": 72.8679,
       "country": "IN",
+      "prefixes": 21,
+      "operators": {
+        "starlink": 21
+      }
+    },
+    {
+      "code": "srbaidn2",
+      "iata": "SUB",
+      "lat": -7.3798,
+      "lon": 112.787,
+      "country": "ID",
       "prefixes": 21,
       "operators": {
         "starlink": 21
@@ -3128,10 +3135,10 @@
       }
     },
     {
-      "code": "klkaind1",
-      "iata": "CCU",
-      "lat": 22.654,
-      "lon": 88.4477,
+      "code": "dlhiind1",
+      "iata": "DEL",
+      "lat": 28.5556,
+      "lon": 77.0952,
       "country": "IN",
       "prefixes": 17,
       "operators": {
@@ -3139,10 +3146,10 @@
       }
     },
     {
-      "code": "dlhiind1",
-      "iata": "DEL",
-      "lat": 28.5556,
-      "lon": 77.0952,
+      "code": "klkaind1",
+      "iata": "CCU",
+      "lat": 22.654,
+      "lon": 88.4477,
       "country": "IN",
       "prefixes": 17,
       "operators": {
@@ -3161,22 +3168,22 @@
       }
     },
     {
-      "code": "btmmidn1",
-      "iata": "BTH",
-      "lat": 1.121,
-      "lon": 104.119,
-      "country": "ID",
+      "code": "drwnaus1",
+      "iata": "DRW",
+      "lat": -12.415,
+      "lon": 130.8818,
+      "country": "AU",
       "prefixes": 13,
       "operators": {
         "starlink": 13
       }
     },
     {
-      "code": "drwnaus1",
-      "iata": "DRW",
-      "lat": -12.415,
-      "lon": 130.8818,
-      "country": "AU",
+      "code": "btmmidn1",
+      "iata": "BTH",
+      "lat": 1.121,
+      "lon": 104.119,
+      "country": "ID",
       "prefixes": 13,
       "operators": {
         "starlink": 13
@@ -3191,6 +3198,17 @@
       "prefixes": 11,
       "operators": {
         "starlink": 11
+      }
+    },
+    {
+      "code": "snjnprx1",
+      "iata": "SJU",
+      "lat": 18.4394,
+      "lon": -66.0018,
+      "country": "PR",
+      "prefixes": 9,
+      "operators": {
+        "starlink": 9
       }
     },
     {
@@ -3235,17 +3253,6 @@
       "prefixes": 5,
       "operators": {
         "starlink": 5
-      }
-    },
-    {
-      "code": "snjnprx1",
-      "iata": "SJU",
-      "lat": 18.4394,
-      "lon": -66.0018,
-      "country": "PR",
-      "prefixes": 3,
-      "operators": {
-        "starlink": 3
       }
     }
   ],
@@ -3334,13 +3341,18 @@
   "operators": [
     {
       "name": "starlink",
-      "count": 16151,
+      "count": 16158,
       "orbit_class": "leo"
     },
     {
       "name": "viasat",
-      "count": 708,
+      "count": 5049,
       "orbit_class": "geo_or_hybrid_satellite"
+    },
+    {
+      "name": "turksat",
+      "count": 983,
+      "orbit_class": "geo"
     },
     {
       "name": "hughes",
@@ -3371,6 +3383,11 @@
       "name": "intelsat",
       "count": 94,
       "orbit_class": "geo_or_multi_orbit"
+    },
+    {
+      "name": "yahsat",
+      "count": 88,
+      "orbit_class": "geo"
     },
     {
       "name": "esa",
@@ -3404,7 +3421,7 @@
     },
     {
       "name": "telesat",
-      "count": 36,
+      "count": 44,
       "orbit_class": "geo_or_hybrid_satellite"
     },
     {
@@ -3434,7 +3451,7 @@
     },
     {
       "name": "avanti",
-      "count": 23,
+      "count": 22,
       "orbit_class": "geo"
     },
     {
@@ -3448,6 +3465,11 @@
       "orbit_class": "leo"
     },
     {
+      "name": "usap",
+      "count": 19,
+      "orbit_class": "geo_mss"
+    },
+    {
       "name": "nasa_jpl",
       "count": 15,
       "orbit_class": "deep_space"
@@ -3456,6 +3478,11 @@
       "name": "panasonic_avionics",
       "count": 14,
       "orbit_class": "mixed_satellite"
+    },
+    {
+      "name": "telespazio",
+      "count": 13,
+      "orbit_class": "geo"
     },
     {
       "name": "omniaccess",
@@ -3471,6 +3498,11 @@
       "name": "iridium",
       "count": 11,
       "orbit_class": "leo"
+    },
+    {
+      "name": "thuraya",
+      "count": 10,
+      "orbit_class": "geo_mss"
     },
     {
       "name": "itc_global",
@@ -3498,14 +3530,14 @@
       "orbit_class": "geo"
     },
     {
-      "name": "kuiper",
-      "count": 4,
-      "orbit_class": "leo"
-    },
-    {
       "name": "satcom_direct",
       "count": 4,
       "orbit_class": "mixed_satellite"
+    },
+    {
+      "name": "kuiper",
+      "count": 4,
+      "orbit_class": "leo"
     },
     {
       "name": "caprock",
@@ -3523,7 +3555,17 @@
       "orbit_class": "leo"
     },
     {
-      "name": "royal_caribbean",
+      "name": "rignet",
+      "count": 1,
+      "orbit_class": "geo"
+    },
+    {
+      "name": "carnival",
+      "count": 1,
+      "orbit_class": "mixed_satellite"
+    },
+    {
+      "name": "thales_avionics",
       "count": 1,
       "orbit_class": "mixed_satellite"
     },
@@ -3533,17 +3575,7 @@
       "orbit_class": "leo"
     },
     {
-      "name": "spacex_infrastructure",
-      "count": 1,
-      "orbit_class": "leo"
-    },
-    {
-      "name": "carnival",
-      "count": 1,
-      "orbit_class": "mixed_satellite"
-    },
-    {
-      "name": "gogo_business_aviation",
+      "name": "royal_caribbean",
       "count": 1,
       "orbit_class": "mixed_satellite"
     },
@@ -3553,9 +3585,14 @@
       "orbit_class": "mixed_satellite"
     },
     {
-      "name": "rignet",
+      "name": "spacex_infrastructure",
       "count": 1,
-      "orbit_class": "geo"
+      "orbit_class": "leo"
+    },
+    {
+      "name": "gogo_business_aviation",
+      "count": 1,
+      "orbit_class": "mixed_satellite"
     }
   ],
   "orbits": [
@@ -3576,7 +3613,7 @@
       "color": "#8b5cf6"
     },
     {
-      "operator": "hughes",
+      "operator": "turksat",
       "orbit_class": "geo",
       "inclination": 0,
       "altitude_km": 35786,
@@ -3584,7 +3621,7 @@
       "color": "#14b8a6"
     },
     {
-      "operator": "nbn_sky_muster",
+      "operator": "hughes",
       "orbit_class": "geo",
       "inclination": 0,
       "altitude_km": 35786,
@@ -3592,47 +3629,47 @@
       "color": "#f59e0b"
     },
     {
-      "operator": "eutelsat_skylogic",
-      "orbit_class": "geo_or_hybrid_satellite",
+      "operator": "nbn_sky_muster",
+      "orbit_class": "geo",
       "inclination": 0,
       "altitude_km": 35786,
       "phase": 148,
       "color": "#ef4444"
     },
     {
-      "operator": "gilat_telecom",
-      "orbit_class": "geo",
+      "operator": "eutelsat_skylogic",
+      "orbit_class": "geo_or_hybrid_satellite",
       "inclination": 0,
       "altitude_km": 35786,
       "phase": 185,
       "color": "#22c55e"
     },
     {
+      "operator": "gilat_telecom",
+      "orbit_class": "geo",
+      "inclination": 0,
+      "altitude_km": 35786,
+      "phase": 222,
+      "color": "#06b6d4"
+    },
+    {
       "operator": "speedcast",
       "orbit_class": "mixed_satellite",
       "inclination": 35,
       "altitude_km": 35786,
-      "phase": 222,
-      "color": "#06b6d4"
+      "phase": 259,
+      "color": "#eab308"
     },
     {
       "operator": "intelsat",
       "orbit_class": "geo_or_multi_orbit",
       "inclination": 0,
       "altitude_km": 35786,
-      "phase": 259,
-      "color": "#eab308"
-    },
-    {
-      "operator": "esa",
-      "orbit_class": "mixed_satellite",
-      "inclination": 35,
-      "altitude_km": 35786,
       "phase": 296,
       "color": "#c084fc"
     },
     {
-      "operator": "china_satcom",
+      "operator": "yahsat",
       "orbit_class": "geo",
       "inclination": 0,
       "altitude_km": 35786,
@@ -3640,7 +3677,7 @@
       "color": "#f97316"
     },
     {
-      "operator": "anuvu",
+      "operator": "esa",
       "orbit_class": "mixed_satellite",
       "inclination": 35,
       "altitude_km": 35786,
@@ -3648,31 +3685,31 @@
       "color": "#a3e635"
     },
     {
-      "operator": "kvh",
-      "orbit_class": "mixed_satellite",
-      "inclination": 35,
+      "operator": "china_satcom",
+      "orbit_class": "geo",
+      "inclination": 0,
       "altitude_km": 35786,
       "phase": 47,
       "color": "#fb7185"
     },
     {
-      "operator": "inmarsat",
-      "orbit_class": "geo_or_hybrid_satellite",
-      "inclination": 0,
+      "operator": "anuvu",
+      "orbit_class": "mixed_satellite",
+      "inclination": 35,
       "altitude_km": 35786,
       "phase": 84,
       "color": "#38bdf8"
     },
     {
-      "operator": "gazprom_space_systems",
-      "orbit_class": "geo",
-      "inclination": 0,
+      "operator": "kvh",
+      "orbit_class": "mixed_satellite",
+      "inclination": 35,
       "altitude_km": 35786,
       "phase": 121,
       "color": "#8b5cf6"
     },
     {
-      "operator": "telesat",
+      "operator": "inmarsat",
       "orbit_class": "geo_or_hybrid_satellite",
       "inclination": 0,
       "altitude_km": 35786,
@@ -3680,7 +3717,7 @@
       "color": "#14b8a6"
     },
     {
-      "operator": "hispasat",
+      "operator": "gazprom_space_systems",
       "orbit_class": "geo",
       "inclination": 0,
       "altitude_km": 35786,
@@ -3688,15 +3725,15 @@
       "color": "#f59e0b"
     },
     {
-      "operator": "marlink",
-      "orbit_class": "mixed_satellite",
-      "inclination": 35,
+      "operator": "telesat",
+      "orbit_class": "geo_or_hybrid_satellite",
+      "inclination": 0,
       "altitude_km": 35786,
       "phase": 232,
       "color": "#ef4444"
     },
     {
-      "operator": "rscc",
+      "operator": "hispasat",
       "orbit_class": "geo",
       "inclination": 0,
       "altitude_km": 35786,
@@ -3704,15 +3741,15 @@
       "color": "#22c55e"
     },
     {
-      "operator": "bentley_walker",
-      "orbit_class": "geo",
-      "inclination": 0,
+      "operator": "marlink",
+      "orbit_class": "mixed_satellite",
+      "inclination": 35,
       "altitude_km": 35786,
       "phase": 306,
       "color": "#06b6d4"
     },
     {
-      "operator": "kacific",
+      "operator": "rscc",
       "orbit_class": "geo",
       "inclination": 0,
       "altitude_km": 35786,
@@ -3720,7 +3757,7 @@
       "color": "#eab308"
     },
     {
-      "operator": "avanti",
+      "operator": "bentley_walker",
       "orbit_class": "geo",
       "inclination": 0,
       "altitude_km": 35786,
@@ -3728,63 +3765,63 @@
       "color": "#c084fc"
     },
     {
+      "operator": "kacific",
+      "orbit_class": "geo",
+      "inclination": 0,
+      "altitude_km": 35786,
+      "phase": 57,
+      "color": "#f97316"
+    },
+    {
+      "operator": "avanti",
+      "orbit_class": "geo",
+      "inclination": 0,
+      "altitude_km": 35786,
+      "phase": 94,
+      "color": "#a3e635"
+    },
+    {
       "operator": "ses_o3b",
       "orbit_class": "meo",
       "inclination": 0,
       "altitude_km": 8063,
-      "phase": 57,
-      "color": "#f97316"
+      "phase": 131,
+      "color": "#fb7185"
     },
     {
       "operator": "oneweb",
       "orbit_class": "leo",
       "inclination": 53,
       "altitude_km": 550,
-      "phase": 94,
-      "color": "#a3e635"
+      "phase": 168,
+      "color": "#38bdf8"
+    },
+    {
+      "operator": "usap",
+      "orbit_class": "geo_mss",
+      "inclination": 0,
+      "altitude_km": 35786,
+      "phase": 205,
+      "color": "#8b5cf6"
     },
     {
       "operator": "nasa_jpl",
       "orbit_class": "deep_space",
       "inclination": 28.5,
       "altitude_km": 384400,
-      "phase": 131,
-      "color": "#fb7185"
+      "phase": 242,
+      "color": "#14b8a6"
     },
     {
       "operator": "panasonic_avionics",
       "orbit_class": "mixed_satellite",
       "inclination": 35,
       "altitude_km": 35786,
-      "phase": 168,
-      "color": "#38bdf8"
-    },
-    {
-      "operator": "omniaccess",
-      "orbit_class": "mixed_satellite",
-      "inclination": 35,
-      "altitude_km": 35786,
-      "phase": 205,
-      "color": "#8b5cf6"
-    },
-    {
-      "operator": "navarino",
-      "orbit_class": "mixed_satellite",
-      "inclination": 35,
-      "altitude_km": 35786,
-      "phase": 242,
-      "color": "#14b8a6"
-    },
-    {
-      "operator": "iridium",
-      "orbit_class": "leo",
-      "inclination": 87.9,
-      "altitude_km": 1200,
       "phase": 279,
       "color": "#f59e0b"
     },
     {
-      "operator": "itc_global",
+      "operator": "telespazio",
       "orbit_class": "geo",
       "inclination": 0,
       "altitude_km": 35786,
@@ -3792,79 +3829,79 @@
       "color": "#ef4444"
     },
     {
-      "operator": "sky_perfect_jsat",
-      "orbit_class": "geo",
-      "inclination": 0,
+      "operator": "omniaccess",
+      "orbit_class": "mixed_satellite",
+      "inclination": 35,
       "altitude_km": 35786,
       "phase": 353,
       "color": "#22c55e"
     },
     {
-      "operator": "tampnet",
-      "orbit_class": "hybrid_satellite_offshore",
+      "operator": "navarino",
+      "orbit_class": "mixed_satellite",
       "inclination": 35,
       "altitude_km": 35786,
       "phase": 30,
       "color": "#06b6d4"
     },
     {
-      "operator": "castor_marine",
-      "orbit_class": "mixed_satellite",
-      "inclination": 35,
-      "altitude_km": 35786,
+      "operator": "iridium",
+      "orbit_class": "leo",
+      "inclination": 87.9,
+      "altitude_km": 1200,
       "phase": 67,
       "color": "#eab308"
     },
     {
-      "operator": "kt_sat",
-      "orbit_class": "geo",
+      "operator": "thuraya",
+      "orbit_class": "geo_mss",
       "inclination": 0,
       "altitude_km": 35786,
       "phase": 104,
       "color": "#c084fc"
     },
     {
-      "operator": "kuiper",
-      "orbit_class": "leo",
-      "inclination": 87.9,
-      "altitude_km": 1200,
+      "operator": "itc_global",
+      "orbit_class": "geo",
+      "inclination": 0,
+      "altitude_km": 35786,
       "phase": 141,
       "color": "#f97316"
     },
     {
-      "operator": "satcom_direct",
-      "orbit_class": "mixed_satellite",
-      "inclination": 35,
+      "operator": "sky_perfect_jsat",
+      "orbit_class": "geo",
+      "inclination": 0,
       "altitude_km": 35786,
       "phase": 178,
       "color": "#a3e635"
     },
     {
-      "operator": "caprock",
-      "orbit_class": "geo",
-      "inclination": 0,
+      "operator": "tampnet",
+      "orbit_class": "hybrid_satellite_offshore",
+      "inclination": 35,
       "altitude_km": 35786,
       "phase": 215,
       "color": "#fb7185"
     },
     {
-      "operator": "intelsat_general",
-      "orbit_class": "geo_or_hybrid_satellite",
-      "inclination": 0,
+      "operator": "castor_marine",
+      "orbit_class": "mixed_satellite",
+      "inclination": 35,
       "altitude_km": 35786,
       "phase": 252,
       "color": "#38bdf8"
     },
     {
-      "operator": "rocket_lab",
-      "orbit_class": "leo",
-      "inclination": 87.9,
-      "altitude_km": 1200,
+      "operator": "kt_sat",
+      "orbit_class": "geo",
+      "inclination": 0,
+      "altitude_km": 35786,
       "phase": 289,
       "color": "#8b5cf6"
     },
     {
-      "operator": "royal_caribbean",
+      "operator": "satcom_direct",
       "orbit_class": "mixed_satellite",
       "inclination": 35,
       "altitude_km": 35786,
@@ -3872,7 +3909,7 @@
       "color": "#14b8a6"
     },
     {
-      "operator": "swarm",
+      "operator": "kuiper",
       "orbit_class": "leo",
       "inclination": 87.9,
       "altitude_km": 1200,
@@ -3880,44 +3917,92 @@
       "color": "#f59e0b"
     },
     {
-      "operator": "spacex_infrastructure",
-      "orbit_class": "leo",
-      "inclination": 53,
-      "altitude_km": 550,
+      "operator": "caprock",
+      "orbit_class": "geo",
+      "inclination": 0,
+      "altitude_km": 35786,
       "phase": 40,
       "color": "#ef4444"
     },
     {
-      "operator": "carnival",
-      "orbit_class": "mixed_satellite",
-      "inclination": 35,
+      "operator": "intelsat_general",
+      "orbit_class": "geo_or_hybrid_satellite",
+      "inclination": 0,
       "altitude_km": 35786,
       "phase": 77,
       "color": "#22c55e"
     },
     {
-      "operator": "gogo_business_aviation",
-      "orbit_class": "mixed_satellite",
-      "inclination": 35,
-      "altitude_km": 35786,
+      "operator": "rocket_lab",
+      "orbit_class": "leo",
+      "inclination": 53,
+      "altitude_km": 550,
       "phase": 114,
       "color": "#06b6d4"
-    },
-    {
-      "operator": "nsslglobal",
-      "orbit_class": "mixed_satellite",
-      "inclination": 35,
-      "altitude_km": 35786,
-      "phase": 151,
-      "color": "#eab308"
     },
     {
       "operator": "rignet",
       "orbit_class": "geo",
       "inclination": 0,
       "altitude_km": 35786,
+      "phase": 151,
+      "color": "#eab308"
+    },
+    {
+      "operator": "carnival",
+      "orbit_class": "mixed_satellite",
+      "inclination": 35,
+      "altitude_km": 35786,
       "phase": 188,
       "color": "#c084fc"
+    },
+    {
+      "operator": "thales_avionics",
+      "orbit_class": "mixed_satellite",
+      "inclination": 35,
+      "altitude_km": 35786,
+      "phase": 225,
+      "color": "#f97316"
+    },
+    {
+      "operator": "swarm",
+      "orbit_class": "leo",
+      "inclination": 53,
+      "altitude_km": 550,
+      "phase": 262,
+      "color": "#a3e635"
+    },
+    {
+      "operator": "royal_caribbean",
+      "orbit_class": "mixed_satellite",
+      "inclination": 35,
+      "altitude_km": 35786,
+      "phase": 299,
+      "color": "#fb7185"
+    },
+    {
+      "operator": "nsslglobal",
+      "orbit_class": "mixed_satellite",
+      "inclination": 35,
+      "altitude_km": 35786,
+      "phase": 336,
+      "color": "#38bdf8"
+    },
+    {
+      "operator": "spacex_infrastructure",
+      "orbit_class": "leo",
+      "inclination": 87.9,
+      "altitude_km": 1200,
+      "phase": 13,
+      "color": "#8b5cf6"
+    },
+    {
+      "operator": "gogo_business_aviation",
+      "orbit_class": "mixed_satellite",
+      "inclination": 35,
+      "altitude_km": 35786,
+      "phase": 50,
+      "color": "#14b8a6"
     }
   ]
 }
