@@ -1697,7 +1697,7 @@ prefix,geoip_country,geoip_region,geoip_city,in_pops_csv,pop_code,bgp_announced,
 150.228.47.0/24,SI,SI-061,Ljubljana,true,sfiabgr1,false,,planned_not_announced
 150.228.48.0/23,,,,false,,false,14593,bgp_only
 150.228.48.0/24,GE,GE-TB,Tbilisi,true,sfiabgr1,false,,planned_not_announced
-150.228.49.0/24,GE,GE-TB,Tbilisi,true,sfiabgr1,false,,planned_not_announced
+150.228.49.0/24,GE,GE-TB,Tbilisi,true,sfiabgr1,true,14593,announced
 150.228.5.0/24,UA,UA-30,Kyiv,true,wrswpol1,false,,planned_not_announced
 150.228.50.0/23,,,,false,,false,14593,bgp_only
 150.228.50.0/24,MT,MT-60,Valletta,true,mlnnita1,false,,planned_not_announced
@@ -2779,7 +2779,7 @@ prefix,geoip_country,geoip_region,geoip_city,in_pops_csv,pop_code,bgp_announced,
 179.238.113.0/24,BR,BR-SP,Sao Paulo,true,splobra1,true,14593,announced
 179.238.114.0/23,,,,false,,false,14593,bgp_only
 179.238.114.0/24,BR,BR-SP,Sao Paulo,true,splobra1,false,,planned_not_announced
-179.238.115.0/24,BR,BR-SP,Sao Paulo,true,splobra1,false,,planned_not_announced
+179.238.115.0/24,BR,BR-SP,Sao Paulo,true,splobra1,true,14593,announced
 179.238.116.0/23,,,,false,,false,14593,bgp_only
 179.238.116.0/24,BR,BR-CE,Fortaleza,true,frtabra1,false,,planned_not_announced
 179.238.117.0/24,BR,BR-CE,Fortaleza,true,frtabra1,false,,planned_not_announced
@@ -2903,6 +2903,7 @@ prefix,geoip_country,geoip_region,geoip_city,in_pops_csv,pop_code,bgp_announced,
 179.238.188.0/24,MX,MX-CMX,Mexico City,true,mmmiflx1,false,,planned_not_announced
 179.238.189.0/24,MX,MX-CMX,Mexico City,true,mmmiflx1,false,,planned_not_announced
 179.238.19.0/24,BR,BR-CE,Fortaleza,true,frtabra1,false,,planned_not_announced
+179.238.190.0/23,,,,false,,false,14593,bgp_only
 179.238.190.0/24,CL,CL-RM,Santiago,true,limaper1,false,,planned_not_announced
 179.238.191.0/24,CL,CL-RM,Santiago,true,limaper1,false,,planned_not_announced
 179.238.2.0/23,,,,false,,false,14593,bgp_only
@@ -3517,7 +3518,6 @@ prefix,geoip_country,geoip_region,geoip_city,in_pops_csv,pop_code,bgp_announced,
 179.65.39.0/24,IN,IN-DL,Delhi,true,dlhiind1,false,,planned_not_announced
 179.65.4.0/23,,,,false,,false,14593,bgp_only
 179.65.4.0/24,IN,IN-TN,Chennai,true,chniind1,false,,planned_not_announced
-179.65.40.0/23,,,,false,,false,14593,bgp_only
 179.65.40.0/24,IN,IN-DL,Delhi,true,dlhiind1,false,,planned_not_announced
 179.65.41.0/24,IN,IN-DL,Delhi,true,dlhiind1,false,,planned_not_announced
 179.65.42.0/23,,,,false,,false,14593,bgp_only
@@ -3730,7 +3730,7 @@ prefix,geoip_country,geoip_region,geoip_city,in_pops_csv,pop_code,bgp_announced,
 202.65.232.0/22,,,,false,,false,45700,bgp_only
 202.65.232.0/24,ID,ID-JI,Surabaya,true,srbaidn2,false,,planned_not_announced
 202.65.233.0/24,ID,ID-JI,Surabaya,true,srbaidn2,false,,planned_not_announced
-202.65.234.0/24,ID,ID-JI,Surabaya,true,srbaidn2,true,45700,announced
+202.65.234.0/24,ID,ID-JI,Surabaya,true,srbaidn2,false,,planned_not_announced
 202.65.235.0/24,ID,ID-JI,Surabaya,true,srbaidn2,false,,planned_not_announced
 202.65.236.0/24,,,,false,,false,45700,bgp_only
 202.65.236.0/25,ID,ID-JK,Jakarta,true,jtnaidn2,false,,planned_not_announced
@@ -11460,6 +11460,8 @@ prefix,geoip_country,geoip_region,geoip_city,in_pops_csv,pop_code,bgp_announced,
 2605:59c7:a000:ffd::/64,US,US-MT,Great Falls,false,,false,,planned_not_announced
 2605:59c7:a000:ffe::/64,CN,CN-SN,Xi'an,false,,false,,planned_not_announced
 2605:59c7:a000:fff::/64,US,US-AL,Jasper,false,,false,,planned_not_announced
+2605:59c7:cd68::/48,,,,false,,false,14593,bgp_only
+2605:59c7:cd6a::/48,,,,false,,false,14593,bgp_only
 2605:59c7:cd6b::/48,,,,false,,false,14593,bgp_only
 2605:59c7:e000::/48,,,,false,,false,14593,bgp_only
 2605:59c7:e001::/48,,,,false,,false,14593,bgp_only
@@ -15299,17 +15301,17 @@ prefix,geoip_country,geoip_region,geoip_city,in_pops_csv,pop_code,bgp_announced,
 9.170.16.0/23,,,,false,,false,14593,bgp_only
 9.170.16.0/24,US,US-MI,Detroit,true,chcoilx1,false,,planned_not_announced
 9.170.160.0/23,,,,false,,false,14593,bgp_only
-9.170.160.0/24,PR,,San Juan,true,mmmiflx1,false,,planned_not_announced
-9.170.161.0/24,PR,,San Juan,true,mmmiflx1,false,,planned_not_announced
+9.170.160.0/24,PR,,San Juan,true,snjnprx1,false,,planned_not_announced
+9.170.161.0/24,PR,,San Juan,true,snjnprx1,false,,planned_not_announced
 9.170.162.0/23,,,,false,,false,14593,bgp_only
-9.170.162.0/24,PR,,San Juan,true,mmmiflx1,false,,planned_not_announced
-9.170.163.0/24,PR,,San Juan,true,mmmiflx1,false,,planned_not_announced
+9.170.162.0/24,PR,,San Juan,true,snjnprx1,false,,planned_not_announced
+9.170.163.0/24,PR,,San Juan,true,snjnprx1,false,,planned_not_announced
 9.170.164.0/23,,,,false,,false,14593,bgp_only
-9.170.164.0/24,PR,,San Juan,true,mmmiflx1,false,,planned_not_announced
-9.170.165.0/24,PR,,San Juan,true,mmmiflx1,false,,planned_not_announced
+9.170.164.0/24,PR,,San Juan,true,snjnprx1,false,,planned_not_announced
+9.170.165.0/24,PR,,San Juan,true,snjnprx1,false,,planned_not_announced
 9.170.166.0/23,,,,false,,false,14593,bgp_only
-9.170.166.0/24,JM,JM-01,Kingston,true,mmmiflx1,false,,planned_not_announced
-9.170.167.0/24,JM,JM-01,Kingston,true,mmmiflx1,false,,planned_not_announced
+9.170.166.0/24,JM,JM-01,Kingston,true,snjnprx1,false,,planned_not_announced
+9.170.167.0/24,JM,JM-01,Kingston,true,snjnprx1,false,,planned_not_announced
 9.170.168.0/23,,,,false,,false,14593,bgp_only
 9.170.168.0/24,JM,JM-01,Kingston,true,mmmiflx1,false,,planned_not_announced
 9.170.169.0/24,JM,JM-01,Kingston,true,mmmiflx1,false,,planned_not_announced
@@ -15324,19 +15326,19 @@ prefix,geoip_country,geoip_region,geoip_city,in_pops_csv,pop_code,bgp_announced,
 9.170.174.0/24,DO,DO-01,Santo Domingo,true,mmmiflx1,false,,planned_not_announced
 9.170.175.0/24,DO,DO-01,Santo Domingo,true,mmmiflx1,false,,planned_not_announced
 9.170.176.0/23,,,,false,,false,14593,bgp_only
-9.170.176.0/24,HT,HT-OU,Port-au-Prince,true,mmmiflx1,false,,planned_not_announced
-9.170.177.0/24,HT,HT-OU,Port-au-Prince,true,mmmiflx1,false,,planned_not_announced
+9.170.176.0/24,HT,HT-OU,Port-au-Prince,true,snjnprx1,false,,planned_not_announced
+9.170.177.0/24,HT,HT-OU,Port-au-Prince,true,snjnprx1,false,,planned_not_announced
 9.170.178.0/23,,,,false,,false,14593,bgp_only
-9.170.178.0/24,HT,HT-OU,Port-au-Prince,true,mmmiflx1,false,,planned_not_announced
-9.170.179.0/24,HT,HT-OU,Port-au-Prince,true,mmmiflx1,false,,planned_not_announced
+9.170.178.0/24,HT,HT-OU,Port-au-Prince,true,snjnprx1,false,,planned_not_announced
+9.170.179.0/24,HT,HT-OU,Port-au-Prince,true,snjnprx1,false,,planned_not_announced
 9.170.18.0/23,,,,false,,false,14593,bgp_only
 9.170.18.0/24,US,US-WI,Milwaukee,true,chcoilx1,false,,planned_not_announced
 9.170.180.0/23,,,,false,,false,14593,bgp_only
-9.170.180.0/24,HT,HT-OU,Port-au-Prince,true,mmmiflx1,false,,planned_not_announced
-9.170.181.0/24,HT,HT-OU,Port-au-Prince,true,mmmiflx1,false,,planned_not_announced
+9.170.180.0/24,HT,HT-OU,Port-au-Prince,true,snjnprx1,false,,planned_not_announced
+9.170.181.0/24,HT,HT-OU,Port-au-Prince,true,snjnprx1,false,,planned_not_announced
 9.170.182.0/23,,,,false,,false,14593,bgp_only
-9.170.182.0/24,PR,,San Juan,true,mmmiflx1,false,,planned_not_announced
-9.170.183.0/24,PR,,San Juan,true,mmmiflx1,false,,planned_not_announced
+9.170.182.0/24,PR,,San Juan,true,snjnprx1,false,,planned_not_announced
+9.170.183.0/24,PR,,San Juan,true,snjnprx1,false,,planned_not_announced
 9.170.184.0/23,,,,false,,false,14593,bgp_only
 9.170.184.0/24,MQ,,Fort-de-France,true,mmmiflx1,false,,planned_not_announced
 9.170.185.0/24,MQ,,Fort-de-France,true,mmmiflx1,false,,planned_not_announced
@@ -15759,6 +15761,7 @@ prefix,geoip_country,geoip_region,geoip_city,in_pops_csv,pop_code,bgp_announced,
 9.246.206.0/23,,,,false,,false,14593,bgp_only
 9.246.206.0/24,BG,BG-22,Sofia,true,sfiabgr1,false,,planned_not_announced
 9.246.207.0/24,BG,BG-22,Sofia,true,sfiabgr1,false,,planned_not_announced
+9.246.208.0/23,,,,false,,false,14593,bgp_only
 9.246.208.0/24,YE,YE-AD,Aden,true,nrbiken1,false,,planned_not_announced
 9.246.209.0/24,YE,YE-AD,Aden,true,nrbiken1,false,,planned_not_announced
 9.246.21.0/24,ES,ES-MD,Madrid,true,mdrdesp1,false,,planned_not_announced

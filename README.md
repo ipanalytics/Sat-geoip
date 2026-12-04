@@ -65,10 +65,10 @@ The resolver applies fixed precedence rules:
 <!-- SAT_GEOIP_STATS_START -->
 | Dataset metric | Count |
 |---|---:|
-| Prefixes | 24930 |
-| Announced prefixes | 11647 |
-| GeoFeed-only prefixes | 13283 |
-| BGP-only prefixes | 10504 |
+| Prefixes | 24934 |
+| Announced prefixes | 11652 |
+| GeoFeed-only prefixes | 13282 |
+| BGP-only prefixes | 10507 |
 | Prefixes with PoP assignment | 4163 |
 | Ground station claims | 0 |
 
@@ -102,7 +102,7 @@ The resolver applies fixed precedence rules:
 | `marlink` | 30 |
 | `nasa_jpl` | 15 |
 | `navarino` | 11 |
-| `nbn_sky_muster` | 480 |
+| `nbn_sky_muster` | 481 |
 | `nsslglobal` | 1 |
 | `omniaccess` | 13 |
 | `oneweb` | 20 |
@@ -116,7 +116,7 @@ The resolver applies fixed precedence rules:
 | `sky_perfect_jsat` | 6 |
 | `spacex_infrastructure` | 1 |
 | `speedcast` | 113 |
-| `starlink` | 16158 |
+| `starlink` | 16161 |
 | `swarm` | 1 |
 | `tampnet` | 6 |
 | `telesat` | 44 |
@@ -133,12 +133,12 @@ The resolver applies fixed precedence rules:
 | Name | Count |
 |---|---:|
 | `deep_space` | 15 |
-| `geo` | 2733 |
+| `geo` | 2734 |
 | `geo_mss` | 29 |
 | `geo_or_hybrid_satellite` | 5424 |
 | `geo_or_multi_orbit` | 94 |
 | `hybrid_satellite_offshore` | 6 |
-| `leo` | 16197 |
+| `leo` | 16200 |
 | `meo` | 21 |
 | `mixed_satellite` | 411 |
 <!-- SAT_GEOIP_STATS_END -->

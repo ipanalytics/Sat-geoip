@@ -4,12 +4,12 @@ Generated artifacts for the current sat-geoip dataset build.
 
 | Metric | Count |
 |---|---:|
-| Prefixes | 24930 |
-| Announced prefixes | 11647 |
-| GeoFeed-only prefixes | 13283 |
-| BGP-only prefixes | 10504 |
+| Prefixes | 24934 |
+| Announced prefixes | 11652 |
+| GeoFeed-only prefixes | 13282 |
+| BGP-only prefixes | 10507 |
 | Prefixes with PoP assignment | 4163 |
-| Active user claims | 11647 |
+| Active user claims | 11652 |
 | Ground station claims | 0 |
 
 ## Operators
@@ -42,7 +42,7 @@ Generated artifacts for the current sat-geoip dataset build.
 | `marlink` | 30 |
 | `nasa_jpl` | 15 |
 | `navarino` | 11 |
-| `nbn_sky_muster` | 480 |
+| `nbn_sky_muster` | 481 |
 | `nsslglobal` | 1 |
 | `omniaccess` | 13 |
 | `oneweb` | 20 |
@@ -56,7 +56,7 @@ Generated artifacts for the current sat-geoip dataset build.
 | `sky_perfect_jsat` | 6 |
 | `spacex_infrastructure` | 1 |
 | `speedcast` | 113 |
-| `starlink` | 16158 |
+| `starlink` | 16161 |
 | `swarm` | 1 |
 | `tampnet` | 6 |
 | `telesat` | 44 |
@@ -74,12 +74,12 @@ Generated artifacts for the current sat-geoip dataset build.
 | Name | Count |
 |---|---:|
 | `deep_space` | 15 |
-| `geo` | 2733 |
+| `geo` | 2734 |
 | `geo_mss` | 29 |
 | `geo_or_hybrid_satellite` | 5424 |
 | `geo_or_multi_orbit` | 94 |
 | `hybrid_satellite_offshore` | 6 |
-| `leo` | 16197 |
+| `leo` | 16200 |
 | `meo` | 21 |
 | `mixed_satellite` | 411 |
 
@@ -88,15 +88,15 @@ Generated artifacts for the current sat-geoip dataset build.
 
 | Name | Count |
 |---|---:|
-| `bgp_announced` | 11647 |
-| `bgp_not_announced` | 13283 |
+| `bgp_announced` | 11652 |
+| `bgp_not_announced` | 13282 |
 | `geoip_invalid_country_city_pair` | 103 |
-| `geoip_valid` | 14426 |
-| `origin_asn_expected` | 11647 |
-| `pop_missing` | 10263 |
+| `geoip_valid` | 14427 |
+| `origin_asn_expected` | 11652 |
+| `pop_missing` | 10264 |
 | `pop_present` | 4163 |
-| `prefix_only_in_bgp` | 10504 |
-| `prefix_only_in_geofeed` | 13283 |
+| `prefix_only_in_bgp` | 10507 |
+| `prefix_only_in_geofeed` | 13282 |
 | `ptr_missing` | 4163 |
 
 
