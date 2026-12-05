@@ -65,10 +65,10 @@ The resolver applies fixed precedence rules:
 <!-- SAT_GEOIP_STATS_START -->
 | Dataset metric | Count |
 |---|---:|
-| Prefixes | 24934 |
-| Announced prefixes | 11652 |
-| GeoFeed-only prefixes | 13282 |
-| BGP-only prefixes | 10507 |
+| Prefixes | 24931 |
+| Announced prefixes | 11637 |
+| GeoFeed-only prefixes | 13294 |
+| BGP-only prefixes | 10504 |
 | Prefixes with PoP assignment | 4163 |
 | Ground station claims | 0 |
 
@@ -84,7 +84,7 @@ The resolver applies fixed precedence rules:
 | `castor_marine` | 6 |
 | `china_satcom` | 77 |
 | `esa` | 80 |
-| `eutelsat_skylogic` | 273 |
+| `eutelsat_skylogic` | 274 |
 | `gazprom_space_systems` | 54 |
 | `gilat_telecom` | 232 |
 | `gogo_business_aviation` | 1 |
@@ -111,12 +111,12 @@ The resolver applies fixed precedence rules:
 | `rocket_lab` | 2 |
 | `royal_caribbean` | 1 |
 | `rscc` | 29 |
-| `satcom_direct` | 4 |
+| `satcom_direct` | 3 |
 | `ses_o3b` | 21 |
 | `sky_perfect_jsat` | 6 |
 | `spacex_infrastructure` | 1 |
 | `speedcast` | 113 |
-| `starlink` | 16161 |
+| `starlink` | 16158 |
 | `swarm` | 1 |
 | `tampnet` | 6 |
 | `telesat` | 44 |
@@ -135,12 +135,12 @@ The resolver applies fixed precedence rules:
 | `deep_space` | 15 |
 | `geo` | 2734 |
 | `geo_mss` | 29 |
-| `geo_or_hybrid_satellite` | 5424 |
+| `geo_or_hybrid_satellite` | 5425 |
 | `geo_or_multi_orbit` | 94 |
 | `hybrid_satellite_offshore` | 6 |
-| `leo` | 16200 |
+| `leo` | 16197 |
 | `meo` | 21 |
-| `mixed_satellite` | 411 |
+| `mixed_satellite` | 410 |
 <!-- SAT_GEOIP_STATS_END -->
 
 The checked-in `outputs/` directory is generated from live public feeds. The example evidence fixture remains in the repository to exercise acceptance cases and deterministic tests.

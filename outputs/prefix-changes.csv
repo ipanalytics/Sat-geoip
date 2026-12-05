@@ -1,27 +1,36 @@
 prefix,change_type,changed_at,operator,previous_operator,bgp_state,previous_bgp_state,origin_asn,previous_origin_asn,pop_code,previous_pop_code,geoip_country,previous_geoip_country,geoip_region,previous_geoip_region,geoip_city,previous_geoip_city
-150.228.49.0/24,changed,2026-12-04T04:15:27Z,starlink,starlink,announced,planned_not_announced,14593,,sfiabgr1,sfiabgr1,GE,GE,GE-TB,GE-TB,Tbilisi,Tbilisi
-179.238.115.0/24,changed,2026-12-04T04:15:27Z,starlink,starlink,announced,planned_not_announced,14593,,splobra1,splobra1,BR,BR,BR-SP,BR-SP,Sao Paulo,Sao Paulo
-202.65.234.0/24,changed,2026-12-04T04:15:27Z,starlink,starlink,planned_not_announced,announced,,45700,srbaidn2,srbaidn2,ID,ID,ID-JI,ID-JI,Surabaya,Surabaya
-9.170.160.0/24,changed,2026-12-04T04:15:27Z,starlink,starlink,planned_not_announced,planned_not_announced,,,snjnprx1,mmmiflx1,PR,PR,,,San Juan,San Juan
-9.170.161.0/24,changed,2026-12-04T04:15:27Z,starlink,starlink,planned_not_announced,planned_not_announced,,,snjnprx1,mmmiflx1,PR,PR,,,San Juan,San Juan
-9.170.162.0/24,changed,2026-12-04T04:15:27Z,starlink,starlink,planned_not_announced,planned_not_announced,,,snjnprx1,mmmiflx1,PR,PR,,,San Juan,San Juan
-9.170.163.0/24,changed,2026-12-04T04:15:27Z,starlink,starlink,planned_not_announced,planned_not_announced,,,snjnprx1,mmmiflx1,PR,PR,,,San Juan,San Juan
-9.170.164.0/24,changed,2026-12-04T04:15:27Z,starlink,starlink,planned_not_announced,planned_not_announced,,,snjnprx1,mmmiflx1,PR,PR,,,San Juan,San Juan
-9.170.165.0/24,changed,2026-12-04T04:15:27Z,starlink,starlink,planned_not_announced,planned_not_announced,,,snjnprx1,mmmiflx1,PR,PR,,,San Juan,San Juan
-9.170.166.0/24,changed,2026-12-04T04:15:27Z,starlink,starlink,planned_not_announced,planned_not_announced,,,snjnprx1,mmmiflx1,JM,JM,JM-01,JM-01,Kingston,Kingston
-9.170.167.0/24,changed,2026-12-04T04:15:27Z,starlink,starlink,planned_not_announced,planned_not_announced,,,snjnprx1,mmmiflx1,JM,JM,JM-01,JM-01,Kingston,Kingston
-9.170.176.0/24,changed,2026-12-04T04:15:27Z,starlink,starlink,planned_not_announced,planned_not_announced,,,snjnprx1,mmmiflx1,HT,HT,HT-OU,HT-OU,Port-au-Prince,Port-au-Prince
-9.170.177.0/24,changed,2026-12-04T04:15:27Z,starlink,starlink,planned_not_announced,planned_not_announced,,,snjnprx1,mmmiflx1,HT,HT,HT-OU,HT-OU,Port-au-Prince,Port-au-Prince
-9.170.178.0/24,changed,2026-12-04T04:15:27Z,starlink,starlink,planned_not_announced,planned_not_announced,,,snjnprx1,mmmiflx1,HT,HT,HT-OU,HT-OU,Port-au-Prince,Port-au-Prince
-9.170.179.0/24,changed,2026-12-04T04:15:27Z,starlink,starlink,planned_not_announced,planned_not_announced,,,snjnprx1,mmmiflx1,HT,HT,HT-OU,HT-OU,Port-au-Prince,Port-au-Prince
-9.170.180.0/24,changed,2026-12-04T04:15:27Z,starlink,starlink,planned_not_announced,planned_not_announced,,,snjnprx1,mmmiflx1,HT,HT,HT-OU,HT-OU,Port-au-Prince,Port-au-Prince
-9.170.181.0/24,changed,2026-12-04T04:15:27Z,starlink,starlink,planned_not_announced,planned_not_announced,,,snjnprx1,mmmiflx1,HT,HT,HT-OU,HT-OU,Port-au-Prince,Port-au-Prince
-9.170.182.0/24,changed,2026-12-04T04:15:27Z,starlink,starlink,planned_not_announced,planned_not_announced,,,snjnprx1,mmmiflx1,PR,PR,,,San Juan,San Juan
-9.170.183.0/24,changed,2026-12-04T04:15:27Z,starlink,starlink,planned_not_announced,planned_not_announced,,,snjnprx1,mmmiflx1,PR,PR,,,San Juan,San Juan
-99.197.0.0/24,changed,2026-12-04T04:15:27Z,viasat,viasat,announced,bgp_only,7155,7155,,,US,,,,Carlsbad,
-179.238.190.0/23,new,2026-12-04T04:15:27Z,starlink,,bgp_only,,14593,,,,,,,,,
-2406:c500:ffd2::/48,new,2026-12-04T04:15:27Z,nbn_sky_muster,,bgp_only,,4764,,,,,,,,,
-2605:59c7:cd68::/48,new,2026-12-04T04:15:27Z,starlink,,bgp_only,,14593,,,,,,,,,
-2605:59c7:cd6a::/48,new,2026-12-04T04:15:27Z,starlink,,bgp_only,,14593,,,,,,,,,
-9.246.208.0/23,new,2026-12-04T04:15:27Z,starlink,,bgp_only,,14593,,,,,,,,,
-179.65.40.0/23,withdrawn,2026-12-04T04:15:27Z,starlink,starlink,withdrawn_recently,bgp_only,14593,14593,,,,,,,,
+129.222.180.0/24,changed,2026-12-05T11:55:42Z,starlink,starlink,planned_not_announced,announced,,14593,limaper1,limaper1,CL,CL,CL-RM,CL-RM,Santiago,Santiago
+129.222.199.0/24,changed,2026-12-05T11:55:42Z,starlink,starlink,planned_not_announced,announced,,14593,bgtacol1,bgtacol1,TT,TT,TT-POS,TT-POS,Port of Spain,Port of Spain
+148.227.77.0/24,changed,2026-12-05T11:55:42Z,starlink,starlink,planned_not_announced,announced,,14593,limaper1,limaper1,PE,PE,PE-LMA,PE-LMA,Lima,Lima
+150.228.155.0/24,changed,2026-12-05T11:55:42Z,starlink,starlink,planned_not_announced,announced,,14593,acklnzl1,acklnzl1,NZ,NZ,NZ-AUK,NZ-AUK,Auckland,Auckland
+150.228.229.0/24,changed,2026-12-05T11:55:42Z,starlink,starlink,planned_not_announced,announced,,14593,acklnzl1,acklnzl1,NZ,NZ,NZ-AUK,NZ-AUK,Auckland,Auckland
+153.66.246.0/24,changed,2026-12-05T11:55:42Z,starlink,starlink,planned_not_announced,planned_not_announced,,,clgycan1,sttlwax1,US,US,US-ID,US-ID,Boise,Boise
+153.66.247.0/24,changed,2026-12-05T11:55:42Z,starlink,starlink,planned_not_announced,planned_not_announced,,,clgycan1,sttlwax1,US,US,US-ID,US-ID,Boise,Boise
+179.238.13.0/24,changed,2026-12-05T11:55:42Z,starlink,starlink,planned_not_announced,announced,,14593,bgtacol1,bgtacol1,CO,CO,CO-DC,CO-DC,Bogota,Bogota
+179.238.188.0/24,changed,2026-12-05T11:55:42Z,starlink,starlink,planned_not_announced,planned_not_announced,,,qrtomex1,mmmiflx1,MX,MX,MX-CMX,MX-CMX,Mexico City,Mexico City
+179.238.189.0/24,changed,2026-12-05T11:55:42Z,starlink,starlink,planned_not_announced,planned_not_announced,,,qrtomex1,mmmiflx1,MX,MX,MX-CMX,MX-CMX,Mexico City,Mexico City
+179.65.185.0/24,changed,2026-12-05T11:55:42Z,starlink,starlink,planned_not_announced,announced,,14593,acklnzl1,acklnzl1,NZ,NZ,NZ-AUK,NZ-AUK,Auckland,Auckland
+179.65.187.0/24,changed,2026-12-05T11:55:42Z,starlink,starlink,planned_not_announced,announced,,14593,acklnzl1,acklnzl1,NZ,NZ,NZ-AUK,NZ-AUK,Auckland,Auckland
+202.65.233.0/24,changed,2026-12-05T11:55:42Z,starlink,starlink,announced,planned_not_announced,45700,,srbaidn2,srbaidn2,ID,ID,ID-JI,ID-JI,Surabaya,Surabaya
+202.65.234.0/24,changed,2026-12-05T11:55:42Z,starlink,starlink,announced,planned_not_announced,45700,,srbaidn2,srbaidn2,ID,ID,ID-JI,ID-JI,Surabaya,Surabaya
+206.83.102.0/24,changed,2026-12-05T11:55:42Z,starlink,starlink,planned_not_announced,announced,,14593,acklnzl1,acklnzl1,NZ,NZ,NZ-AUK,NZ-AUK,Auckland,Auckland
+206.83.103.0/24,changed,2026-12-05T11:55:42Z,starlink,starlink,planned_not_announced,announced,,14593,acklnzl1,acklnzl1,NZ,NZ,NZ-AUK,NZ-AUK,Auckland,Auckland
+206.83.98.0/24,changed,2026-12-05T11:55:42Z,starlink,starlink,planned_not_announced,announced,,14593,acklnzl1,acklnzl1,NZ,NZ,NZ-AUK,NZ-AUK,Auckland,Auckland
+206.83.99.0/24,changed,2026-12-05T11:55:42Z,starlink,starlink,planned_not_announced,announced,,14593,acklnzl1,acklnzl1,NZ,NZ,NZ-AUK,NZ-AUK,Auckland,Auckland
+9.170.44.0/24,changed,2026-12-05T11:55:42Z,starlink,starlink,planned_not_announced,planned_not_announced,,,clgycan1,sttlwax1,US,US,US-WA,US-WA,Seattle,Seattle
+9.170.45.0/24,changed,2026-12-05T11:55:42Z,starlink,starlink,planned_not_announced,planned_not_announced,,,clgycan1,sttlwax1,US,US,US-WA,US-WA,Seattle,Seattle
+9.246.38.0/24,changed,2026-12-05T11:55:42Z,starlink,starlink,planned_not_announced,announced,,14593,nrbiken1,nrbiken1,YE,YE,YE-AD,YE-AD,Aden,Aden
+98.97.181.0/24,changed,2026-12-05T11:55:42Z,starlink,starlink,planned_not_announced,announced,,14593,nrbiken1,nrbiken1,DJ,DJ,DJ-DJ,DJ-DJ,Djibouti,Djibouti
+98.97.40.0/24,changed,2026-12-05T11:55:42Z,starlink,starlink,planned_not_announced,planned_not_announced,,,clgycan1,sttlwax1,US,US,US-ID,US-ID,Boise,Boise
+98.97.41.0/24,changed,2026-12-05T11:55:42Z,starlink,starlink,planned_not_announced,planned_not_announced,,,clgycan1,sttlwax1,US,US,US-ID,US-ID,Boise,Boise
+179.65.40.0/23,new,2026-12-05T11:55:42Z,starlink,,bgp_only,,14593,,,,,,,,,
+2803:9810:1e80::/41,new,2026-12-05T11:55:42Z,starlink,,bgp_only,,14593,,,,,,,,,
+2803:9810:c100::/41,new,2026-12-05T11:55:42Z,starlink,,bgp_only,,14593,,,,,,,,,
+84.254.135.0/24,new,2026-12-05T11:55:42Z,eutelsat_skylogic,,bgp_only,,29286,,,,,,,,,
+141.193.17.0/24,withdrawn,2026-12-05T11:55:42Z,satcom_direct,satcom_direct,withdrawn_recently,bgp_only,30252,30252,,,,,,,,
+2406:2d40:7600::/41,withdrawn,2026-12-05T11:55:42Z,starlink,starlink,withdrawn_recently,bgp_only,14593,14593,,,,,,,,
+2406:2d40:7680::/41,withdrawn,2026-12-05T11:55:42Z,starlink,starlink,withdrawn_recently,bgp_only,14593,14593,,,,,,,,
+2605:59c0:5a00::/41,withdrawn,2026-12-05T11:55:42Z,starlink,starlink,withdrawn_recently,bgp_only,14593,14593,,,,,,,,
+2605:59ca:8980::/41,withdrawn,2026-12-05T11:55:42Z,starlink,starlink,withdrawn_recently,bgp_only,14593,14593,,,,,,,,
+2803:9810:800::/41,withdrawn,2026-12-05T11:55:42Z,starlink,starlink,withdrawn_recently,bgp_only,14593,14593,,,,,,,,
+2a0d:3344:6b00::/41,withdrawn,2026-12-05T11:55:42Z,starlink,starlink,withdrawn_recently,bgp_only,14593,14593,,,,,,,,
