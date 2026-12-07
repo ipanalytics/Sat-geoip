@@ -1,5 +1,5 @@
 prefix,change_type,changed_at,operator,previous_operator,bgp_state,previous_bgp_state,origin_asn,previous_origin_asn,pop_code,previous_pop_code,geoip_country,previous_geoip_country,geoip_region,previous_geoip_region,geoip_city,previous_geoip_city
-179.238.127.0/24,changed,2026-12-06T11:52:30Z,starlink,starlink,announced,planned_not_announced,14593,,sntochl1,sntochl1,CL,CL,CL-RM,CL-RM,Santiago,Santiago
-2803:9810:1880::/41,new,2026-12-06T11:52:30Z,starlink,,bgp_only,,14593,,,,,,,,,
-2803:9810:1b80::/41,new,2026-12-06T11:52:30Z,starlink,,bgp_only,,14593,,,,,,,,,
-74.245.53.0/24,new,2026-12-06T11:52:30Z,starlink,,bgp_only,,14593,,,,,,,,,
+129.222.180.0/24,changed,2026-12-07T13:21:17Z,starlink,starlink,announced,planned_not_announced,14593,,limaper1,limaper1,CL,CL,CL-RM,CL-RM,Santiago,Santiago
+129.222.199.0/24,changed,2026-12-07T13:21:17Z,starlink,starlink,announced,planned_not_announced,14593,,bgtacol1,bgtacol1,TT,TT,TT-POS,TT-POS,Port of Spain,Port of Spain
+153.67.113.0/24,changed,2026-12-07T13:21:17Z,starlink,starlink,announced,planned_not_announced,14593,,bgtacol1,bgtacol1,CO,CO,CO-DC,CO-DC,Bogota,Bogota
+2803:9810:c180::/41,new,2026-12-07T13:21:17Z,starlink,,bgp_only,,14593,,,,,,,,,
