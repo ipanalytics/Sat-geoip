@@ -4,12 +4,12 @@ Generated artifacts for the current sat-geoip dataset build.
 
 | Metric | Count |
 |---|---:|
-| Prefixes | 24935 |
-| Announced prefixes | 11645 |
-| GeoFeed-only prefixes | 13290 |
-| BGP-only prefixes | 10508 |
-| Prefixes with PoP assignment | 4163 |
-| Active user claims | 11645 |
+| Prefixes | 24932 |
+| Announced prefixes | 11647 |
+| GeoFeed-only prefixes | 13285 |
+| BGP-only prefixes | 10510 |
+| Prefixes with PoP assignment | 4158 |
+| Active user claims | 11647 |
 | Ground station claims | 0 |
 
 ## Operators
@@ -56,7 +56,7 @@ Generated artifacts for the current sat-geoip dataset build.
 | `sky_perfect_jsat` | 6 |
 | `spacex_infrastructure` | 1 |
 | `speedcast` | 113 |
-| `starlink` | 16162 |
+| `starlink` | 16159 |
 | `swarm` | 1 |
 | `tampnet` | 6 |
 | `telesat` | 44 |
@@ -79,7 +79,7 @@ Generated artifacts for the current sat-geoip dataset build.
 | `geo_or_hybrid_satellite` | 5425 |
 | `geo_or_multi_orbit` | 94 |
 | `hybrid_satellite_offshore` | 6 |
-| `leo` | 16201 |
+| `leo` | 16198 |
 | `meo` | 21 |
 | `mixed_satellite` | 410 |
 
@@ -88,15 +88,15 @@ Generated artifacts for the current sat-geoip dataset build.
 
 | Name | Count |
 |---|---:|
-| `bgp_announced` | 11645 |
-| `bgp_not_announced` | 13290 |
+| `bgp_announced` | 11647 |
+| `bgp_not_announced` | 13285 |
 | `geoip_invalid_country_city_pair` | 103 |
-| `geoip_valid` | 14427 |
-| `origin_asn_expected` | 11645 |
+| `geoip_valid` | 14422 |
+| `origin_asn_expected` | 11647 |
 | `pop_missing` | 10264 |
-| `pop_present` | 4163 |
-| `prefix_only_in_bgp` | 10508 |
-| `prefix_only_in_geofeed` | 13290 |
-| `ptr_missing` | 4163 |
+| `pop_present` | 4158 |
+| `prefix_only_in_bgp` | 10510 |
+| `prefix_only_in_geofeed` | 13285 |
+| `ptr_missing` | 4158 |
 
 

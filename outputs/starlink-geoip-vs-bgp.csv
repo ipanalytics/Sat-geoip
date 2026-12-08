@@ -422,7 +422,7 @@ prefix,geoip_country,geoip_region,geoip_city,in_pops_csv,pop_code,bgp_announced,
 129.224.220.0/24,US,US-WA,Seattle,false,,true,14593,announced
 129.224.221.0/24,US,US-FL,Miami,false,,false,,planned_not_announced
 129.224.222.0/24,,,,false,,false,14593,bgp_only
-129.224.223.0/24,US,US-FL,Cape Canaveral,false,,true,14593,announced
+129.224.223.0/24,US,US-FL,Cape Canaveral,false,,false,,planned_not_announced
 135.129.10.0/24,,,,false,,false,14593,bgp_only
 135.129.11.0/24,,,,false,,false,14593,bgp_only
 135.129.112.0/23,,,,false,,false,14593,bgp_only
@@ -1442,8 +1442,8 @@ prefix,geoip_country,geoip_region,geoip_city,in_pops_csv,pop_code,bgp_announced,
 150.228.124.0/24,KW,KW-KU,Kuwait City,true,dohaqat1,false,,planned_not_announced
 150.228.125.0/24,KW,KW-KU,Kuwait City,true,dohaqat1,false,,planned_not_announced
 150.228.126.0/23,,,,false,,false,14593,bgp_only
-150.228.126.0/24,FI,FI-18,Helsinki,true,frntdeu1,false,,planned_not_announced
-150.228.127.0/24,FI,FI-18,Helsinki,true,frntdeu1,false,,planned_not_announced
+150.228.126.0/24,FI,FI-18,Helsinki,true,stcmswe1,false,,planned_not_announced
+150.228.127.0/24,FI,FI-18,Helsinki,true,stcmswe1,false,,planned_not_announced
 150.228.128.0/22,,,,false,,false,14593,bgp_only
 150.228.128.0/24,IN,IN-MH,Mumbai,true,mmbiind1,false,,planned_not_announced
 150.228.129.0/24,IN,IN-MH,Mumbai,true,mmbiind1,false,,planned_not_announced
@@ -2496,8 +2496,6 @@ prefix,geoip_country,geoip_region,geoip_city,in_pops_csv,pop_code,bgp_announced,
 153.67.62.0/24,MR,MR-13,Nouakchott,true,mdrdesp1,false,,planned_not_announced
 153.67.63.0/24,MR,MR-13,Nouakchott,true,mdrdesp1,false,,planned_not_announced
 153.67.64.0/23,,,,false,,false,14593,bgp_only
-153.67.64.0/24,GM,GM-B,Banjul,true,mdrdesp1,false,,planned_not_announced
-153.67.65.0/24,GM,GM-B,Banjul,true,mdrdesp1,false,,planned_not_announced
 153.67.66.0/23,,,,false,,false,14593,bgp_only
 153.67.66.0/24,TG,TG-M,Lome,true,lgosnga1,false,,planned_not_announced
 153.67.67.0/24,TG,TG-M,Lome,true,lgosnga1,false,,planned_not_announced
@@ -3582,12 +3580,9 @@ prefix,geoip_country,geoip_region,geoip_city,in_pops_csv,pop_code,bgp_announced,
 188.92.248.0/23,,,,false,,false,14593,bgp_only
 188.92.248.0/24,FR,FR-IDF,Paris,true,mdrdesp1,false,,planned_not_announced
 188.92.249.0/24,FR,FR-IDF,Paris,true,mdrdesp1,false,,planned_not_announced
-188.92.250.0/24,,,,false,,false,14593,bgp_only
-188.92.250.0/25,NO,NO-03,Oslo,true,frntdeu1,false,,planned_not_announced
-188.92.250.128/25,NO,NO-03,Oslo,true,frntdeu1,false,,planned_not_announced
-188.92.251.0/24,,,,false,,false,14593,bgp_only
-188.92.251.0/25,NO,NO-03,Oslo,true,frntdeu1,false,,planned_not_announced
-188.92.251.128/25,NO,NO-03,Oslo,true,frntdeu1,false,,planned_not_announced
+188.92.250.0/23,,,,false,,false,14593,bgp_only
+188.92.250.0/24,NO,NO-03,Oslo,true,stcmswe1,true,14593,announced
+188.92.251.0/24,NO,NO-03,Oslo,true,stcmswe1,true,14593,announced
 188.92.252.0/23,,,,false,,false,14593,bgp_only
 188.92.252.0/24,ES,ES-MD,Madrid,true,mdrdesp1,false,,planned_not_announced
 188.92.253.0/24,ES,ES-MD,Madrid,true,mdrdesp1,false,,planned_not_announced
@@ -3913,8 +3908,8 @@ prefix,geoip_country,geoip_region,geoip_city,in_pops_csv,pop_code,bgp_announced,
 212.105.146.0/24,GB,GB-LND,London,true,lndngbr1,false,,planned_not_announced
 212.105.147.0/24,GB,GB-LND,London,true,lndngbr1,false,,planned_not_announced
 212.105.148.0/23,,,,false,,false,14593,bgp_only
-212.105.148.0/24,SJ,,Longyearben,true,frntdeu1,false,,planned_not_announced
-212.105.149.0/24,SJ,,Longyearben,true,frntdeu1,false,,planned_not_announced
+212.105.148.0/24,SJ,,Longyearben,true,stcmswe1,false,,planned_not_announced
+212.105.149.0/24,SJ,,Longyearben,true,stcmswe1,false,,planned_not_announced
 212.105.150.0/23,,,,false,,false,14593,bgp_only
 212.105.150.0/24,FR,FR-IDF,Paris,true,mlnnita1,false,,planned_not_announced
 212.105.151.0/24,FR,FR-IDF,Paris,true,mlnnita1,false,,planned_not_announced
@@ -4059,8 +4054,8 @@ prefix,geoip_country,geoip_region,geoip_city,in_pops_csv,pop_code,bgp_announced,
 217.142.22.0/24,IQ,IQ-BG,Baghdad,true,dohaqat1,false,,planned_not_announced
 217.142.23.0/24,IQ,IQ-BG,Baghdad,true,dohaqat1,false,,planned_not_announced
 217.142.24.0/23,,,,false,,false,14593,bgp_only
-217.142.24.0/24,SY,SY-DI,Damascus,true,mlnnita1,false,,planned_not_announced
-217.142.25.0/24,SY,SY-DI,Damascus,true,mlnnita1,false,,planned_not_announced
+217.142.24.0/24,SY,SY-DI,Damascus,true,sfiabgr1,false,,planned_not_announced
+217.142.25.0/24,SY,SY-DI,Damascus,true,sfiabgr1,false,,planned_not_announced
 217.142.26.0/23,,,,false,,false,14593,bgp_only
 217.142.26.0/24,EE,EE-37,Tallinn,true,wrswpol1,false,,planned_not_announced
 217.142.27.0/24,EE,EE-37,Tallinn,true,wrswpol1,false,,planned_not_announced
@@ -4292,7 +4287,7 @@ prefix,geoip_country,geoip_region,geoip_city,in_pops_csv,pop_code,bgp_announced,
 2605:59c0:4400::/38,CA,CA-ON,Toronto,true,trnocan1,true,14593,announced
 2605:59c0:4800::/40,GN,GN-C,Conakry,true,mdrdesp1,true,14593,announced
 2605:59c0:4900::/40,MR,MR-13,Nouakchott,true,mdrdesp1,true,14593,announced
-2605:59c0:4a00::/40,GM,GM-B,Banjul,true,mdrdesp1,true,14593,announced
+2605:59c0:4a00::/40,,,,false,,false,14593,bgp_only
 2605:59c0:4b00::/40,BZ,BZ-SC,Belmopan,true,gtmygtm1,true,14593,announced
 2605:59c0:4c00::/38,GR,GR-I,Athens,true,sfiabgr1,false,,planned_not_announced
 2605:59c0:5003::/48,,,,false,,false,14593,bgp_only
@@ -4461,6 +4456,8 @@ prefix,geoip_country,geoip_region,geoip_city,in_pops_csv,pop_code,bgp_announced,
 2605:59c0:9500::/40,JO,JO-AM,Amman,true,sfiabgr1,true,14593,announced
 2605:59c0:9600::/40,US,US-MN,Minneapolis,true,knsymox1,true,14593,announced
 2605:59c0:9700::/40,CD,CD-KN,Kinshasa,true,nrbiken1,true,14593,announced
+2605:59c0:9700::/41,,,,false,,false,14593,bgp_only
+2605:59c0:9780::/41,,,,false,,false,14593,bgp_only
 2605:59c0:9800::/40,GH,GH-AA,Accra,true,lgosnga1,true,14593,announced
 2605:59c0:980::/41,,,,false,,false,14593,bgp_only
 2605:59c0:9900::/40,US,US-AR,Little Rock,true,chcoilx1,true,14593,announced
@@ -12114,7 +12111,7 @@ prefix,geoip_country,geoip_region,geoip_city,in_pops_csv,pop_code,bgp_announced,
 2a0d:3341:e500::/40,AE,AE-DU,Dubai,true,dohaqat1,true,14593,announced
 2a0d:3341:e600::/40,LU,LU-LU,Luxembourg,true,frntdeu1,true,14593,announced
 2a0d:3341:e700::/40,FI,FI-18,Helsinki,true,frntdeu1,true,14593,announced
-2a0d:3341:e800::/40,SJ,,Longyearben,true,frntdeu1,true,14593,announced
+2a0d:3341:e800::/40,SJ,,Longyearben,true,stcmswe1,true,14593,announced
 2a0d:3341:ea00::/40,CZ,CZ-10,Prague,true,frntdeu1,true,14593,announced
 2a0d:3341:eb00::/40,SI,SI-061,Ljubljana,true,frntdeu1,true,14593,announced
 2a0d:3341:ed00::/40,AT,AT-9,Vienna,true,frntdeu1,true,14593,announced
@@ -15314,12 +15311,12 @@ prefix,geoip_country,geoip_region,geoip_city,in_pops_csv,pop_code,bgp_announced,
 9.170.166.0/24,JM,JM-01,Kingston,true,snjnprx1,false,,planned_not_announced
 9.170.167.0/24,JM,JM-01,Kingston,true,snjnprx1,false,,planned_not_announced
 9.170.168.0/23,,,,false,,false,14593,bgp_only
-9.170.168.0/24,JM,JM-01,Kingston,true,mmmiflx1,false,,planned_not_announced
-9.170.169.0/24,JM,JM-01,Kingston,true,mmmiflx1,false,,planned_not_announced
+9.170.168.0/24,JM,JM-01,Kingston,true,snjnprx1,false,,planned_not_announced
+9.170.169.0/24,JM,JM-01,Kingston,true,snjnprx1,false,,planned_not_announced
 9.170.17.0/24,US,US-MI,Detroit,true,chcoilx1,false,,planned_not_announced
 9.170.170.0/23,,,,false,,false,14593,bgp_only
-9.170.170.0/24,JM,JM-01,Kingston,true,mmmiflx1,false,,planned_not_announced
-9.170.171.0/24,JM,JM-01,Kingston,true,mmmiflx1,false,,planned_not_announced
+9.170.170.0/24,JM,JM-01,Kingston,true,snjnprx1,false,,planned_not_announced
+9.170.171.0/24,JM,JM-01,Kingston,true,snjnprx1,false,,planned_not_announced
 9.170.172.0/23,,,,false,,false,14593,bgp_only
 9.170.172.0/24,DO,DO-01,Santo Domingo,true,mmmiflx1,false,,planned_not_announced
 9.170.173.0/24,DO,DO-01,Santo Domingo,true,mmmiflx1,false,,planned_not_announced

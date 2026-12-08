@@ -1,5 +1,25 @@
 prefix,change_type,changed_at,operator,previous_operator,bgp_state,previous_bgp_state,origin_asn,previous_origin_asn,pop_code,previous_pop_code,geoip_country,previous_geoip_country,geoip_region,previous_geoip_region,geoip_city,previous_geoip_city
-129.222.180.0/24,changed,2026-12-07T13:21:17Z,starlink,starlink,announced,planned_not_announced,14593,,limaper1,limaper1,CL,CL,CL-RM,CL-RM,Santiago,Santiago
-129.222.199.0/24,changed,2026-12-07T13:21:17Z,starlink,starlink,announced,planned_not_announced,14593,,bgtacol1,bgtacol1,TT,TT,TT-POS,TT-POS,Port of Spain,Port of Spain
-153.67.113.0/24,changed,2026-12-07T13:21:17Z,starlink,starlink,announced,planned_not_announced,14593,,bgtacol1,bgtacol1,CO,CO,CO-DC,CO-DC,Bogota,Bogota
-2803:9810:c180::/41,new,2026-12-07T13:21:17Z,starlink,,bgp_only,,14593,,,,,,,,,
+129.224.223.0/24,changed,2026-12-08T14:24:51Z,starlink,starlink,planned_not_announced,announced,,14593,,,US,US,US-FL,US-FL,Cape Canaveral,Cape Canaveral
+150.228.126.0/24,changed,2026-12-08T14:24:51Z,starlink,starlink,planned_not_announced,planned_not_announced,,,stcmswe1,frntdeu1,FI,FI,FI-18,FI-18,Helsinki,Helsinki
+150.228.127.0/24,changed,2026-12-08T14:24:51Z,starlink,starlink,planned_not_announced,planned_not_announced,,,stcmswe1,frntdeu1,FI,FI,FI-18,FI-18,Helsinki,Helsinki
+188.92.250.0/24,changed,2026-12-08T14:24:51Z,starlink,starlink,announced,bgp_only,14593,14593,stcmswe1,,NO,,NO-03,,Oslo,
+188.92.251.0/24,changed,2026-12-08T14:24:51Z,starlink,starlink,announced,bgp_only,14593,14593,stcmswe1,,NO,,NO-03,,Oslo,
+212.105.148.0/24,changed,2026-12-08T14:24:51Z,starlink,starlink,planned_not_announced,planned_not_announced,,,stcmswe1,frntdeu1,SJ,SJ,,,Longyearben,Longyearben
+212.105.149.0/24,changed,2026-12-08T14:24:51Z,starlink,starlink,planned_not_announced,planned_not_announced,,,stcmswe1,frntdeu1,SJ,SJ,,,Longyearben,Longyearben
+217.142.24.0/24,changed,2026-12-08T14:24:51Z,starlink,starlink,planned_not_announced,planned_not_announced,,,sfiabgr1,mlnnita1,SY,SY,SY-DI,SY-DI,Damascus,Damascus
+217.142.25.0/24,changed,2026-12-08T14:24:51Z,starlink,starlink,planned_not_announced,planned_not_announced,,,sfiabgr1,mlnnita1,SY,SY,SY-DI,SY-DI,Damascus,Damascus
+2605:59c0:4a00::/40,changed,2026-12-08T14:24:51Z,starlink,starlink,bgp_only,announced,14593,14593,,mdrdesp1,,GM,,GM-B,,Banjul
+2a0d:3341:e800::/40,changed,2026-12-08T14:24:51Z,starlink,starlink,announced,announced,14593,14593,stcmswe1,frntdeu1,SJ,SJ,,,Longyearben,Longyearben
+9.170.168.0/24,changed,2026-12-08T14:24:51Z,starlink,starlink,planned_not_announced,planned_not_announced,,,snjnprx1,mmmiflx1,JM,JM,JM-01,JM-01,Kingston,Kingston
+9.170.169.0/24,changed,2026-12-08T14:24:51Z,starlink,starlink,planned_not_announced,planned_not_announced,,,snjnprx1,mmmiflx1,JM,JM,JM-01,JM-01,Kingston,Kingston
+9.170.170.0/24,changed,2026-12-08T14:24:51Z,starlink,starlink,planned_not_announced,planned_not_announced,,,snjnprx1,mmmiflx1,JM,JM,JM-01,JM-01,Kingston,Kingston
+9.170.171.0/24,changed,2026-12-08T14:24:51Z,starlink,starlink,planned_not_announced,planned_not_announced,,,snjnprx1,mmmiflx1,JM,JM,JM-01,JM-01,Kingston,Kingston
+188.92.250.0/23,new,2026-12-08T14:24:51Z,starlink,,bgp_only,,14593,,,,,,,,,
+2605:59c0:9700::/41,new,2026-12-08T14:24:51Z,starlink,,bgp_only,,14593,,,,,,,,,
+2605:59c0:9780::/41,new,2026-12-08T14:24:51Z,starlink,,bgp_only,,14593,,,,,,,,,
+153.67.64.0/24,withdrawn,2026-12-08T14:24:51Z,starlink,starlink,withdrawn_recently,planned_not_announced,,,mdrdesp1,mdrdesp1,GM,GM,GM-B,GM-B,Banjul,Banjul
+153.67.65.0/24,withdrawn,2026-12-08T14:24:51Z,starlink,starlink,withdrawn_recently,planned_not_announced,,,mdrdesp1,mdrdesp1,GM,GM,GM-B,GM-B,Banjul,Banjul
+188.92.250.0/25,withdrawn,2026-12-08T14:24:51Z,starlink,starlink,withdrawn_recently,planned_not_announced,,,frntdeu1,frntdeu1,NO,NO,NO-03,NO-03,Oslo,Oslo
+188.92.250.128/25,withdrawn,2026-12-08T14:24:51Z,starlink,starlink,withdrawn_recently,planned_not_announced,,,frntdeu1,frntdeu1,NO,NO,NO-03,NO-03,Oslo,Oslo
+188.92.251.0/25,withdrawn,2026-12-08T14:24:51Z,starlink,starlink,withdrawn_recently,planned_not_announced,,,frntdeu1,frntdeu1,NO,NO,NO-03,NO-03,Oslo,Oslo
+188.92.251.128/25,withdrawn,2026-12-08T14:24:51Z,starlink,starlink,withdrawn_recently,planned_not_announced,,,frntdeu1,frntdeu1,NO,NO,NO-03,NO-03,Oslo,Oslo
