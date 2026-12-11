@@ -1,12 +1,20 @@
 prefix,change_type,changed_at,operator,previous_operator,bgp_state,previous_bgp_state,origin_asn,previous_origin_asn,pop_code,previous_pop_code,geoip_country,previous_geoip_country,geoip_region,previous_geoip_region,geoip_city,previous_geoip_city
-74.244.188.0/24,changed,2026-12-10T18:08:05Z,starlink,starlink,planned_not_announced,planned_not_announced,,,djbidji1,mdrdesp1,SD,SD,SD-KH,SD-KH,Khartoum,Khartoum
-74.244.189.0/24,changed,2026-12-10T18:08:05Z,starlink,starlink,planned_not_announced,planned_not_announced,,,djbidji1,mdrdesp1,SD,SD,SD-KH,SD-KH,Khartoum,Khartoum
-165.220.236.128/25,new,2026-12-10T18:08:05Z,viasat,,planned_not_announced,,,,,,PL,,,,Warszawa,
-165.220.254.0/24,new,2026-12-10T18:08:05Z,viasat,,bgp_only,,7155,,,,,,,,,
-2803:9810:980::/41,new,2026-12-10T18:08:05Z,starlink,,bgp_only,,14593,,,,,,,,,
-2803:9810:a00::/41,new,2026-12-10T18:08:05Z,starlink,,bgp_only,,14593,,,,,,,,,
-2803:9810:b800::/41,new,2026-12-10T18:08:05Z,starlink,,bgp_only,,14593,,,,,,,,,
-2803:9810:b80::/41,new,2026-12-10T18:08:05Z,starlink,,bgp_only,,14593,,,,,,,,,
-2803:9810:b880::/41,new,2026-12-10T18:08:05Z,starlink,,bgp_only,,14593,,,,,,,,,
-2406:2d40:7200::/41,withdrawn,2026-12-10T18:08:05Z,starlink,starlink,withdrawn_recently,bgp_only,14593,14593,,,,,,,,
-2406:2d40:7280::/41,withdrawn,2026-12-10T18:08:05Z,starlink,starlink,withdrawn_recently,bgp_only,14593,14593,,,,,,,,
+138.84.45.0/24,changed,2026-12-11T19:32:32Z,starlink,starlink,announced,planned_not_announced,14593,,qrtomex1,qrtomex1,MX,MX,MX-CMX,MX-CMX,Mexico City,Mexico City
+138.84.54.0/24,changed,2026-12-11T19:32:32Z,starlink,starlink,announced,planned_not_announced,14593,,qrtomex1,qrtomex1,MX,MX,MX-CMX,MX-CMX,Mexico City,Mexico City
+143.105.17.0/24,changed,2026-12-11T19:32:32Z,starlink,starlink,announced,planned_not_announced,14593,,qrtomex1,qrtomex1,MX,MX,MX-CMX,MX-CMX,Mexico City,Mexico City
+179.238.55.0/24,changed,2026-12-11T19:32:32Z,starlink,starlink,announced,planned_not_announced,14593,,qrtomex1,qrtomex1,MX,MX,MX-CMX,MX-CMX,Mexico City,Mexico City
+179.238.57.0/24,changed,2026-12-11T19:32:32Z,starlink,starlink,announced,planned_not_announced,14593,,qrtomex1,qrtomex1,MX,MX,MX-CMX,MX-CMX,Mexico City,Mexico City
+179.238.59.0/24,changed,2026-12-11T19:32:32Z,starlink,starlink,announced,planned_not_announced,14593,,qrtomex1,qrtomex1,MX,MX,MX-CMX,MX-CMX,Mexico City,Mexico City
+179.65.207.0/24,changed,2026-12-11T19:32:32Z,starlink,starlink,announced,planned_not_announced,45700,,srbaidn2,srbaidn2,ID,ID,ID-JI,ID-JI,Surabaya,Surabaya
+217.142.25.0/24,changed,2026-12-11T19:32:32Z,starlink,starlink,announced,planned_not_announced,14593,,sfiabgr1,sfiabgr1,SY,SY,SY-DI,SY-DI,Damascus,Damascus
+149.19.168.0/24,new,2026-12-11T19:32:32Z,starlink,,bgp_only,,14593,,,,,,,,,
+2605:59c0:8e80::/41,new,2026-12-11T19:32:32Z,starlink,,bgp_only,,14593,,,,,,,,,
+2605:59c7:cd65::/48,new,2026-12-11T19:32:32Z,starlink,,bgp_only,,14593,,,,,,,,,
+2605:59c8:7100::/41,new,2026-12-11T19:32:32Z,starlink,,bgp_only,,14593,,,,,,,,,
+2605:59c8:7180::/41,new,2026-12-11T19:32:32Z,starlink,,bgp_only,,14593,,,,,,,,,
+2605:59c8:7300::/41,new,2026-12-11T19:32:32Z,starlink,,bgp_only,,14593,,,,,,,,,
+2605:59c8:7380::/41,new,2026-12-11T19:32:32Z,starlink,,bgp_only,,14593,,,,,,,,,
+2605:59c8:7400::/41,new,2026-12-11T19:32:32Z,starlink,,bgp_only,,14593,,,,,,,,,
+2605:59c8:7480::/41,new,2026-12-11T19:32:32Z,starlink,,bgp_only,,14593,,,,,,,,,
+2605:59c8:7600::/41,new,2026-12-11T19:32:32Z,starlink,,bgp_only,,14593,,,,,,,,,
+2605:59c8:7680::/41,new,2026-12-11T19:32:32Z,starlink,,bgp_only,,14593,,,,,,,,,
