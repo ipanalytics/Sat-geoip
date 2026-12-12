@@ -2259,7 +2259,7 @@ prefix,geoip_country,geoip_region,geoip_city,in_pops_csv,pop_code,bgp_announced,
 153.67.151.0/24,MU,MU-PL,Port Louis,true,jhngzaf1,false,,planned_not_announced
 153.67.152.0/23,,,,false,,false,14593,bgp_only
 153.67.152.0/24,GA,GA-1,Libreville,true,lgosnga1,false,,planned_not_announced
-153.67.153.0/24,GA,GA-1,Libreville,true,lgosnga1,false,,planned_not_announced
+153.67.153.0/24,GA,GA-1,Libreville,true,lgosnga1,true,14593,announced
 153.67.154.0/23,,,,false,,false,14593,bgp_only
 153.67.154.0/24,KM,KM-G,Moroni,true,nrbiken1,false,,planned_not_announced
 153.67.155.0/24,KM,KM-G,Moroni,true,nrbiken1,false,,planned_not_announced
@@ -14914,6 +14914,7 @@ prefix,geoip_country,geoip_region,geoip_city,in_pops_csv,pop_code,bgp_announced,
 74.244.86.0/24,ML,ML-BKO,Bamako,true,mdrdesp1,false,,planned_not_announced
 74.244.87.0/24,ML,ML-BKO,Bamako,true,mdrdesp1,false,,planned_not_announced
 74.244.88.0/23,,,,false,,false,14593,bgp_only
+74.244.88.0/24,,,,false,,false,14593,bgp_only
 74.244.88.0/25,BF,BF-03,Ouagadougou,true,lgosnga1,false,,planned_not_announced
 74.244.88.128/25,BF,BF-03,Ouagadougou,true,lgosnga1,false,,planned_not_announced
 74.244.89.0/24,BF,BF-03,Ouagadougou,true,lgosnga1,true,14593,announced
