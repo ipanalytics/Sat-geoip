@@ -65,10 +65,10 @@ The resolver applies fixed precedence rules:
 <!-- SAT_GEOIP_STATS_START -->
 | Dataset metric | Count |
 |---|---:|
-| Prefixes | 24965 |
-| Announced prefixes | 11673 |
+| Prefixes | 24966 |
+| Announced prefixes | 11674 |
 | GeoFeed-only prefixes | 13292 |
-| BGP-only prefixes | 10303 |
+| BGP-only prefixes | 10304 |
 | Prefixes with PoP assignment | 4371 |
 | Ground station claims | 0 |
 
@@ -88,7 +88,7 @@ The resolver applies fixed precedence rules:
 | `gazprom_space_systems` | 54 |
 | `gilat_telecom` | 232 |
 | `gogo_business_aviation` | 1 |
-| `hispasat` | 32 |
+| `hispasat` | 33 |
 | `hughes` | 647 |
 | `inmarsat` | 55 |
 | `intelsat` | 94 |
@@ -133,7 +133,7 @@ The resolver applies fixed precedence rules:
 | Name | Count |
 |---|---:|
 | `deep_space` | 15 |
-| `geo` | 2730 |
+| `geo` | 2731 |
 | `geo_mss` | 29 |
 | `geo_or_hybrid_satellite` | 5427 |
 | `geo_or_multi_orbit` | 94 |
