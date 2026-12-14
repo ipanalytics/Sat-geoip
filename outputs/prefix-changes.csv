@@ -1,2 +1,33 @@
 prefix,change_type,changed_at,operator,previous_operator,bgp_state,previous_bgp_state,origin_asn,previous_origin_asn,pop_code,previous_pop_code,geoip_country,previous_geoip_country,geoip_region,previous_geoip_region,geoip_city,previous_geoip_city
-201.33.7.0/24,new,2026-12-13T17:39:20Z,hispasat,,bgp_only,,28273,,,,,,,,,
+129.222.64.0/24,changed,2026-12-14T19:10:47Z,starlink,starlink,announced,planned_not_announced,14593,,qrtomex1,qrtomex1,MX,MX,MX-CMX,MX-CMX,Mexico City,Mexico City
+129.222.91.0/24,changed,2026-12-14T19:10:47Z,starlink,starlink,announced,planned_not_announced,14593,,qrtomex1,qrtomex1,MX,MX,MX-CMX,MX-CMX,Mexico City,Mexico City
+148.222.132.0/24,changed,2026-12-14T19:10:47Z,starlink,starlink,announced,planned_not_announced,14593,,qrtomex1,qrtomex1,MX,MX,MX-CMX,MX-CMX,Mexico City,Mexico City
+149.19.169.0/24,changed,2026-12-14T19:10:47Z,starlink,starlink,announced,planned_not_announced,14593,,qrtomex1,qrtomex1,MX,MX,MX-CMX,MX-CMX,Mexico City,Mexico City
+179.238.61.0/24,changed,2026-12-14T19:10:47Z,starlink,starlink,announced,planned_not_announced,14593,,qrtomex1,qrtomex1,MX,MX,MX-CMX,MX-CMX,Mexico City,Mexico City
+74.244.101.0/24,changed,2026-12-14T19:10:47Z,starlink,starlink,announced,planned_not_announced,14593,,qrtomex1,qrtomex1,MX,MX,MX-CMX,MX-CMX,Mexico City,Mexico City
+74.244.5.0/24,changed,2026-12-14T19:10:47Z,starlink,starlink,announced,planned_not_announced,14593,,qrtomex1,qrtomex1,MX,MX,MX-CMX,MX-CMX,Mexico City,Mexico City
+129.222.65.0/24,new,2026-12-14T19:10:47Z,starlink,,bgp_only,,14593,,,,,,,,,
+157.211.92.0/22,new,2026-12-14T19:10:47Z,nbn_sky_muster,,bgp_only,,4764,,,,,,,,,
+2605:59c7:9003:100::/56,new,2026-12-14T19:10:47Z,starlink,,planned_not_announced,,,,qrtomex1,,MX,,MX-CMX,,Mexico City,
+2605:59c7:900b:100::/56,new,2026-12-14T19:10:47Z,starlink,,planned_not_announced,,,,clgycan1,,CA,,CA-AB,,Calgary,
+2605:59c7:9011:100::/56,new,2026-12-14T19:10:47Z,starlink,,planned_not_announced,,,,splobra1,,BR,,BR-SP,,Sao Paulo,
+2605:59c7:9012:100::/56,new,2026-12-14T19:10:47Z,starlink,,planned_not_announced,,,,bgtacol1,,CO,,CO-DC,,Bogota,
+2605:59c7:9013:100::/56,new,2026-12-14T19:10:47Z,starlink,,planned_not_announced,,,,frtabra1,,BR,,BR-CE,,Fortaleza,
+2605:59c7:9015:100::/56,new,2026-12-14T19:10:47Z,starlink,,planned_not_announced,,,,bnssarg1,,AR,,AR-C,,Buenos Aires,
+2605:59c7:9030:100::/56,new,2026-12-14T19:10:47Z,starlink,,planned_not_announced,,,,acklnzl1,,NZ,,NZ-AUK,,Auckland,
+2605:59c7:9032:100::/56,new,2026-12-14T19:10:47Z,starlink,,planned_not_announced,,,,sydyaus1,,AU,,AU-NSW,,Sydney,
+2605:59c7:9042:100::/56,new,2026-12-14T19:10:47Z,starlink,,planned_not_announced,,,,mnlaphl1,,PH,,PH-00,,Manila,
+2605:59c7:9068:100::/56,new,2026-12-14T19:10:47Z,starlink,,planned_not_announced,,,,brsabra1,,BR,,BR-DF,,Brasilia,
+2605:59c7:9084:100::/56,new,2026-12-14T19:10:47Z,starlink,,planned_not_announced,,,,snjnprx1,,PR,,PR-630,,San Juan,
+74.245.194.128/27,new,2026-12-14T19:10:47Z,starlink,,planned_not_announced,,,,frtabra1,,BR,,BR-CE,,Fortaleza,
+74.245.198.0/27,new,2026-12-14T19:10:47Z,starlink,,planned_not_announced,,,,qrtomex1,,MX,,MX-CMX,,Mexico City,
+74.245.199.128/27,new,2026-12-14T19:10:47Z,starlink,,planned_not_announced,,,,mnlaphl1,,PH,,PH-00,,Manila,
+74.245.202.128/27,new,2026-12-14T19:10:47Z,starlink,,planned_not_announced,,,,brsabra1,,BR,,BR-DF,,Brasilia,
+74.245.207.192/27,new,2026-12-14T19:10:47Z,starlink,,planned_not_announced,,,,snjnprx1,,PR,,PR-630,,San Juan,
+74.245.216.64/27,new,2026-12-14T19:10:47Z,starlink,,planned_not_announced,,,,splobra1,,BR,,BR-SP,,Sao Paulo,
+74.245.217.128/27,new,2026-12-14T19:10:47Z,starlink,,planned_not_announced,,,,clgycan1,,CA,,CA-AB,,Calgary,
+74.245.218.0/27,new,2026-12-14T19:10:47Z,starlink,,planned_not_announced,,,,sydyaus1,,AU,,AU-NSW,,Sydney,
+74.245.219.0/27,new,2026-12-14T19:10:47Z,starlink,,planned_not_announced,,,,acklnzl1,,NZ,,NZ-AUK,,Auckland,
+74.245.220.0/27,new,2026-12-14T19:10:47Z,starlink,,planned_not_announced,,,,bgtacol1,,CO,,CO-DC,,Bogota,
+74.245.221.0/27,new,2026-12-14T19:10:47Z,starlink,,planned_not_announced,,,,bnssarg1,,AR,,AR-C,,Buenos Aires,
+83.138.192.0/24,new,2026-12-14T19:10:47Z,turksat,,bgp_only,,47524,,,,,,,,,

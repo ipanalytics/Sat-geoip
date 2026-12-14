@@ -65,11 +65,11 @@ The resolver applies fixed precedence rules:
 <!-- SAT_GEOIP_STATS_START -->
 | Dataset metric | Count |
 |---|---:|
-| Prefixes | 24966 |
-| Announced prefixes | 11674 |
-| GeoFeed-only prefixes | 13292 |
-| BGP-only prefixes | 10304 |
-| Prefixes with PoP assignment | 4371 |
+| Prefixes | 24991 |
+| Announced prefixes | 11684 |
+| GeoFeed-only prefixes | 13307 |
+| BGP-only prefixes | 10307 |
+| Prefixes with PoP assignment | 4393 |
 | Ground station claims | 0 |
 
 ### Operators
@@ -102,7 +102,7 @@ The resolver applies fixed precedence rules:
 | `marlink` | 30 |
 | `nasa_jpl` | 15 |
 | `navarino` | 11 |
-| `nbn_sky_muster` | 481 |
+| `nbn_sky_muster` | 482 |
 | `nsslglobal` | 1 |
 | `omniaccess` | 13 |
 | `oneweb` | 21 |
@@ -116,14 +116,14 @@ The resolver applies fixed precedence rules:
 | `sky_perfect_jsat` | 6 |
 | `spacex_infrastructure` | 1 |
 | `speedcast` | 113 |
-| `starlink` | 16193 |
+| `starlink` | 16216 |
 | `swarm` | 1 |
 | `tampnet` | 6 |
 | `telesat` | 44 |
 | `telespazio` | 13 |
 | `thales_avionics` | 1 |
 | `thuraya` | 10 |
-| `turksat` | 979 |
+| `turksat` | 980 |
 | `usap` | 19 |
 | `viasat` | 5051 |
 | `yahsat` | 88 |
@@ -133,12 +133,12 @@ The resolver applies fixed precedence rules:
 | Name | Count |
 |---|---:|
 | `deep_space` | 15 |
-| `geo` | 2731 |
+| `geo` | 2733 |
 | `geo_mss` | 29 |
 | `geo_or_hybrid_satellite` | 5427 |
 | `geo_or_multi_orbit` | 94 |
 | `hybrid_satellite_offshore` | 6 |
-| `leo` | 16233 |
+| `leo` | 16256 |
 | `meo` | 21 |
 | `mixed_satellite` | 410 |
 <!-- SAT_GEOIP_STATS_END -->
