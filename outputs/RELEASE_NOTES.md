@@ -4,12 +4,12 @@ Generated artifacts for the current sat-geoip dataset build.
 
 | Metric | Count |
 |---|---:|
-| Prefixes | 24991 |
-| Announced prefixes | 11684 |
-| GeoFeed-only prefixes | 13307 |
-| BGP-only prefixes | 10307 |
+| Prefixes | 24996 |
+| Announced prefixes | 11692 |
+| GeoFeed-only prefixes | 13304 |
+| BGP-only prefixes | 10312 |
 | Prefixes with PoP assignment | 4393 |
-| Active user claims | 11684 |
+| Active user claims | 11692 |
 | Ground station claims | 0 |
 
 ## Operators
@@ -24,7 +24,7 @@ Generated artifacts for the current sat-geoip dataset build.
 | `castor_marine` | 6 |
 | `china_satcom` | 77 |
 | `esa` | 80 |
-| `eutelsat_skylogic` | 274 |
+| `eutelsat_skylogic` | 275 |
 | `gazprom_space_systems` | 54 |
 | `gilat_telecom` | 232 |
 | `gogo_business_aviation` | 1 |
@@ -39,13 +39,13 @@ Generated artifacts for the current sat-geoip dataset build.
 | `kt_sat` | 4 |
 | `kuiper` | 4 |
 | `kvh` | 61 |
-| `marlink` | 30 |
+| `marlink` | 31 |
 | `nasa_jpl` | 15 |
 | `navarino` | 11 |
 | `nbn_sky_muster` | 482 |
 | `nsslglobal` | 1 |
 | `omniaccess` | 13 |
-| `oneweb` | 21 |
+| `oneweb` | 20 |
 | `panasonic_avionics` | 14 |
 | `rignet` | 1 |
 | `rocket_lab` | 2 |
@@ -56,14 +56,14 @@ Generated artifacts for the current sat-geoip dataset build.
 | `sky_perfect_jsat` | 6 |
 | `spacex_infrastructure` | 1 |
 | `speedcast` | 113 |
-| `starlink` | 16216 |
+| `starlink` | 16221 |
 | `swarm` | 1 |
 | `tampnet` | 6 |
 | `telesat` | 44 |
 | `telespazio` | 13 |
 | `thales_avionics` | 1 |
 | `thuraya` | 10 |
-| `turksat` | 980 |
+| `turksat` | 979 |
 | `usap` | 19 |
 | `viasat` | 5051 |
 | `yahsat` | 88 |
@@ -74,29 +74,29 @@ Generated artifacts for the current sat-geoip dataset build.
 | Name | Count |
 |---|---:|
 | `deep_space` | 15 |
-| `geo` | 2733 |
+| `geo` | 2732 |
 | `geo_mss` | 29 |
-| `geo_or_hybrid_satellite` | 5427 |
+| `geo_or_hybrid_satellite` | 5428 |
 | `geo_or_multi_orbit` | 94 |
 | `hybrid_satellite_offshore` | 6 |
-| `leo` | 16256 |
+| `leo` | 16260 |
 | `meo` | 21 |
-| `mixed_satellite` | 410 |
+| `mixed_satellite` | 411 |
 
 
 ## Quality Flags
 
 | Name | Count |
 |---|---:|
-| `bgp_announced` | 11684 |
-| `bgp_not_announced` | 13307 |
+| `bgp_announced` | 11692 |
+| `bgp_not_announced` | 13304 |
 | `geoip_invalid_country_city_pair` | 103 |
 | `geoip_valid` | 14684 |
-| `origin_asn_expected` | 11684 |
+| `origin_asn_expected` | 11692 |
 | `pop_missing` | 10291 |
 | `pop_present` | 4393 |
-| `prefix_only_in_bgp` | 10307 |
-| `prefix_only_in_geofeed` | 13307 |
+| `prefix_only_in_bgp` | 10312 |
+| `prefix_only_in_geofeed` | 13304 |
 | `ptr_missing` | 4393 |
 
 

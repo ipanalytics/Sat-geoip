@@ -3509,9 +3509,9 @@ prefix,geoip_country,geoip_region,geoip_city,in_pops_csv,pop_code,bgp_announced,
 179.65.32.0/23,,,,false,,false,14593,bgp_only
 179.65.32.0/24,IN,IN-DL,Delhi,true,dlhiind1,false,,planned_not_announced
 179.65.33.0/24,IN,IN-DL,Delhi,true,dlhiind1,false,,planned_not_announced
+179.65.34.0/23,,,,false,,false,14593,bgp_only
 179.65.34.0/24,IN,IN-DL,Delhi,true,dlhiind1,false,,planned_not_announced
 179.65.35.0/24,IN,IN-DL,Delhi,true,dlhiind1,false,,planned_not_announced
-179.65.36.0/23,,,,false,,false,14593,bgp_only
 179.65.36.0/24,IN,IN-DL,Delhi,true,dlhiind1,false,,planned_not_announced
 179.65.37.0/24,IN,IN-DL,Delhi,true,dlhiind1,false,,planned_not_announced
 179.65.38.0/24,IN,IN-DL,Delhi,true,dlhiind1,false,,planned_not_announced
@@ -3758,6 +3758,7 @@ prefix,geoip_country,geoip_region,geoip_city,in_pops_csv,pop_code,bgp_announced,
 206.214.229.0/24,,,,false,,false,14593,bgp_only
 206.214.231.0/24,,,,false,,false,14593,bgp_only
 206.214.232.0/24,,,,false,,false,14593,bgp_only
+206.214.237.0/24,,,,false,,false,14593,bgp_only
 206.214.239.0/24,,,,false,,false,14593,bgp_only
 206.224.64.0/20,,,,false,,false,14593,bgp_only
 206.224.64.0/21,,,,false,,false,14593,bgp_only
@@ -4265,6 +4266,7 @@ prefix,geoip_country,geoip_region,geoip_city,in_pops_csv,pop_code,bgp_announced,
 2605:59c0:3600::/40,RE,,Saint-Denis,true,nrbiken1,true,14593,announced
 2605:59c0:3700::/40,RW,RW-01,Kigali,true,nrbiken1,true,14593,announced
 2605:59c0:3700::/41,,,,false,,false,14593,bgp_only
+2605:59c0:3780::/41,,,,false,,false,14593,bgp_only
 2605:59c0:3800::/40,SD,SD-KH,Khartoum,true,mlnnita1,true,14593,announced
 2605:59c0:3900::/40,SD,SD-KH,Khartoum,true,nrbiken1,true,14593,announced
 2605:59c0:3900::/41,,,,false,,false,14593,bgp_only
@@ -4371,7 +4373,7 @@ prefix,geoip_country,geoip_region,geoip_city,in_pops_csv,pop_code,bgp_announced,
 2605:59c0:5053::/48,US,US-TN,Memphis,false,,false,,planned_not_announced
 2605:59c0:5054::/48,BR,BR-RS,Porto Alegre,false,,true,14593,announced
 2605:59c0:5055::/48,US,US-WA,Seattle,true,sttlwax1,true,14593,announced
-2605:59c0:5056::/48,KR,KR-11,Seoul,false,,false,,planned_not_announced
+2605:59c0:5056::/48,KR,KR-11,Seoul,false,,true,14593,announced
 2605:59c0:5057::/48,US,US-TX,Brownsville,false,,true,14593,announced
 2605:59c0:505a::/48,PY,PY-ASU,Asuncion,false,,false,,planned_not_announced
 2605:59c0:505b::/48,KR,KR-11,Seoul,false,,false,,planned_not_announced
@@ -4603,12 +4605,13 @@ prefix,geoip_country,geoip_region,geoip_city,in_pops_csv,pop_code,bgp_announced,
 2605:59c7:907a::/48,,,,false,,false,14593,bgp_only
 2605:59c7:907c::/48,,,,false,,false,14593,bgp_only
 2605:59c7:9083::/48,,,,false,,false,14593,bgp_only
-2605:59c7:9084:100::/56,PR,PR-630,San Juan,true,snjnprx1,false,,planned_not_announced
+2605:59c7:9084:100::/56,PR,,San Juan,true,snjnprx1,false,,planned_not_announced
 2605:59c7:9084::/48,,,,false,,false,14593,bgp_only
 2605:59c7:9085::/48,,,,false,,false,14593,bgp_only
 2605:59c7:9086::/48,,,,false,,false,14593,bgp_only
 2605:59c7:9088::/48,,,,false,,false,14593,bgp_only
 2605:59c7:908b::/48,,,,false,,false,14593,bgp_only
+2605:59c7:908d::/48,,,,false,,false,14593,bgp_only
 2605:59c7:a000:1000::/64,US,US-OH,Wooster,false,,false,,planned_not_announced
 2605:59c7:a000:1001::/64,US,US-OK,Kingfisher,false,,false,,planned_not_announced
 2605:59c7:a000:1002::/64,US,US-GA,Doerun,false,,false,,planned_not_announced
@@ -11518,6 +11521,7 @@ prefix,geoip_country,geoip_region,geoip_city,in_pops_csv,pop_code,bgp_announced,
 2605:59c7:f80b::/48,,,,false,,false,14593,bgp_only
 2605:59c7:f80c::/48,,,,false,,false,14593,bgp_only
 2605:59c7:f80e::/48,,,,false,,false,14593,bgp_only
+2605:59c7:f80f::/48,,,,false,,false,14593,bgp_only
 2605:59c7:f813::/48,,,,false,,false,14593,bgp_only
 2605:59c7:f815::/48,,,,false,,false,14593,bgp_only
 2605:59c8:1000::/40,US,US-IL,Chicago,true,chcoilx1,true,14593,announced
@@ -14992,7 +14996,7 @@ prefix,geoip_country,geoip_region,geoip_city,in_pops_csv,pop_code,bgp_announced,
 74.245.205.0/24,,,,false,,false,14593,bgp_only
 74.245.206.0/24,,,,false,,false,14593,bgp_only
 74.245.207.0/24,,,,false,,false,14593,bgp_only
-74.245.207.192/27,PR,PR-630,San Juan,true,snjnprx1,false,,planned_not_announced
+74.245.207.192/27,PR,,San Juan,true,snjnprx1,false,,planned_not_announced
 74.245.208.0/24,,,,false,,false,14593,bgp_only
 74.245.209.0/24,,,,false,,false,14593,bgp_only
 74.245.21.0/24,DJ,DJ-DJ,Djibouti,true,djbidji1,true,14593,announced
@@ -15077,8 +15081,8 @@ prefix,geoip_country,geoip_region,geoip_city,in_pops_csv,pop_code,bgp_announced,
 74.245.51.0/24,BR,BR-RS,Porto Alegre,false,,true,14593,announced
 74.245.52.0/24,,,,false,,false,14593,bgp_only
 74.245.53.0/24,,,,false,,false,14593,bgp_only
-74.245.54.0/24,KR,KR-11,Seoul,false,,false,,planned_not_announced
-74.245.55.0/24,KR,KR-11,Seoul,false,,false,,planned_not_announced
+74.245.54.0/24,KR,KR-11,Seoul,false,,true,14593,announced
+74.245.55.0/24,KR,KR-11,Seoul,false,,true,14593,announced
 74.245.56.0/24,US,US-TX,Brownsville,false,,true,14593,announced
 74.245.59.0/24,PY,PY-ASU,Asuncion,false,,false,,planned_not_announced
 74.245.6.0/24,GB,GB-LND,London,true,lndngbr1,true,14593,announced
@@ -15247,6 +15251,7 @@ prefix,geoip_country,geoip_region,geoip_city,in_pops_csv,pop_code,bgp_announced,
 9.161.68.0/24,AU,AU-NSW,Sydney,false,,true,14593,announced
 9.161.7.0/24,,,,false,,false,14593,bgp_only
 9.161.70.0/24,,,,false,,false,14593,bgp_only
+9.161.71.0/24,,,,false,,false,14593,bgp_only
 9.161.75.0/24,,,,false,,false,14593,bgp_only
 9.161.77.0/24,,,,false,,false,14593,bgp_only
 9.161.8.0/24,,,,false,,false,14593,bgp_only

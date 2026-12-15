@@ -65,10 +65,10 @@ The resolver applies fixed precedence rules:
 <!-- SAT_GEOIP_STATS_START -->
 | Dataset metric | Count |
 |---|---:|
-| Prefixes | 24991 |
-| Announced prefixes | 11684 |
-| GeoFeed-only prefixes | 13307 |
-| BGP-only prefixes | 10307 |
+| Prefixes | 24996 |
+| Announced prefixes | 11692 |
+| GeoFeed-only prefixes | 13304 |
+| BGP-only prefixes | 10312 |
 | Prefixes with PoP assignment | 4393 |
 | Ground station claims | 0 |
 
@@ -84,7 +84,7 @@ The resolver applies fixed precedence rules:
 | `castor_marine` | 6 |
 | `china_satcom` | 77 |
 | `esa` | 80 |
-| `eutelsat_skylogic` | 274 |
+| `eutelsat_skylogic` | 275 |
 | `gazprom_space_systems` | 54 |
 | `gilat_telecom` | 232 |
 | `gogo_business_aviation` | 1 |
@@ -99,13 +99,13 @@ The resolver applies fixed precedence rules:
 | `kt_sat` | 4 |
 | `kuiper` | 4 |
 | `kvh` | 61 |
-| `marlink` | 30 |
+| `marlink` | 31 |
 | `nasa_jpl` | 15 |
 | `navarino` | 11 |
 | `nbn_sky_muster` | 482 |
 | `nsslglobal` | 1 |
 | `omniaccess` | 13 |
-| `oneweb` | 21 |
+| `oneweb` | 20 |
 | `panasonic_avionics` | 14 |
 | `rignet` | 1 |
 | `rocket_lab` | 2 |
@@ -116,14 +116,14 @@ The resolver applies fixed precedence rules:
 | `sky_perfect_jsat` | 6 |
 | `spacex_infrastructure` | 1 |
 | `speedcast` | 113 |
-| `starlink` | 16216 |
+| `starlink` | 16221 |
 | `swarm` | 1 |
 | `tampnet` | 6 |
 | `telesat` | 44 |
 | `telespazio` | 13 |
 | `thales_avionics` | 1 |
 | `thuraya` | 10 |
-| `turksat` | 980 |
+| `turksat` | 979 |
 | `usap` | 19 |
 | `viasat` | 5051 |
 | `yahsat` | 88 |
@@ -133,14 +133,14 @@ The resolver applies fixed precedence rules:
 | Name | Count |
 |---|---:|
 | `deep_space` | 15 |
-| `geo` | 2733 |
+| `geo` | 2732 |
 | `geo_mss` | 29 |
-| `geo_or_hybrid_satellite` | 5427 |
+| `geo_or_hybrid_satellite` | 5428 |
 | `geo_or_multi_orbit` | 94 |
 | `hybrid_satellite_offshore` | 6 |
-| `leo` | 16256 |
+| `leo` | 16260 |
 | `meo` | 21 |
-| `mixed_satellite` | 410 |
+| `mixed_satellite` | 411 |
 <!-- SAT_GEOIP_STATS_END -->
 
 The checked-in `outputs/` directory is generated from live public feeds. The example evidence fixture remains in the repository to exercise acceptance cases and deterministic tests.
