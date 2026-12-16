@@ -1,17 +1,22 @@
 prefix,change_type,changed_at,operator,previous_operator,bgp_state,previous_bgp_state,origin_asn,previous_origin_asn,pop_code,previous_pop_code,geoip_country,previous_geoip_country,geoip_region,previous_geoip_region,geoip_city,previous_geoip_city
-2605:59c0:5056::/48,changed,2026-12-15T23:01:49Z,starlink,starlink,announced,planned_not_announced,14593,,,,KR,KR,KR-11,KR-11,Seoul,Seoul
-2605:59c7:9084:100::/56,changed,2026-12-15T23:01:49Z,starlink,starlink,planned_not_announced,planned_not_announced,,,snjnprx1,snjnprx1,PR,PR,,PR-630,San Juan,San Juan
-74.245.207.192/27,changed,2026-12-15T23:01:49Z,starlink,starlink,planned_not_announced,planned_not_announced,,,snjnprx1,snjnprx1,PR,PR,,PR-630,San Juan,San Juan
-74.245.54.0/24,changed,2026-12-15T23:01:49Z,starlink,starlink,announced,planned_not_announced,14593,,,,KR,KR,KR-11,KR-11,Seoul,Seoul
-74.245.55.0/24,changed,2026-12-15T23:01:49Z,starlink,starlink,announced,planned_not_announced,14593,,,,KR,KR,KR-11,KR-11,Seoul,Seoul
-179.65.34.0/23,new,2026-12-15T23:01:49Z,starlink,,bgp_only,,14593,,,,,,,,,
-193.220.2.0/23,new,2026-12-15T23:01:49Z,marlink,,bgp_only,,5377,,,,,,,,,
-206.214.237.0/24,new,2026-12-15T23:01:49Z,starlink,,bgp_only,,14593,,,,,,,,,
-2605:59c0:3780::/41,new,2026-12-15T23:01:49Z,starlink,,bgp_only,,14593,,,,,,,,,
-2605:59c7:908d::/48,new,2026-12-15T23:01:49Z,starlink,,bgp_only,,14593,,,,,,,,,
-2605:59c7:f80f::/48,new,2026-12-15T23:01:49Z,starlink,,bgp_only,,14593,,,,,,,,,
-88.202.11.0/24,new,2026-12-15T23:01:49Z,eutelsat_skylogic,,bgp_only,,29286,,,,,,,,,
-9.161.71.0/24,new,2026-12-15T23:01:49Z,starlink,,bgp_only,,14593,,,,,,,,,
-178.233.78.0/24,withdrawn,2026-12-15T23:01:49Z,turksat,turksat,withdrawn_recently,bgp_only,47524,47524,,,,,,,,
-179.65.36.0/23,withdrawn,2026-12-15T23:01:49Z,starlink,starlink,withdrawn_recently,bgp_only,14593,14593,,,,,,,,
-92.181.171.0/24,withdrawn,2026-12-15T23:01:49Z,oneweb,oneweb,withdrawn_recently,bgp_only,800,800,,,,,,,,
+129.222.57.0/24,changed,2026-12-16T14:20:56Z,starlink,starlink,announced,planned_not_announced,14593,,sfiabgr1,sfiabgr1,GR,GR,GR-I,GR-I,Athens,Athens
+179.238.192.0/23,new,2026-12-16T14:20:56Z,starlink,,bgp_only,,14593,,,,,,,,,
+179.238.192.0/24,new,2026-12-16T14:20:56Z,starlink,,planned_not_announced,,,,prtebra1,,PY,,PY-ASU,,Asuncion,
+179.238.193.0/24,new,2026-12-16T14:20:56Z,starlink,,planned_not_announced,,,,prtebra1,,PY,,PY-ASU,,Asuncion,
+179.238.194.0/23,new,2026-12-16T14:20:56Z,starlink,,bgp_only,,14593,,,,,,,,,
+179.238.194.0/24,new,2026-12-16T14:20:56Z,starlink,,planned_not_announced,,,,prtebra1,,PY,,PY-ASU,,Asuncion,
+179.238.195.0/24,new,2026-12-16T14:20:56Z,starlink,,planned_not_announced,,,,prtebra1,,PY,,PY-ASU,,Asuncion,
+179.238.196.0/23,new,2026-12-16T14:20:56Z,starlink,,bgp_only,,14593,,,,,,,,,
+179.238.196.0/24,new,2026-12-16T14:20:56Z,starlink,,planned_not_announced,,,,prtebra1,,BO,,BO-S,,Santa Cruz de la Sierra,
+179.238.197.0/24,new,2026-12-16T14:20:56Z,starlink,,planned_not_announced,,,,prtebra1,,BO,,BO-S,,Santa Cruz de la Sierra,
+179.238.198.0/23,new,2026-12-16T14:20:56Z,starlink,,bgp_only,,14593,,,,,,,,,
+179.238.198.0/24,new,2026-12-16T14:20:56Z,starlink,,planned_not_announced,,,,prtebra1,,AR,,AR-C,,Buenos Aires,
+179.238.199.0/24,new,2026-12-16T14:20:56Z,starlink,,planned_not_announced,,,,prtebra1,,AR,,AR-C,,Buenos Aires,
+179.65.106.0/24,new,2026-12-16T14:20:56Z,starlink,,planned_not_announced,,,,,,KR,,KR-11,,Seoul,
+179.65.107.0/24,new,2026-12-16T14:20:56Z,starlink,,planned_not_announced,,,,,,KR,,KR-11,,Seoul,
+216.234.202.0/24,new,2026-12-16T14:20:56Z,starlink,,bgp_only,,14593,,,,,,,,,
+216.234.203.0/24,new,2026-12-16T14:20:56Z,starlink,,bgp_only,,14593,,,,,,,,,
+2406:2d40:5000::/38,new,2026-12-16T14:20:56Z,starlink,,planned_not_announced,,,,,,KR,,KR-11,,Seoul,
+2803:9810:5700::/40,new,2026-12-16T14:20:56Z,starlink,,announced,,14593,,prtebra1,,AR,,AR-C,,Buenos Aires,
+2803:9810:5800::/40,new,2026-12-16T14:20:56Z,starlink,,announced,,14593,,prtebra1,,BO,,BO-S,,Santa Cruz de la Sierra,
+2803:9810:8800::/38,new,2026-12-16T14:20:56Z,starlink,,planned_not_announced,,,,,,PY,,PY-ASU,,Asuncion,

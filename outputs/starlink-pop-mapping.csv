@@ -1878,6 +1878,14 @@ prefix,pop_code,pop_iata,source
 179.238.19.0/24,frtabra1,for,starlink_pops_csv
 179.238.190.0/24,limaper1,lim,starlink_pops_csv
 179.238.191.0/24,limaper1,lim,starlink_pops_csv
+179.238.192.0/24,prtebra1,poa,starlink_pops_csv
+179.238.193.0/24,prtebra1,poa,starlink_pops_csv
+179.238.194.0/24,prtebra1,poa,starlink_pops_csv
+179.238.195.0/24,prtebra1,poa,starlink_pops_csv
+179.238.196.0/24,prtebra1,poa,starlink_pops_csv
+179.238.197.0/24,prtebra1,poa,starlink_pops_csv
+179.238.198.0/24,prtebra1,poa,starlink_pops_csv
+179.238.199.0/24,prtebra1,poa,starlink_pops_csv
 179.238.2.0/24,bgtacol1,bog,starlink_pops_csv
 179.238.20.0/24,splobra1,gru,starlink_pops_csv
 179.238.21.0/24,splobra1,gru,starlink_pops_csv
@@ -3213,6 +3221,8 @@ prefix,pop_code,pop_iata,source
 2803:9810:5400::/40,prtebra1,poa,starlink_pops_csv
 2803:9810:5500::/40,bgtacol1,bog,starlink_pops_csv
 2803:9810:5600::/40,bgtacol1,bog,starlink_pops_csv
+2803:9810:5700::/40,prtebra1,poa,starlink_pops_csv
+2803:9810:5800::/40,prtebra1,poa,starlink_pops_csv
 2803:9810:5900::/40,bnssarg1,eze,starlink_pops_csv
 2803:9810:5a00::/40,qrtomex1,qro,starlink_pops_csv
 2803:9810:5b00::/40,frtabra1,for,starlink_pops_csv

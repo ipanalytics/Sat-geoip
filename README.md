@@ -65,11 +65,11 @@ The resolver applies fixed precedence rules:
 <!-- SAT_GEOIP_STATS_START -->
 | Dataset metric | Count |
 |---|---:|
-| Prefixes | 24996 |
-| Announced prefixes | 11692 |
-| GeoFeed-only prefixes | 13304 |
-| BGP-only prefixes | 10312 |
-| Prefixes with PoP assignment | 4393 |
+| Prefixes | 25016 |
+| Announced prefixes | 11701 |
+| GeoFeed-only prefixes | 13315 |
+| BGP-only prefixes | 10318 |
+| Prefixes with PoP assignment | 4403 |
 | Ground station claims | 0 |
 
 ### Operators
@@ -116,7 +116,7 @@ The resolver applies fixed precedence rules:
 | `sky_perfect_jsat` | 6 |
 | `spacex_infrastructure` | 1 |
 | `speedcast` | 113 |
-| `starlink` | 16221 |
+| `starlink` | 16241 |
 | `swarm` | 1 |
 | `tampnet` | 6 |
 | `telesat` | 44 |
@@ -138,7 +138,7 @@ The resolver applies fixed precedence rules:
 | `geo_or_hybrid_satellite` | 5428 |
 | `geo_or_multi_orbit` | 94 |
 | `hybrid_satellite_offshore` | 6 |
-| `leo` | 16260 |
+| `leo` | 16280 |
 | `meo` | 21 |
 | `mixed_satellite` | 411 |
 <!-- SAT_GEOIP_STATS_END -->
