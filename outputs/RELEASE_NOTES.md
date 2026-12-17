@@ -4,12 +4,12 @@ Generated artifacts for the current sat-geoip dataset build.
 
 | Metric | Count |
 |---|---:|
-| Prefixes | 25016 |
-| Announced prefixes | 11701 |
+| Prefixes | 25013 |
+| Announced prefixes | 11698 |
 | GeoFeed-only prefixes | 13315 |
-| BGP-only prefixes | 10318 |
-| Prefixes with PoP assignment | 4403 |
-| Active user claims | 11701 |
+| BGP-only prefixes | 10313 |
+| Prefixes with PoP assignment | 4401 |
+| Active user claims | 11698 |
 | Ground station claims | 0 |
 
 ## Operators
@@ -26,7 +26,7 @@ Generated artifacts for the current sat-geoip dataset build.
 | `esa` | 80 |
 | `eutelsat_skylogic` | 275 |
 | `gazprom_space_systems` | 54 |
-| `gilat_telecom` | 232 |
+| `gilat_telecom` | 235 |
 | `gogo_business_aviation` | 1 |
 | `hispasat` | 33 |
 | `hughes` | 647 |
@@ -56,7 +56,7 @@ Generated artifacts for the current sat-geoip dataset build.
 | `sky_perfect_jsat` | 6 |
 | `spacex_infrastructure` | 1 |
 | `speedcast` | 113 |
-| `starlink` | 16241 |
+| `starlink` | 16235 |
 | `swarm` | 1 |
 | `tampnet` | 6 |
 | `telesat` | 44 |
@@ -74,12 +74,12 @@ Generated artifacts for the current sat-geoip dataset build.
 | Name | Count |
 |---|---:|
 | `deep_space` | 15 |
-| `geo` | 2732 |
+| `geo` | 2735 |
 | `geo_mss` | 29 |
 | `geo_or_hybrid_satellite` | 5428 |
 | `geo_or_multi_orbit` | 94 |
 | `hybrid_satellite_offshore` | 6 |
-| `leo` | 16280 |
+| `leo` | 16274 |
 | `meo` | 21 |
 | `mixed_satellite` | 411 |
 
@@ -88,15 +88,15 @@ Generated artifacts for the current sat-geoip dataset build.
 
 | Name | Count |
 |---|---:|
-| `bgp_announced` | 11701 |
+| `bgp_announced` | 11698 |
 | `bgp_not_announced` | 13315 |
 | `geoip_invalid_country_city_pair` | 103 |
-| `geoip_valid` | 14698 |
-| `origin_asn_expected` | 11701 |
-| `pop_missing` | 10295 |
-| `pop_present` | 4403 |
-| `prefix_only_in_bgp` | 10318 |
+| `geoip_valid` | 14700 |
+| `origin_asn_expected` | 11698 |
+| `pop_missing` | 10299 |
+| `pop_present` | 4401 |
+| `prefix_only_in_bgp` | 10313 |
 | `prefix_only_in_geofeed` | 13315 |
-| `ptr_missing` | 4403 |
+| `ptr_missing` | 4401 |
 
 
