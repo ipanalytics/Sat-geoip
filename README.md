@@ -65,11 +65,11 @@ The resolver applies fixed precedence rules:
 <!-- SAT_GEOIP_STATS_START -->
 | Dataset metric | Count |
 |---|---:|
-| Prefixes | 25013 |
-| Announced prefixes | 11698 |
-| GeoFeed-only prefixes | 13315 |
-| BGP-only prefixes | 10313 |
-| Prefixes with PoP assignment | 4401 |
+| Prefixes | 25011 |
+| Announced prefixes | 11694 |
+| GeoFeed-only prefixes | 13317 |
+| BGP-only prefixes | 10310 |
+| Prefixes with PoP assignment | 4410 |
 | Ground station claims | 0 |
 
 ### Operators
@@ -81,7 +81,7 @@ The resolver applies fixed precedence rules:
 | `bentley_walker` | 28 |
 | `caprock` | 3 |
 | `carnival` | 1 |
-| `castor_marine` | 6 |
+| `castor_marine` | 7 |
 | `china_satcom` | 77 |
 | `esa` | 80 |
 | `eutelsat_skylogic` | 275 |
@@ -90,7 +90,7 @@ The resolver applies fixed precedence rules:
 | `gogo_business_aviation` | 1 |
 | `hispasat` | 33 |
 | `hughes` | 647 |
-| `inmarsat` | 55 |
+| `inmarsat` | 56 |
 | `intelsat` | 94 |
 | `intelsat_general` | 3 |
 | `iridium` | 11 |
@@ -105,7 +105,7 @@ The resolver applies fixed precedence rules:
 | `nbn_sky_muster` | 482 |
 | `nsslglobal` | 1 |
 | `omniaccess` | 13 |
-| `oneweb` | 20 |
+| `oneweb` | 21 |
 | `panasonic_avionics` | 14 |
 | `rignet` | 1 |
 | `rocket_lab` | 2 |
@@ -116,7 +116,7 @@ The resolver applies fixed precedence rules:
 | `sky_perfect_jsat` | 6 |
 | `spacex_infrastructure` | 1 |
 | `speedcast` | 113 |
-| `starlink` | 16235 |
+| `starlink` | 16231 |
 | `swarm` | 1 |
 | `tampnet` | 6 |
 | `telesat` | 44 |
@@ -125,7 +125,7 @@ The resolver applies fixed precedence rules:
 | `thuraya` | 10 |
 | `turksat` | 979 |
 | `usap` | 19 |
-| `viasat` | 5051 |
+| `viasat` | 5050 |
 | `yahsat` | 88 |
 
 ### Orbit Classes
@@ -138,9 +138,9 @@ The resolver applies fixed precedence rules:
 | `geo_or_hybrid_satellite` | 5428 |
 | `geo_or_multi_orbit` | 94 |
 | `hybrid_satellite_offshore` | 6 |
-| `leo` | 16274 |
+| `leo` | 16271 |
 | `meo` | 21 |
-| `mixed_satellite` | 411 |
+| `mixed_satellite` | 412 |
 <!-- SAT_GEOIP_STATS_END -->
 
 The checked-in `outputs/` directory is generated from live public feeds. The example evidence fixture remains in the repository to exercise acceptance cases and deterministic tests.

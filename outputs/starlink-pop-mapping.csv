@@ -2115,6 +2115,8 @@ prefix,pop_code,pop_iata,source
 179.65.10.0/24,chniind1,maa,starlink_pops_csv
 179.65.104.0/24,sydyaus1,syd,starlink_pops_csv
 179.65.105.0/24,sydyaus1,syd,starlink_pops_csv
+179.65.106.0/24,sllxkor1,icn,starlink_pops_csv
+179.65.107.0/24,sllxkor1,icn,starlink_pops_csv
 179.65.108.0/24,sngesgp1,sin,starlink_pops_csv
 179.65.109.0/24,sngesgp1,sin,starlink_pops_csv
 179.65.11.0/24,chniind1,maa,starlink_pops_csv
@@ -2614,6 +2616,7 @@ prefix,pop_code,pop_iata,source
 2406:2d40:4b00::/40,sydyaus1,syd,starlink_pops_csv
 2406:2d40:4c00::/40,kllrmys1,kul,starlink_pops_csv
 2406:2d40:4d00::/40,sydyaus1,syd,starlink_pops_csv
+2406:2d40:5000::/38,sllxkor1,icn,starlink_pops_csv
 2406:2d40:5800::/40,almykaz1,ala,starlink_pops_csv
 2406:2d40:5900::/40,almykaz1,ala,starlink_pops_csv
 2406:2d40:5a00::/40,tkyojpn1,nrt,starlink_pops_csv
@@ -2809,6 +2812,7 @@ prefix,pop_code,pop_iata,source
 2605:59c0:5051::/48,dllstxx1,dfw,starlink_pops_csv
 2605:59c0:5052::/48,chcoilx1,ord,starlink_pops_csv
 2605:59c0:5055::/48,sttlwax1,sea,starlink_pops_csv
+2605:59c0:5056::/48,sllxkor1,icn,starlink_pops_csv
 2605:59c0:5100::/40,kmpauga1,ebb,starlink_pops_csv
 2605:59c0:5200::/40,lgosnga1,los,starlink_pops_csv
 2605:59c0:5400::/40,clgycan1,yyc,starlink_pops_csv
@@ -2889,6 +2893,7 @@ prefix,pop_code,pop_iata,source
 2605:59c0::/40,ashnvax2,iad,starlink_pops_csv
 2605:59c0:a000::/38,dohaqat1,doh,starlink_pops_csv
 2605:59c0:a00::/40,sfiabgr1,sof,starlink_pops_csv
+2605:59c0:a400::/38,sllxkor1,icn,starlink_pops_csv
 2605:59c0:a800::/38,mclntxx1,mfe,starlink_pops_csv
 2605:59c0:b000::/40,chcoilx1,ord,starlink_pops_csv
 2605:59c0:b00::/40,mdrdesp1,mad,starlink_pops_csv
@@ -3750,6 +3755,8 @@ prefix,pop_code,pop_iata,source
 74.245.40.0/24,stcmswe1,arn,starlink_pops_csv
 74.245.41.0/24,stcmswe1,arn,starlink_pops_csv
 74.245.5.0/24,drwnaus1,drw,starlink_pops_csv
+74.245.54.0/24,sllxkor1,icn,starlink_pops_csv
+74.245.55.0/24,sllxkor1,icn,starlink_pops_csv
 74.245.6.0/24,lndngbr1,lhr,starlink_pops_csv
 74.245.7.0/24,bnssarg1,eze,starlink_pops_csv
 74.245.8.0/24,mdrdesp1,mad,starlink_pops_csv
@@ -3913,6 +3920,8 @@ prefix,pop_code,pop_iata,source
 9.170.233.0/24,mclntxx1,mfe,starlink_pops_csv
 9.170.234.0/24,dllstxx1,dfw,starlink_pops_csv
 9.170.235.0/24,dllstxx1,dfw,starlink_pops_csv
+9.170.236.0/24,sllxkor1,icn,starlink_pops_csv
+9.170.237.0/24,sllxkor1,icn,starlink_pops_csv
 9.170.24.0/24,ashnvax2,iad,starlink_pops_csv
 9.170.25.0/24,ashnvax2,iad,starlink_pops_csv
 9.170.26.0/24,dllstxx1,dfw,starlink_pops_csv

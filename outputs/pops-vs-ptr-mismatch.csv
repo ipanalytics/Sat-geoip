@@ -2115,6 +2115,8 @@ prefix,pop_code,ptr_pop_code,ptr_state
 179.65.10.0/24,chniind1,,ptr_missing
 179.65.104.0/24,sydyaus1,,ptr_missing
 179.65.105.0/24,sydyaus1,,ptr_missing
+179.65.106.0/24,sllxkor1,,ptr_missing
+179.65.107.0/24,sllxkor1,,ptr_missing
 179.65.108.0/24,sngesgp1,,ptr_missing
 179.65.109.0/24,sngesgp1,,ptr_missing
 179.65.11.0/24,chniind1,,ptr_missing
@@ -2614,6 +2616,7 @@ prefix,pop_code,ptr_pop_code,ptr_state
 2406:2d40:4b00::/40,sydyaus1,,ptr_missing
 2406:2d40:4c00::/40,kllrmys1,,ptr_missing
 2406:2d40:4d00::/40,sydyaus1,,ptr_missing
+2406:2d40:5000::/38,sllxkor1,,ptr_missing
 2406:2d40:5800::/40,almykaz1,,ptr_missing
 2406:2d40:5900::/40,almykaz1,,ptr_missing
 2406:2d40:5a00::/40,tkyojpn1,,ptr_missing
@@ -2809,6 +2812,7 @@ prefix,pop_code,ptr_pop_code,ptr_state
 2605:59c0:5051::/48,dllstxx1,,ptr_missing
 2605:59c0:5052::/48,chcoilx1,,ptr_missing
 2605:59c0:5055::/48,sttlwax1,,ptr_missing
+2605:59c0:5056::/48,sllxkor1,,ptr_missing
 2605:59c0:5100::/40,kmpauga1,,ptr_missing
 2605:59c0:5200::/40,lgosnga1,,ptr_missing
 2605:59c0:5400::/40,clgycan1,,ptr_missing
@@ -2889,6 +2893,7 @@ prefix,pop_code,ptr_pop_code,ptr_state
 2605:59c0::/40,ashnvax2,,ptr_missing
 2605:59c0:a000::/38,dohaqat1,,ptr_missing
 2605:59c0:a00::/40,sfiabgr1,,ptr_missing
+2605:59c0:a400::/38,sllxkor1,,ptr_missing
 2605:59c0:a800::/38,mclntxx1,,ptr_missing
 2605:59c0:b000::/40,chcoilx1,,ptr_missing
 2605:59c0:b00::/40,mdrdesp1,,ptr_missing
@@ -3750,6 +3755,8 @@ prefix,pop_code,ptr_pop_code,ptr_state
 74.245.40.0/24,stcmswe1,,ptr_missing
 74.245.41.0/24,stcmswe1,,ptr_missing
 74.245.5.0/24,drwnaus1,,ptr_missing
+74.245.54.0/24,sllxkor1,,ptr_missing
+74.245.55.0/24,sllxkor1,,ptr_missing
 74.245.6.0/24,lndngbr1,,ptr_missing
 74.245.7.0/24,bnssarg1,,ptr_missing
 74.245.8.0/24,mdrdesp1,,ptr_missing
@@ -3913,6 +3920,8 @@ prefix,pop_code,ptr_pop_code,ptr_state
 9.170.233.0/24,mclntxx1,,ptr_missing
 9.170.234.0/24,dllstxx1,,ptr_missing
 9.170.235.0/24,dllstxx1,,ptr_missing
+9.170.236.0/24,sllxkor1,,ptr_missing
+9.170.237.0/24,sllxkor1,,ptr_missing
 9.170.24.0/24,ashnvax2,,ptr_missing
 9.170.25.0/24,ashnvax2,,ptr_missing
 9.170.26.0/24,dllstxx1,,ptr_missing

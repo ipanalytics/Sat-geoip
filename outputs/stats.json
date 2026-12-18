@@ -1,16 +1,16 @@
 {
-  "total_prefixes": 25013,
-  "announced_prefixes": 11698,
-  "geofeed_only_prefixes": 13315,
-  "bgp_only_prefixes": 10313,
-  "prefixes_with_pop": 4401,
+  "total_prefixes": 25011,
+  "announced_prefixes": 11694,
+  "geofeed_only_prefixes": 13317,
+  "bgp_only_prefixes": 10310,
+  "prefixes_with_pop": 4410,
   "operators": {
     "anuvu": 74,
     "avanti": 22,
     "bentley_walker": 28,
     "caprock": 3,
     "carnival": 1,
-    "castor_marine": 6,
+    "castor_marine": 7,
     "china_satcom": 77,
     "esa": 80,
     "eutelsat_skylogic": 275,
@@ -19,7 +19,7 @@
     "gogo_business_aviation": 1,
     "hispasat": 33,
     "hughes": 647,
-    "inmarsat": 55,
+    "inmarsat": 56,
     "intelsat": 94,
     "intelsat_general": 3,
     "iridium": 11,
@@ -34,7 +34,7 @@
     "nbn_sky_muster": 482,
     "nsslglobal": 1,
     "omniaccess": 13,
-    "oneweb": 20,
+    "oneweb": 21,
     "panasonic_avionics": 14,
     "rignet": 1,
     "rocket_lab": 2,
@@ -45,7 +45,7 @@
     "sky_perfect_jsat": 6,
     "spacex_infrastructure": 1,
     "speedcast": 113,
-    "starlink": 16235,
+    "starlink": 16231,
     "swarm": 1,
     "tampnet": 6,
     "telesat": 44,
@@ -54,7 +54,7 @@
     "thuraya": 10,
     "turksat": 979,
     "usap": 19,
-    "viasat": 5051,
+    "viasat": 5050,
     "yahsat": 88
   },
   "orbit_classes": {
@@ -64,22 +64,22 @@
     "geo_or_hybrid_satellite": 5428,
     "geo_or_multi_orbit": 94,
     "hybrid_satellite_offshore": 6,
-    "leo": 16274,
+    "leo": 16271,
     "meo": 21,
-    "mixed_satellite": 411
+    "mixed_satellite": 412
   },
   "quality_flags": {
-    "bgp_announced": 11698,
-    "bgp_not_announced": 13315,
+    "bgp_announced": 11694,
+    "bgp_not_announced": 13317,
     "geoip_invalid_country_city_pair": 103,
-    "geoip_valid": 14700,
-    "origin_asn_expected": 11698,
-    "pop_missing": 10299,
-    "pop_present": 4401,
-    "prefix_only_in_bgp": 10313,
-    "prefix_only_in_geofeed": 13315,
-    "ptr_missing": 4401
+    "geoip_valid": 14701,
+    "origin_asn_expected": 11694,
+    "pop_missing": 10291,
+    "pop_present": 4410,
+    "prefix_only_in_bgp": 10310,
+    "prefix_only_in_geofeed": 13317,
+    "ptr_missing": 4410
   },
   "ground_station_claims": 0,
-  "active_user_claims": 11698
+  "active_user_claims": 11694
 }
