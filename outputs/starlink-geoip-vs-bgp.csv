@@ -3145,6 +3145,7 @@ prefix,geoip_country,geoip_region,geoip_city,in_pops_csv,pop_code,bgp_announced,
 179.64.173.0/24,,,,false,,false,14593,bgp_only
 179.64.174.0/24,,,,false,,false,14593,bgp_only
 179.64.176.0/24,,,,false,,false,14593,bgp_only
+179.64.177.0/24,,,,false,,false,14593,bgp_only
 179.64.178.0/24,,,,false,,false,14593,bgp_only
 179.64.179.0/24,,,,false,,false,14593,bgp_only
 179.64.18.0/23,,,,false,,false,14593,bgp_only
@@ -3520,7 +3521,6 @@ prefix,geoip_country,geoip_region,geoip_city,in_pops_csv,pop_code,bgp_announced,
 179.65.30.0/23,,,,false,,false,14593,bgp_only
 179.65.30.0/24,IN,IN-WB,Kolkata,true,klkaind1,false,,planned_not_announced
 179.65.31.0/24,IN,IN-WB,Kolkata,true,klkaind1,false,,planned_not_announced
-179.65.32.0/23,,,,false,,false,14593,bgp_only
 179.65.32.0/24,IN,IN-DL,Delhi,true,dlhiind1,false,,planned_not_announced
 179.65.33.0/24,IN,IN-DL,Delhi,true,dlhiind1,false,,planned_not_announced
 179.65.34.0/23,,,,false,,false,14593,bgp_only
@@ -4603,6 +4603,7 @@ prefix,geoip_country,geoip_region,geoip_city,in_pops_csv,pop_code,bgp_announced,
 2605:59c7:9068::/48,,,,false,,false,14593,bgp_only
 2605:59c7:906a::/48,,,,false,,false,14593,bgp_only
 2605:59c7:906e::/48,,,,false,,false,14593,bgp_only
+2605:59c7:9070::/48,,,,false,,false,14593,bgp_only
 2605:59c7:9072::/48,,,,false,,false,14593,bgp_only
 2605:59c7:9076::/48,,,,false,,false,14593,bgp_only
 2605:59c7:9077::/48,,,,false,,false,14593,bgp_only
@@ -11817,7 +11818,12 @@ prefix,geoip_country,geoip_region,geoip_city,in_pops_csv,pop_code,bgp_announced,
 2605:59ca:80a4::/46,GB,GB-LND,London,false,,true,14593,announced
 2605:59ca:80a8::/48,NL,NL-NH,Amsterdam,false,,true,14593,announced
 2605:59ca:80a9::/48,KR,KR-11,Seoul,false,,true,14593,announced
-2605:59ca:80c0::/48,AE,AE-DU,Dubai,false,,false,,planned_not_announced
+2605:59ca:80c0::/48,AE,AE-DU,Dubai,false,,true,14593,announced
+2605:59ca:80c1::/48,AR,AR-C,Buenos Aires,false,,true,14593,announced
+2605:59ca:80c2::/48,AT,AT-9,Vienna,false,,true,14593,announced
+2605:59ca:80c3::/48,AU,AU-NSW,Sydney,false,,true,14593,announced
+2605:59ca:80c4::/48,BE,BE-BRU,Brussels,false,,true,14593,announced
+2605:59ca:80c5::/48,BG,BG-22,Sofia,false,,true,14593,announced
 2605:59ca:8100::/40,RE,,Saint-Denis,true,jhngzaf1,true,14593,announced
 2605:59ca:8200::/40,MG,MG-T,Antananarivo,true,jhngzaf1,true,14593,announced
 2605:59ca:8200::/41,,,,false,,false,14593,bgp_only
@@ -11993,6 +11999,7 @@ prefix,geoip_country,geoip_region,geoip_city,in_pops_csv,pop_code,bgp_announced,
 2803:9810:4680::/41,,,,false,,false,14593,bgp_only
 2803:9810:4700::/40,PY,PY-ASU,Asuncion,true,prtebra1,true,14593,announced
 2803:9810:4800::/40,VE,VE-A,Caracas,true,bgtacol1,true,14593,announced
+2803:9810:4880::/41,,,,false,,false,14593,bgp_only
 2803:9810:4900::/40,BR,BR-SP,Sao Paulo,true,splobra1,true,14593,announced
 2803:9810:4900::/41,,,,false,,false,14593,bgp_only
 2803:9810:4980::/41,,,,false,,false,14593,bgp_only
@@ -12052,6 +12059,7 @@ prefix,geoip_country,geoip_region,geoip_city,in_pops_csv,pop_code,bgp_announced,
 2803:9810:7c00::/38,BR,BR-DF,Brasilia,true,brsabra1,true,14593,announced
 2803:9810:8000::/38,AR,AR-C,Buenos Aires,true,bnssarg1,true,14593,announced
 2803:9810:800::/38,CO,CO-DC,Bogota,true,bgtacol1,true,14593,announced
+2803:9810:800::/41,,,,false,,false,14593,bgp_only
 2803:9810:8400::/40,AR,AR-C,Buenos Aires,true,sntochl1,true,14593,announced
 2803:9810:8400::/41,,,,false,,false,14593,bgp_only
 2803:9810:8480::/41,,,,false,,false,14593,bgp_only
@@ -15029,6 +15037,7 @@ prefix,geoip_country,geoip_region,geoip_city,in_pops_csv,pop_code,bgp_announced,
 74.245.220.0/27,CO,CO-DC,Bogota,true,bgtacol1,false,,planned_not_announced
 74.245.221.0/24,,,,false,,false,14593,bgp_only
 74.245.221.0/27,AR,AR-C,Buenos Aires,true,bnssarg1,false,,planned_not_announced
+74.245.222.0/24,,,,false,,false,14593,bgp_only
 74.245.224.0/24,,,,false,,false,14593,bgp_only
 74.245.225.0/24,,,,false,,false,14593,bgp_only
 74.245.226.0/24,,,,false,,false,14593,bgp_only
@@ -15832,8 +15841,8 @@ prefix,geoip_country,geoip_region,geoip_city,in_pops_csv,pop_code,bgp_announced,
 9.246.206.0/24,BG,BG-22,Sofia,true,sfiabgr1,false,,planned_not_announced
 9.246.207.0/24,BG,BG-22,Sofia,true,sfiabgr1,false,,planned_not_announced
 9.246.208.0/23,,,,false,,false,14593,bgp_only
-9.246.208.0/24,YE,YE-AD,Aden,true,nrbiken1,false,,planned_not_announced
-9.246.209.0/24,YE,YE-AD,Aden,true,nrbiken1,false,,planned_not_announced
+9.246.208.0/24,YE,YE-AD,Aden,true,djbidji1,false,,planned_not_announced
+9.246.209.0/24,YE,YE-AD,Aden,true,djbidji1,false,,planned_not_announced
 9.246.21.0/24,ES,ES-MD,Madrid,true,mdrdesp1,false,,planned_not_announced
 9.246.22.0/23,,,,false,,false,14593,bgp_only
 9.246.22.0/24,RO,RO-B,Bucharest,true,sfiabgr1,false,,planned_not_announced
@@ -15911,8 +15920,8 @@ prefix,geoip_country,geoip_region,geoip_city,in_pops_csv,pop_code,bgp_announced,
 9.246.66.0/24,CH,CH-ZH,Zurich,true,mlnnita1,false,,planned_not_announced
 9.246.67.0/24,CH,CH-ZH,Zurich,true,mlnnita1,false,,planned_not_announced
 9.246.68.0/23,,,,false,,false,14593,bgp_only
-9.246.68.0/24,YE,YE-AD,Aden,true,frntdeu1,false,,planned_not_announced
-9.246.69.0/24,YE,YE-AD,Aden,true,frntdeu1,false,,planned_not_announced
+9.246.68.0/24,YE,YE-AD,Aden,true,nrbiken1,false,,planned_not_announced
+9.246.69.0/24,YE,YE-AD,Aden,true,nrbiken1,false,,planned_not_announced
 9.246.7.0/24,FR,FR-IDF,Paris,true,mlnnita1,false,,planned_not_announced
 9.246.70.0/23,,,,false,,false,14593,bgp_only
 9.246.70.0/24,YE,YE-AD,Aden,true,frntdeu1,false,,planned_not_announced
