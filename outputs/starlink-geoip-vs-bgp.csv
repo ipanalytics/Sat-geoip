@@ -3532,15 +3532,12 @@ prefix,geoip_country,geoip_region,geoip_city,in_pops_csv,pop_code,bgp_announced,
 179.65.39.0/24,IN,IN-DL,Delhi,true,dlhiind1,false,,planned_not_announced
 179.65.4.0/23,,,,false,,false,14593,bgp_only
 179.65.4.0/24,IN,IN-TN,Chennai,true,chniind1,false,,planned_not_announced
-179.65.40.0/23,,,,false,,false,14593,bgp_only
 179.65.40.0/24,IN,IN-DL,Delhi,true,dlhiind1,false,,planned_not_announced
 179.65.41.0/24,IN,IN-DL,Delhi,true,dlhiind1,false,,planned_not_announced
-179.65.42.0/23,,,,false,,false,14593,bgp_only
 179.65.42.0/24,IN,IN-DL,Delhi,true,dlhiind1,false,,planned_not_announced
 179.65.43.0/24,IN,IN-DL,Delhi,true,dlhiind1,false,,planned_not_announced
 179.65.44.0/24,IN,IN-DL,Delhi,true,dlhiind1,false,,planned_not_announced
 179.65.45.0/24,IN,IN-DL,Delhi,true,dlhiind1,false,,planned_not_announced
-179.65.46.0/23,,,,false,,false,14593,bgp_only
 179.65.46.0/24,IN,IN-DL,Delhi,true,dlhiind1,false,,planned_not_announced
 179.65.47.0/24,IN,IN-DL,Delhi,true,dlhiind1,false,,planned_not_announced
 179.65.48.0/23,,,,false,,false,14593,bgp_only
@@ -4549,6 +4546,7 @@ prefix,geoip_country,geoip_region,geoip_city,in_pops_csv,pop_code,bgp_announced,
 2605:59c1:4400::/41,,,,false,,false,14593,bgp_only
 2605:59c1:4480::/41,,,,false,,false,14593,bgp_only
 2605:59c1:4580::/41,,,,false,,false,14593,bgp_only
+2605:59c1:4600::/41,,,,false,,false,14593,bgp_only
 2605:59c1:4680::/41,,,,false,,false,14593,bgp_only
 2605:59c1:4700::/41,,,,false,,false,14593,bgp_only
 2605:59c1:4780::/41,,,,false,,false,14593,bgp_only
@@ -15247,6 +15245,7 @@ prefix,geoip_country,geoip_region,geoip_city,in_pops_csv,pop_code,bgp_announced,
 9.161.194.128/25,NL,NL-NH,Amsterdam,false,,false,,planned_not_announced
 9.161.2.0/24,,,,false,,false,14593,bgp_only
 9.161.20.0/24,,,,false,,false,14593,bgp_only
+9.161.200.0/21,,,,false,,false,14593,bgp_only
 9.161.21.0/24,,,,false,,false,14593,bgp_only
 9.161.22.0/24,,,,false,,false,14593,bgp_only
 9.161.23.0/24,,,,false,,false,14593,bgp_only
