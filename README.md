@@ -3,7 +3,7 @@
 _Русская версия: [README.ru.md](README.ru.md)_
 
 <p align="center">
-  <a href="./LICENSE"><img alt="License" src="https://img.shields.io/badge/license-Apache%202.0-blue"></a>
+  <a href="https://github.com/the-shop/mitnc/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MITNC--1.0-red.svg" alt="License: MITNC-1.0"></a>
   <a href="https://github.com/ipanalytics/Sat-geoip/actions/workflows/dataset-release.yml"><img alt="CI" src="https://img.shields.io/github/actions/workflow/status/ipanalytics/Sat-geoip/dataset-release.yml?branch=main&label=dataset"></a>
   <a href="https://github.com/ipanalytics/Sat-geoip/releases"><img alt="Release" src="https://img.shields.io/github/v/release/ipanalytics/Sat-geoip?label=release"></a>
   <img alt="Dataset" src="https://img.shields.io/badge/dataset-GeoIP%20%2B%20PoP%20%2B%20BGP-0f766e">
@@ -361,7 +361,8 @@ gh workflow run dataset-release.yml
 
 ## License
 
-sat-geoip is licensed under the [Apache License 2.0](./LICENSE).
+MITNC-1.0 (MIT + No Claude) — see [`LICENSE`](./LICENSE) for the full text. Third-party data and upstream sources keep their own terms.
+
 
 ## Disclaimer
 
