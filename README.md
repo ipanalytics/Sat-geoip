@@ -65,10 +65,10 @@ The resolver applies fixed precedence rules:
 <!-- SAT_GEOIP_STATS_START -->
 | Dataset metric | Count |
 |---|---:|
-| Prefixes | 25019 |
-| Announced prefixes | 11703 |
-| GeoFeed-only prefixes | 13316 |
-| BGP-only prefixes | 10313 |
+| Prefixes | 25025 |
+| Announced prefixes | 11710 |
+| GeoFeed-only prefixes | 13315 |
+| BGP-only prefixes | 10319 |
 | Prefixes with PoP assignment | 4410 |
 | Ground station claims | 0 |
 
@@ -84,9 +84,9 @@ The resolver applies fixed precedence rules:
 | `castor_marine` | 7 |
 | `china_satcom` | 77 |
 | `esa` | 80 |
-| `eutelsat_skylogic` | 275 |
+| `eutelsat_skylogic` | 274 |
 | `gazprom_space_systems` | 54 |
-| `gilat_telecom` | 235 |
+| `gilat_telecom` | 234 |
 | `gogo_business_aviation` | 1 |
 | `hispasat` | 33 |
 | `hughes` | 647 |
@@ -105,7 +105,7 @@ The resolver applies fixed precedence rules:
 | `nbn_sky_muster` | 482 |
 | `nsslglobal` | 1 |
 | `omniaccess` | 13 |
-| `oneweb` | 21 |
+| `oneweb` | 23 |
 | `panasonic_avionics` | 14 |
 | `rignet` | 1 |
 | `rocket_lab` | 2 |
@@ -116,7 +116,7 @@ The resolver applies fixed precedence rules:
 | `sky_perfect_jsat` | 6 |
 | `spacex_infrastructure` | 1 |
 | `speedcast` | 113 |
-| `starlink` | 16239 |
+| `starlink` | 16245 |
 | `swarm` | 1 |
 | `tampnet` | 6 |
 | `telesat` | 44 |
@@ -133,12 +133,12 @@ The resolver applies fixed precedence rules:
 | Name | Count |
 |---|---:|
 | `deep_space` | 15 |
-| `geo` | 2735 |
+| `geo` | 2734 |
 | `geo_mss` | 29 |
-| `geo_or_hybrid_satellite` | 5428 |
+| `geo_or_hybrid_satellite` | 5427 |
 | `geo_or_multi_orbit` | 94 |
 | `hybrid_satellite_offshore` | 6 |
-| `leo` | 16279 |
+| `leo` | 16287 |
 | `meo` | 21 |
 | `mixed_satellite` | 412 |
 <!-- SAT_GEOIP_STATS_END -->

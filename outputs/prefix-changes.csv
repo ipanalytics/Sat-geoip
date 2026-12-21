@@ -1,6 +1,12 @@
 prefix,change_type,changed_at,operator,previous_operator,bgp_state,previous_bgp_state,origin_asn,previous_origin_asn,pop_code,previous_pop_code,geoip_country,previous_geoip_country,geoip_region,previous_geoip_region,geoip_city,previous_geoip_city
-2605:59c1:4600::/41,new,2026-12-20T09:20:51Z,starlink,,bgp_only,,14593,,,,,,,,,
-9.161.200.0/21,new,2026-12-20T09:20:51Z,starlink,,bgp_only,,14593,,,,,,,,,
-179.65.40.0/23,withdrawn,2026-12-20T09:20:51Z,starlink,starlink,withdrawn_recently,bgp_only,14593,14593,,,,,,,,
-179.65.42.0/23,withdrawn,2026-12-20T09:20:51Z,starlink,starlink,withdrawn_recently,bgp_only,14593,14593,,,,,,,,
-179.65.46.0/23,withdrawn,2026-12-20T09:20:51Z,starlink,starlink,withdrawn_recently,bgp_only,14593,14593,,,,,,,,
+2406:2d40:5000::/38,changed,2026-12-21T10:33:11Z,starlink,starlink,announced,planned_not_announced,14593,,sllxkor1,sllxkor1,KR,KR,KR-11,KR-11,Seoul,Seoul
+179.64.224.0/24,new,2026-12-21T10:33:11Z,starlink,,bgp_only,,14593,,,,,,,,,
+179.65.106.0/23,new,2026-12-21T10:33:11Z,starlink,,bgp_only,,14593,,,,,,,,,
+2605:59c0:9b00::/41,new,2026-12-21T10:33:11Z,starlink,,bgp_only,,14593,,,,,,,,,
+2605:59c0:9b80::/41,new,2026-12-21T10:33:11Z,starlink,,bgp_only,,14593,,,,,,,,,
+67.206.141.0/24,new,2026-12-21T10:33:11Z,oneweb,,bgp_only,,800,,,,,,,,,
+67.206.146.0/24,new,2026-12-21T10:33:11Z,oneweb,,bgp_only,,800,,,,,,,,,
+9.161.34.0/24,new,2026-12-21T10:33:11Z,starlink,,bgp_only,,14593,,,,,,,,,
+9.170.236.0/23,new,2026-12-21T10:33:11Z,starlink,,bgp_only,,14593,,,,,,,,,
+81.199.57.0/24,withdrawn,2026-12-21T10:33:11Z,gilat_telecom,gilat_telecom,withdrawn_recently,bgp_only,12491,12491,,,,,,,,
+84.254.135.0/24,withdrawn,2026-12-21T10:33:11Z,eutelsat_skylogic,eutelsat_skylogic,withdrawn_recently,bgp_only,29286,29286,,,,,,,,

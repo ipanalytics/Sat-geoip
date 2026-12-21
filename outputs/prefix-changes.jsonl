@@ -1,5 +1,11 @@
-{"prefix":"2605:59c1:4600::/41","change_type":"new","changed_at":"2026-12-20T09:20:51Z","operator":"starlink","bgp_state":"bgp_only","origin_asn":14593}
-{"prefix":"9.161.200.0/21","change_type":"new","changed_at":"2026-12-20T09:20:51Z","operator":"starlink","bgp_state":"bgp_only","origin_asn":14593}
-{"prefix":"179.65.40.0/23","change_type":"withdrawn","changed_at":"2026-12-20T09:20:51Z","operator":"starlink","previous_operator":"starlink","bgp_state":"withdrawn_recently","previous_bgp_state":"bgp_only","origin_asn":14593,"previous_origin_asn":14593}
-{"prefix":"179.65.42.0/23","change_type":"withdrawn","changed_at":"2026-12-20T09:20:51Z","operator":"starlink","previous_operator":"starlink","bgp_state":"withdrawn_recently","previous_bgp_state":"bgp_only","origin_asn":14593,"previous_origin_asn":14593}
-{"prefix":"179.65.46.0/23","change_type":"withdrawn","changed_at":"2026-12-20T09:20:51Z","operator":"starlink","previous_operator":"starlink","bgp_state":"withdrawn_recently","previous_bgp_state":"bgp_only","origin_asn":14593,"previous_origin_asn":14593}
+{"prefix":"2406:2d40:5000::/38","change_type":"changed","changed_at":"2026-12-21T10:33:11Z","operator":"starlink","previous_operator":"starlink","bgp_state":"announced","previous_bgp_state":"planned_not_announced","origin_asn":14593,"pop_code":"sllxkor1","previous_pop_code":"sllxkor1","geoip_country":"KR","previous_geoip_country":"KR","geoip_region":"KR-11","previous_geoip_region":"KR-11","geoip_city":"Seoul","previous_geoip_city":"Seoul"}
+{"prefix":"179.64.224.0/24","change_type":"new","changed_at":"2026-12-21T10:33:11Z","operator":"starlink","bgp_state":"bgp_only","origin_asn":14593}
+{"prefix":"179.65.106.0/23","change_type":"new","changed_at":"2026-12-21T10:33:11Z","operator":"starlink","bgp_state":"bgp_only","origin_asn":14593}
+{"prefix":"2605:59c0:9b00::/41","change_type":"new","changed_at":"2026-12-21T10:33:11Z","operator":"starlink","bgp_state":"bgp_only","origin_asn":14593}
+{"prefix":"2605:59c0:9b80::/41","change_type":"new","changed_at":"2026-12-21T10:33:11Z","operator":"starlink","bgp_state":"bgp_only","origin_asn":14593}
+{"prefix":"67.206.141.0/24","change_type":"new","changed_at":"2026-12-21T10:33:11Z","operator":"oneweb","bgp_state":"bgp_only","origin_asn":800}
+{"prefix":"67.206.146.0/24","change_type":"new","changed_at":"2026-12-21T10:33:11Z","operator":"oneweb","bgp_state":"bgp_only","origin_asn":800}
+{"prefix":"9.161.34.0/24","change_type":"new","changed_at":"2026-12-21T10:33:11Z","operator":"starlink","bgp_state":"bgp_only","origin_asn":14593}
+{"prefix":"9.170.236.0/23","change_type":"new","changed_at":"2026-12-21T10:33:11Z","operator":"starlink","bgp_state":"bgp_only","origin_asn":14593}
+{"prefix":"81.199.57.0/24","change_type":"withdrawn","changed_at":"2026-12-21T10:33:11Z","operator":"gilat_telecom","previous_operator":"gilat_telecom","bgp_state":"withdrawn_recently","previous_bgp_state":"bgp_only","origin_asn":12491,"previous_origin_asn":12491}
+{"prefix":"84.254.135.0/24","change_type":"withdrawn","changed_at":"2026-12-21T10:33:11Z","operator":"eutelsat_skylogic","previous_operator":"eutelsat_skylogic","bgp_state":"withdrawn_recently","previous_bgp_state":"bgp_only","origin_asn":29286,"previous_origin_asn":29286}
