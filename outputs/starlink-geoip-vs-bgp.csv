@@ -11545,7 +11545,6 @@ prefix,geoip_country,geoip_region,geoip_city,in_pops_csv,pop_code,bgp_announced,
 2605:59c7:f80c::/48,,,,false,,false,14593,bgp_only
 2605:59c7:f80e::/48,,,,false,,false,14593,bgp_only
 2605:59c7:f80f::/48,,,,false,,false,14593,bgp_only
-2605:59c7:f813::/48,,,,false,,false,14593,bgp_only
 2605:59c7:f814::/48,,,,false,,false,14593,bgp_only
 2605:59c7:f815::/48,,,,false,,false,14593,bgp_only
 2605:59c8:1000::/40,US,US-IL,Chicago,true,chcoilx1,true,14593,announced
@@ -15298,7 +15297,6 @@ prefix,geoip_country,geoip_region,geoip_city,in_pops_csv,pop_code,bgp_announced,
 9.161.7.0/24,,,,false,,false,14593,bgp_only
 9.161.70.0/24,,,,false,,false,14593,bgp_only
 9.161.71.0/24,,,,false,,false,14593,bgp_only
-9.161.75.0/24,,,,false,,false,14593,bgp_only
 9.161.76.0/24,,,,false,,false,14593,bgp_only
 9.161.77.0/24,,,,false,,false,14593,bgp_only
 9.161.8.0/24,,,,false,,false,14593,bgp_only
