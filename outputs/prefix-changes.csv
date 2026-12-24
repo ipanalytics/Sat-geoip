@@ -1,3 +1,7 @@
 prefix,change_type,changed_at,operator,previous_operator,bgp_state,previous_bgp_state,origin_asn,previous_origin_asn,pop_code,previous_pop_code,geoip_country,previous_geoip_country,geoip_region,previous_geoip_region,geoip_city,previous_geoip_city
-2605:59c7:f813::/48,withdrawn,2026-12-23T09:57:57Z,starlink,starlink,withdrawn_recently,bgp_only,14593,14593,,,,,,,,
-9.161.75.0/24,withdrawn,2026-12-23T09:57:57Z,starlink,starlink,withdrawn_recently,bgp_only,14593,14593,,,,,,,,
+179.65.36.0/23,new,2026-12-24T10:20:17Z,starlink,,bgp_only,,14593,,,,,,,,,
+179.65.38.0/23,new,2026-12-24T10:20:17Z,starlink,,bgp_only,,14593,,,,,,,,,
+179.65.40.0/23,new,2026-12-24T10:20:17Z,starlink,,bgp_only,,14593,,,,,,,,,
+179.65.44.0/23,new,2026-12-24T10:20:17Z,starlink,,bgp_only,,14593,,,,,,,,,
+74.245.243.0/24,new,2026-12-24T10:20:17Z,starlink,,bgp_only,,14593,,,,,,,,,
+24.133.176.0/22,withdrawn,2026-12-24T10:20:17Z,turksat,turksat,withdrawn_recently,bgp_only,47524,47524,,,,,,,,

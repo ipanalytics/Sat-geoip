@@ -1,2 +1,6 @@
-{"prefix":"2605:59c7:f813::/48","change_type":"withdrawn","changed_at":"2026-12-23T09:57:57Z","operator":"starlink","previous_operator":"starlink","bgp_state":"withdrawn_recently","previous_bgp_state":"bgp_only","origin_asn":14593,"previous_origin_asn":14593}
-{"prefix":"9.161.75.0/24","change_type":"withdrawn","changed_at":"2026-12-23T09:57:57Z","operator":"starlink","previous_operator":"starlink","bgp_state":"withdrawn_recently","previous_bgp_state":"bgp_only","origin_asn":14593,"previous_origin_asn":14593}
+{"prefix":"179.65.36.0/23","change_type":"new","changed_at":"2026-12-24T10:20:17Z","operator":"starlink","bgp_state":"bgp_only","origin_asn":14593}
+{"prefix":"179.65.38.0/23","change_type":"new","changed_at":"2026-12-24T10:20:17Z","operator":"starlink","bgp_state":"bgp_only","origin_asn":14593}
+{"prefix":"179.65.40.0/23","change_type":"new","changed_at":"2026-12-24T10:20:17Z","operator":"starlink","bgp_state":"bgp_only","origin_asn":14593}
+{"prefix":"179.65.44.0/23","change_type":"new","changed_at":"2026-12-24T10:20:17Z","operator":"starlink","bgp_state":"bgp_only","origin_asn":14593}
+{"prefix":"74.245.243.0/24","change_type":"new","changed_at":"2026-12-24T10:20:17Z","operator":"starlink","bgp_state":"bgp_only","origin_asn":14593}
+{"prefix":"24.133.176.0/22","change_type":"withdrawn","changed_at":"2026-12-24T10:20:17Z","operator":"turksat","previous_operator":"turksat","bgp_state":"withdrawn_recently","previous_bgp_state":"bgp_only","origin_asn":47524,"previous_origin_asn":47524}
