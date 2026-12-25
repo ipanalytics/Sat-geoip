@@ -4,12 +4,12 @@ Generated artifacts for the current sat-geoip dataset build.
 
 | Metric | Count |
 |---|---:|
-| Prefixes | 25051 |
-| Announced prefixes | 11724 |
-| GeoFeed-only prefixes | 13327 |
-| BGP-only prefixes | 10329 |
+| Prefixes | 25038 |
+| Announced prefixes | 11705 |
+| GeoFeed-only prefixes | 13333 |
+| BGP-only prefixes | 10316 |
 | Prefixes with PoP assignment | 4426 |
-| Active user claims | 11724 |
+| Active user claims | 11705 |
 | Ground station claims | 0 |
 
 ## Operators
@@ -56,14 +56,14 @@ Generated artifacts for the current sat-geoip dataset build.
 | `sky_perfect_jsat` | 6 |
 | `spacex_infrastructure` | 1 |
 | `speedcast` | 113 |
-| `starlink` | 16273 |
+| `starlink` | 16257 |
 | `swarm` | 1 |
 | `tampnet` | 6 |
 | `telesat` | 44 |
 | `telespazio` | 13 |
 | `thales_avionics` | 1 |
 | `thuraya` | 10 |
-| `turksat` | 978 |
+| `turksat` | 981 |
 | `usap` | 19 |
 | `viasat` | 5050 |
 | `yahsat` | 88 |
@@ -74,12 +74,12 @@ Generated artifacts for the current sat-geoip dataset build.
 | Name | Count |
 |---|---:|
 | `deep_space` | 15 |
-| `geo` | 2732 |
+| `geo` | 2735 |
 | `geo_mss` | 29 |
 | `geo_or_hybrid_satellite` | 5427 |
 | `geo_or_multi_orbit` | 94 |
 | `hybrid_satellite_offshore` | 6 |
-| `leo` | 16315 |
+| `leo` | 16299 |
 | `meo` | 21 |
 | `mixed_satellite` | 412 |
 
@@ -88,15 +88,15 @@ Generated artifacts for the current sat-geoip dataset build.
 
 | Name | Count |
 |---|---:|
-| `bgp_announced` | 11724 |
-| `bgp_not_announced` | 13327 |
+| `bgp_announced` | 11705 |
+| `bgp_not_announced` | 13333 |
 | `geoip_invalid_country_city_pair` | 103 |
 | `geoip_valid` | 14722 |
-| `origin_asn_expected` | 11724 |
+| `origin_asn_expected` | 11705 |
 | `pop_missing` | 10296 |
 | `pop_present` | 4426 |
-| `prefix_only_in_bgp` | 10329 |
-| `prefix_only_in_geofeed` | 13327 |
+| `prefix_only_in_bgp` | 10316 |
+| `prefix_only_in_geofeed` | 13333 |
 | `ptr_missing` | 4426 |
 
 
