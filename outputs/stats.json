@@ -1,8 +1,8 @@
 {
-  "total_prefixes": 25038,
-  "announced_prefixes": 11705,
-  "geofeed_only_prefixes": 13333,
-  "bgp_only_prefixes": 10316,
+  "total_prefixes": 25037,
+  "announced_prefixes": 11703,
+  "geofeed_only_prefixes": 13334,
+  "bgp_only_prefixes": 10315,
   "prefixes_with_pop": 4426,
   "operators": {
     "anuvu": 74,
@@ -15,7 +15,7 @@
     "esa": 80,
     "eutelsat_skylogic": 274,
     "gazprom_space_systems": 54,
-    "gilat_telecom": 233,
+    "gilat_telecom": 232,
     "gogo_business_aviation": 1,
     "hispasat": 33,
     "hughes": 647,
@@ -59,7 +59,7 @@
   },
   "orbit_classes": {
     "deep_space": 15,
-    "geo": 2735,
+    "geo": 2734,
     "geo_mss": 29,
     "geo_or_hybrid_satellite": 5427,
     "geo_or_multi_orbit": 94,
@@ -69,17 +69,17 @@
     "mixed_satellite": 412
   },
   "quality_flags": {
-    "bgp_announced": 11705,
-    "bgp_not_announced": 13333,
+    "bgp_announced": 11703,
+    "bgp_not_announced": 13334,
     "geoip_invalid_country_city_pair": 103,
     "geoip_valid": 14722,
-    "origin_asn_expected": 11705,
+    "origin_asn_expected": 11703,
     "pop_missing": 10296,
     "pop_present": 4426,
-    "prefix_only_in_bgp": 10316,
-    "prefix_only_in_geofeed": 13333,
+    "prefix_only_in_bgp": 10315,
+    "prefix_only_in_geofeed": 13334,
     "ptr_missing": 4426
   },
   "ground_station_claims": 0,
-  "active_user_claims": 11705
+  "active_user_claims": 11703
 }

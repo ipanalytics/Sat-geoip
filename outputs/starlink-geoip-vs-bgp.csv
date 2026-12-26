@@ -15604,7 +15604,7 @@ prefix,geoip_country,geoip_region,geoip_city,in_pops_csv,pop_code,bgp_announced,
 9.170.55.0/24,CA,CA-BC,Vancouver,true,clgycan1,false,,planned_not_announced
 9.170.56.0/23,,,,false,,false,14593,bgp_only
 9.170.56.0/24,NE,NE-8,Niamey,true,lgosnga1,false,,planned_not_announced
-9.170.57.0/24,NE,NE-8,Niamey,true,lgosnga1,true,14593,announced
+9.170.57.0/24,NE,NE-8,Niamey,true,lgosnga1,false,,planned_not_announced
 9.170.58.0/23,,,,false,,false,14593,bgp_only
 9.170.58.0/24,ZW,ZW-HA,Harare,true,jhngzaf1,false,,planned_not_announced
 9.170.59.0/24,ZW,ZW-HA,Harare,true,jhngzaf1,false,,planned_not_announced
