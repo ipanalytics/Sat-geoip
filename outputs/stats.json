@@ -1,8 +1,8 @@
 {
-  "total_prefixes": 25037,
-  "announced_prefixes": 11703,
+  "total_prefixes": 25039,
+  "announced_prefixes": 11705,
   "geofeed_only_prefixes": 13334,
-  "bgp_only_prefixes": 10315,
+  "bgp_only_prefixes": 10317,
   "prefixes_with_pop": 4426,
   "operators": {
     "anuvu": 74,
@@ -45,7 +45,7 @@
     "sky_perfect_jsat": 6,
     "spacex_infrastructure": 1,
     "speedcast": 113,
-    "starlink": 16257,
+    "starlink": 16259,
     "swarm": 1,
     "tampnet": 6,
     "telesat": 44,
@@ -64,22 +64,22 @@
     "geo_or_hybrid_satellite": 5427,
     "geo_or_multi_orbit": 94,
     "hybrid_satellite_offshore": 6,
-    "leo": 16299,
+    "leo": 16301,
     "meo": 21,
     "mixed_satellite": 412
   },
   "quality_flags": {
-    "bgp_announced": 11703,
+    "bgp_announced": 11705,
     "bgp_not_announced": 13334,
     "geoip_invalid_country_city_pair": 103,
     "geoip_valid": 14722,
-    "origin_asn_expected": 11703,
+    "origin_asn_expected": 11705,
     "pop_missing": 10296,
     "pop_present": 4426,
-    "prefix_only_in_bgp": 10315,
+    "prefix_only_in_bgp": 10317,
     "prefix_only_in_geofeed": 13334,
     "ptr_missing": 4426
   },
   "ground_station_claims": 0,
-  "active_user_claims": 11703
+  "active_user_claims": 11705
 }
