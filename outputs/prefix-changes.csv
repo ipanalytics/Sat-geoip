@@ -1,1 +1,3 @@
 prefix,change_type,changed_at,operator,previous_operator,bgp_state,previous_bgp_state,origin_asn,previous_origin_asn,pop_code,previous_pop_code,geoip_country,previous_geoip_country,geoip_region,previous_geoip_region,geoip_city,previous_geoip_city
+201.33.7.0/24,withdrawn,2026-12-29T10:57:36Z,hispasat,hispasat,withdrawn_recently,bgp_only,28273,28273,,,,,,,,
+95.210.182.0/24,withdrawn,2026-12-29T10:57:36Z,eutelsat_skylogic,eutelsat_skylogic,withdrawn_recently,bgp_only,29286,29286,,,,,,,,
