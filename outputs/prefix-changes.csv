@@ -1,3 +1,8 @@
 prefix,change_type,changed_at,operator,previous_operator,bgp_state,previous_bgp_state,origin_asn,previous_origin_asn,pop_code,previous_pop_code,geoip_country,previous_geoip_country,geoip_region,previous_geoip_region,geoip_city,previous_geoip_city
-201.33.7.0/24,withdrawn,2026-12-29T10:57:36Z,hispasat,hispasat,withdrawn_recently,bgp_only,28273,28273,,,,,,,,
-95.210.182.0/24,withdrawn,2026-12-29T10:57:36Z,eutelsat_skylogic,eutelsat_skylogic,withdrawn_recently,bgp_only,29286,29286,,,,,,,,
+9.170.57.0/24,changed,2026-12-30T10:43:38Z,starlink,starlink,announced,planned_not_announced,14593,,lgosnga1,lgosnga1,NE,NE,NE-8,NE-8,Niamey,Niamey
+9.170.61.0/24,changed,2026-12-30T10:43:38Z,starlink,starlink,announced,planned_not_announced,14593,,jhngzaf1,jhngzaf1,ZW,ZW,ZW-HA,ZW-HA,Harare,Harare
+197.234.40.0/24,new,2026-12-30T10:43:38Z,eutelsat_skylogic,,bgp_only,,29286,,,,,,,,,
+24.133.176.0/22,new,2026-12-30T10:43:38Z,turksat,,bgp_only,,47524,,,,,,,,,
+2803:9810:5280::/41,new,2026-12-30T10:43:38Z,starlink,,bgp_only,,14593,,,,,,,,,
+2803:9810:b800::/41,new,2026-12-30T10:43:38Z,starlink,,bgp_only,,14593,,,,,,,,,
+2803:9810:b880::/41,new,2026-12-30T10:43:38Z,starlink,,bgp_only,,14593,,,,,,,,,

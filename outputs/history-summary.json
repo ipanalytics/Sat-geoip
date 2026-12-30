@@ -1,13 +1,14 @@
 {
-  "generated_at": 1798541856,
-  "generated_date": "2026-12-29",
-  "previous_records": 25039,
-  "current_records": 25037,
-  "new": 0,
-  "changed": 0,
-  "withdrawn": 2,
-  "unchanged": 25037,
+  "generated_at": 1798627418,
+  "generated_date": "2026-12-30",
+  "previous_records": 25037,
+  "current_records": 25042,
+  "new": 5,
+  "changed": 2,
+  "withdrawn": 0,
+  "unchanged": 25035,
   "changes_by_type": {
-    "withdrawn": 2
+    "changed": 2,
+    "new": 5
   }
 }
