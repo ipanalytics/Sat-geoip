@@ -4,12 +4,12 @@ Generated artifacts for the current sat-geoip dataset build.
 
 | Metric | Count |
 |---|---:|
-| Prefixes | 25042 |
-| Announced prefixes | 11710 |
-| GeoFeed-only prefixes | 13332 |
-| BGP-only prefixes | 10320 |
-| Prefixes with PoP assignment | 4426 |
-| Active user claims | 11710 |
+| Prefixes | 25037 |
+| Announced prefixes | 11699 |
+| GeoFeed-only prefixes | 13338 |
+| BGP-only prefixes | 10315 |
+| Prefixes with PoP assignment | 4423 |
+| Active user claims | 11699 |
 | Ground station claims | 0 |
 
 ## Operators
@@ -24,7 +24,7 @@ Generated artifacts for the current sat-geoip dataset build.
 | `castor_marine` | 7 |
 | `china_satcom` | 77 |
 | `esa` | 80 |
-| `eutelsat_skylogic` | 274 |
+| `eutelsat_skylogic` | 273 |
 | `gazprom_space_systems` | 54 |
 | `gilat_telecom` | 232 |
 | `gogo_business_aviation` | 1 |
@@ -56,7 +56,7 @@ Generated artifacts for the current sat-geoip dataset build.
 | `sky_perfect_jsat` | 6 |
 | `spacex_infrastructure` | 1 |
 | `speedcast` | 113 |
-| `starlink` | 16262 |
+| `starlink` | 16258 |
 | `swarm` | 1 |
 | `tampnet` | 6 |
 | `telesat` | 44 |
@@ -76,10 +76,10 @@ Generated artifacts for the current sat-geoip dataset build.
 | `deep_space` | 15 |
 | `geo` | 2734 |
 | `geo_mss` | 29 |
-| `geo_or_hybrid_satellite` | 5427 |
+| `geo_or_hybrid_satellite` | 5426 |
 | `geo_or_multi_orbit` | 94 |
 | `hybrid_satellite_offshore` | 6 |
-| `leo` | 16304 |
+| `leo` | 16300 |
 | `meo` | 21 |
 | `mixed_satellite` | 412 |
 
@@ -88,15 +88,15 @@ Generated artifacts for the current sat-geoip dataset build.
 
 | Name | Count |
 |---|---:|
-| `bgp_announced` | 11710 |
-| `bgp_not_announced` | 13332 |
+| `bgp_announced` | 11699 |
+| `bgp_not_announced` | 13338 |
 | `geoip_invalid_country_city_pair` | 103 |
 | `geoip_valid` | 14722 |
-| `origin_asn_expected` | 11710 |
-| `pop_missing` | 10296 |
-| `pop_present` | 4426 |
-| `prefix_only_in_bgp` | 10320 |
-| `prefix_only_in_geofeed` | 13332 |
-| `ptr_missing` | 4426 |
+| `origin_asn_expected` | 11699 |
+| `pop_missing` | 10299 |
+| `pop_present` | 4423 |
+| `prefix_only_in_bgp` | 10315 |
+| `prefix_only_in_geofeed` | 13338 |
+| `ptr_missing` | 4423 |
 
 
