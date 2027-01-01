@@ -318,7 +318,7 @@ prefix,geoip_country,geoip_region,geoip_city,in_pops_csv,pop_code,bgp_announced,
 129.222.55.0/24,US,US-FL,Miami,true,mmmiflx1,false,,planned_not_announced
 129.222.56.0/23,,,,false,,false,14593,bgp_only
 129.222.56.0/24,GR,GR-I,Athens,true,sfiabgr1,false,,planned_not_announced
-129.222.57.0/24,GR,GR-I,Athens,true,sfiabgr1,true,14593,announced
+129.222.57.0/24,GR,GR-I,Athens,true,sfiabgr1,false,,planned_not_announced
 129.222.58.0/23,,,,false,,false,14593,bgp_only
 129.222.58.0/24,GT,GT-01,Guatemala City,true,gtmygtm1,false,,planned_not_announced
 129.222.59.0/24,GT,GT-01,Guatemala City,true,gtmygtm1,false,,planned_not_announced
@@ -373,7 +373,7 @@ prefix,geoip_country,geoip_region,geoip_city,in_pops_csv,pop_code,bgp_announced,
 129.222.9.0/24,UA,UA-30,Kyiv,true,wrswpol1,false,,planned_not_announced
 129.222.90.0/23,,,,false,,false,14593,bgp_only
 129.222.90.0/24,MX,MX-CMX,Mexico City,true,qrtomex1,false,,planned_not_announced
-129.222.91.0/24,MX,MX-CMX,Mexico City,true,qrtomex1,true,14593,announced
+129.222.91.0/24,MX,MX-CMX,Mexico City,true,qrtomex1,false,,planned_not_announced
 129.222.94.0/23,,,,false,,false,14593,bgp_only
 129.222.94.0/24,CA,CA-QC,Montreal,true,mntlcan1,false,,planned_not_announced
 129.222.95.0/24,CA,CA-QC,Montreal,true,mntlcan1,false,,planned_not_announced
@@ -896,7 +896,7 @@ prefix,geoip_country,geoip_region,geoip_city,in_pops_csv,pop_code,bgp_announced,
 143.105.24.0/24,BR,BR-SP,Sao Paulo,true,splobra1,false,,planned_not_announced
 143.105.240.0/23,,,,false,,false,14593,bgp_only
 143.105.240.0/24,FK,,Stanley,true,sntochl1,false,,planned_not_announced
-143.105.241.0/24,FK,,Stanley,true,sntochl1,true,14593,announced
+143.105.241.0/24,FK,,Stanley,true,sntochl1,false,,planned_not_announced
 143.105.242.0/23,,,,false,,false,14593,bgp_only
 143.105.242.0/24,US,US-MO,Kansas City,true,knsymox1,false,,planned_not_announced
 143.105.243.0/24,US,US-MO,Kansas City,true,knsymox1,false,,planned_not_announced
@@ -1383,10 +1383,9 @@ prefix,geoip_country,geoip_region,geoip_city,in_pops_csv,pop_code,bgp_announced,
 149.19.166.0/24,BR,BR-SP,Sao Paulo,true,splobra1,true,14593,announced
 149.19.167.0/24,BR,BR-SP,Sao Paulo,true,splobra1,false,,planned_not_announced
 149.19.168.0/23,,,,false,,false,14593,bgp_only
-149.19.168.0/24,,,,false,,false,14593,bgp_only
 149.19.168.0/25,MX,MX-CMX,Mexico City,true,qrtomex1,false,,planned_not_announced
 149.19.168.128/25,MX,MX-CMX,Mexico City,true,qrtomex1,false,,planned_not_announced
-149.19.169.0/24,MX,MX-CMX,Mexico City,true,qrtomex1,true,14593,announced
+149.19.169.0/24,MX,MX-CMX,Mexico City,true,qrtomex1,false,,planned_not_announced
 149.19.170.0/23,,,,false,,false,14593,bgp_only
 149.19.170.0/24,BO,BO-S,Santa Cruz de la Sierra,true,splobra1,false,,planned_not_announced
 149.19.171.0/24,BO,BO-S,Santa Cruz de la Sierra,true,splobra1,false,,planned_not_announced
@@ -1409,7 +1408,7 @@ prefix,geoip_country,geoip_region,geoip_city,in_pops_csv,pop_code,bgp_announced,
 150.228.103.0/24,GB,GB-LND,London,true,lndngbr1,false,,planned_not_announced
 150.228.104.0/23,,,,false,,false,14593,bgp_only
 150.228.104.0/24,IQ,IQ-BG,Baghdad,true,sfiabgr1,true,14593,announced
-150.228.105.0/24,IQ,IQ-BG,Baghdad,true,sfiabgr1,true,14593,announced
+150.228.105.0/24,IQ,IQ-BG,Baghdad,true,sfiabgr1,false,,planned_not_announced
 150.228.106.0/23,,,,false,,false,14593,bgp_only
 150.228.106.0/24,SY,SY-DI,Damascus,true,sfiabgr1,true,14593,announced
 150.228.107.0/24,SY,SY-DI,Damascus,true,sfiabgr1,true,14593,announced
@@ -1699,7 +1698,7 @@ prefix,geoip_country,geoip_region,geoip_city,in_pops_csv,pop_code,bgp_announced,
 150.228.47.0/24,SI,SI-061,Ljubljana,true,sfiabgr1,false,,planned_not_announced
 150.228.48.0/23,,,,false,,false,14593,bgp_only
 150.228.48.0/24,GE,GE-TB,Tbilisi,true,sfiabgr1,false,,planned_not_announced
-150.228.49.0/24,GE,GE-TB,Tbilisi,true,sfiabgr1,true,14593,announced
+150.228.49.0/24,GE,GE-TB,Tbilisi,true,sfiabgr1,false,,planned_not_announced
 150.228.5.0/24,UA,UA-30,Kyiv,true,wrswpol1,false,,planned_not_announced
 150.228.50.0/23,,,,false,,false,14593,bgp_only
 150.228.50.0/24,MT,MT-60,Valletta,true,mlnnita1,false,,planned_not_announced
@@ -2988,13 +2987,13 @@ prefix,geoip_country,geoip_region,geoip_city,in_pops_csv,pop_code,bgp_announced,
 179.238.53.0/24,PA,PA-8,Panama City,true,bgtacol1,false,,planned_not_announced
 179.238.54.0/23,,,,false,,false,14593,bgp_only
 179.238.54.0/24,MX,MX-CMX,Mexico City,true,qrtomex1,false,,planned_not_announced
-179.238.55.0/24,MX,MX-CMX,Mexico City,true,qrtomex1,true,14593,announced
+179.238.55.0/24,MX,MX-CMX,Mexico City,true,qrtomex1,false,,planned_not_announced
 179.238.56.0/23,,,,false,,false,14593,bgp_only
 179.238.56.0/24,MX,MX-CMX,Mexico City,true,qrtomex1,false,,planned_not_announced
 179.238.57.0/24,MX,MX-CMX,Mexico City,true,qrtomex1,true,14593,announced
 179.238.58.0/23,,,,false,,false,14593,bgp_only
 179.238.58.0/24,MX,MX-CMX,Mexico City,true,qrtomex1,false,,planned_not_announced
-179.238.59.0/24,MX,MX-CMX,Mexico City,true,qrtomex1,true,14593,announced
+179.238.59.0/24,MX,MX-CMX,Mexico City,true,qrtomex1,false,,planned_not_announced
 179.238.6.0/23,,,,false,,false,14593,bgp_only
 179.238.6.0/24,CO,CO-DC,Bogota,true,bgtacol1,false,,planned_not_announced
 179.238.60.0/23,,,,false,,false,14593,bgp_only
@@ -3720,7 +3719,7 @@ prefix,geoip_country,geoip_region,geoip_city,in_pops_csv,pop_code,bgp_announced,
 200.189.19.0/24,AR,AR-C,Buenos Aires,true,bnssarg1,false,,planned_not_announced
 200.189.20.0/23,,,,false,,false,14593,bgp_only
 200.189.20.0/24,BR,BR-SP,Sao Paulo,true,limaper1,false,,planned_not_announced
-200.189.21.0/24,BR,BR-SP,Sao Paulo,true,limaper1,true,14593,announced
+200.189.21.0/24,BR,BR-SP,Sao Paulo,true,limaper1,false,,planned_not_announced
 200.189.22.0/23,,,,false,,false,14593,bgp_only
 200.189.22.0/24,BR,BR-DF,Brasilia,true,brsabra1,false,,planned_not_announced
 200.189.23.0/24,BR,BR-DF,Brasilia,true,brsabra1,false,,planned_not_announced
@@ -3729,7 +3728,6 @@ prefix,geoip_country,geoip_region,geoip_city,in_pops_csv,pop_code,bgp_announced,
 200.189.25.0/24,BR,BR-SP,Sao Paulo,true,splobra1,false,,planned_not_announced
 200.189.26.0/23,,,,false,,false,14593,bgp_only
 200.189.26.0/24,CO,CO-DC,Bogota,true,bgtacol1,false,,planned_not_announced
-200.189.27.0/24,,,,false,,false,14593,bgp_only
 200.189.27.0/25,CO,CO-DC,Bogota,true,bgtacol1,false,,planned_not_announced
 200.189.27.128/25,CO,CO-DC,Bogota,true,bgtacol1,false,,planned_not_announced
 200.189.28.0/23,,,,false,,false,14593,bgp_only
@@ -4471,10 +4469,8 @@ prefix,geoip_country,geoip_region,geoip_city,in_pops_csv,pop_code,bgp_announced,
 2605:59c0:8b00::/40,US,US-SD,Sioux Falls,true,knsymox1,true,14593,announced
 2605:59c0:8c00::/40,TJ,TJ-DU,Dushanbe,true,sfiabgr1,true,14593,announced
 2605:59c0:8c00::/41,,,,false,,false,14593,bgp_only
-2605:59c0:8c80::/41,,,,false,,false,14593,bgp_only
 2605:59c0:8d00::/40,PR,,San Juan,true,mmmiflx1,true,14593,announced
 2605:59c0:8e00::/40,AZ,AZ-BA,Baku,true,sfiabgr1,true,14593,announced
-2605:59c0:8e80::/41,,,,false,,false,14593,bgp_only
 2605:59c0:8f00::/40,SD,SD-KH,Khartoum,true,mdrdesp1,true,14593,announced
 2605:59c0:9000::/40,SD,SD-KH,Khartoum,true,jhngzaf1,true,14593,announced
 2605:59c0:900::/40,CD,CD-KN,Kinshasa,true,nrbiken1,true,14593,announced
@@ -11957,9 +11953,7 @@ prefix,geoip_country,geoip_region,geoip_city,in_pops_csv,pop_code,bgp_announced,
 2803:9810:1400::/38,AR,AR-C,Buenos Aires,true,bnssarg1,true,14593,announced
 2803:9810:1800::/38,CL,CL-RM,Santiago,true,sntochl1,true,14593,announced
 2803:9810:1800::/41,,,,false,,false,14593,bgp_only
-2803:9810:1880::/41,,,,false,,false,14593,bgp_only
 2803:9810:1b00::/41,,,,false,,false,14593,bgp_only
-2803:9810:1b80::/41,,,,false,,false,14593,bgp_only
 2803:9810:1c00::/38,PE,PE-LMA,Lima,true,limaper1,true,14593,announced
 2803:9810:1d80::/41,,,,false,,false,14593,bgp_only
 2803:9810:2000::/38,BR,BR-DF,Brasilia,true,brsabra1,true,14593,announced
@@ -12175,7 +12169,6 @@ prefix,geoip_country,geoip_region,geoip_city,in_pops_csv,pop_code,bgp_announced,
 2a0d:3341:e000::/41,,,,false,,false,14593,bgp_only
 2a0d:3341:e080::/41,,,,false,,false,14593,bgp_only
 2a0d:3341:e400::/40,LY,LY-JI,Tripoli,true,sfiabgr1,true,14593,announced
-2a0d:3341:e400::/41,,,,false,,false,14593,bgp_only
 2a0d:3341:e500::/40,AE,AE-DU,Dubai,true,dohaqat1,true,14593,announced
 2a0d:3341:e600::/40,LU,LU-LU,Luxembourg,true,frntdeu1,true,14593,announced
 2a0d:3341:e700::/40,FI,FI-18,Helsinki,true,frntdeu1,true,14593,announced
@@ -14606,7 +14599,7 @@ prefix,geoip_country,geoip_region,geoip_city,in_pops_csv,pop_code,bgp_announced,
 74.244.10.0/24,US,US-WY,Cheyenne,true,dnvrcox1,false,,planned_not_announced
 74.244.100.0/23,,,,false,,false,14593,bgp_only
 74.244.100.0/24,MX,MX-CMX,Mexico City,true,qrtomex1,false,,planned_not_announced
-74.244.101.0/24,MX,MX-CMX,Mexico City,true,qrtomex1,true,14593,announced
+74.244.101.0/24,MX,MX-CMX,Mexico City,true,qrtomex1,false,,planned_not_announced
 74.244.102.0/23,,,,false,,false,14593,bgp_only
 74.244.102.0/24,MX,MX-CMX,Mexico City,true,qrtomex1,false,,planned_not_announced
 74.244.103.0/24,MX,MX-CMX,Mexico City,true,qrtomex1,false,,planned_not_announced
@@ -14895,7 +14888,7 @@ prefix,geoip_country,geoip_region,geoip_city,in_pops_csv,pop_code,bgp_announced,
 74.244.48.0/23,,,,false,,false,14593,bgp_only
 74.244.48.0/24,US,US-TX,Dallas,true,mclntxx1,false,,planned_not_announced
 74.244.49.0/24,US,US-TX,Dallas,true,mclntxx1,false,,planned_not_announced
-74.244.5.0/24,MX,MX-CMX,Mexico City,true,qrtomex1,true,14593,announced
+74.244.5.0/24,MX,MX-CMX,Mexico City,true,qrtomex1,false,,planned_not_announced
 74.244.50.0/23,,,,false,,false,14593,bgp_only
 74.244.50.0/24,US,US-CA,San Jose,true,snjecax1,false,,planned_not_announced
 74.244.51.0/24,US,US-CA,San Jose,true,snjecax1,false,,planned_not_announced
@@ -15944,7 +15937,7 @@ prefix,geoip_country,geoip_region,geoip_city,in_pops_csv,pop_code,bgp_announced,
 9.246.71.0/24,YE,YE-AD,Aden,true,frntdeu1,false,,planned_not_announced
 9.246.72.0/23,,,,false,,false,14593,bgp_only
 9.246.72.0/24,YE,YE-AD,Aden,true,nrbiken1,true,14593,announced
-9.246.73.0/24,YE,YE-AD,Aden,true,nrbiken1,true,14593,announced
+9.246.73.0/24,YE,YE-AD,Aden,true,nrbiken1,false,,planned_not_announced
 9.246.74.0/23,,,,false,,false,14593,bgp_only
 9.246.74.0/24,IT,IT-25,Milan,true,mlnnita1,false,,planned_not_announced
 9.246.75.0/24,IT,IT-25,Milan,true,mlnnita1,false,,planned_not_announced

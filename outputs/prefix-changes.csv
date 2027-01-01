@@ -1,15 +1,26 @@
 prefix,change_type,changed_at,operator,previous_operator,bgp_state,previous_bgp_state,origin_asn,previous_origin_asn,pop_code,previous_pop_code,geoip_country,previous_geoip_country,geoip_region,previous_geoip_region,geoip_city,previous_geoip_city
-129.224.205.0/24,changed,2026-12-31T10:52:08Z,starlink,starlink,planned_not_announced,announced,,14593,lgosnga1,lgosnga1,SL,SL,SL-W,SL-W,Freetown,Freetown
-143.105.155.0/24,changed,2026-12-31T10:52:08Z,starlink,starlink,planned_not_announced,announced,,14593,jhngzaf1,jhngzaf1,SZ,SZ,SZ-HH,SZ-HH,Mbabane,Mbabane
-153.67.153.0/24,changed,2026-12-31T10:52:08Z,starlink,starlink,planned_not_announced,announced,,14593,lgosnga1,lgosnga1,GA,GA,GA-1,GA-1,Libreville,Libreville
-153.67.80.0/24,changed,2026-12-31T10:52:08Z,starlink,starlink,planned_not_announced,announced,,14593,jhngzaf1,jhngzaf1,SD,SD,SD-KH,SD-KH,Khartoum,Khartoum
-2605:59c0:a400::/38,changed,2026-12-31T10:52:08Z,starlink,starlink,announced,announced,14593,14593,,sllxkor1,US,US,US-TX,US-TX,Dallas,Dallas
-74.244.89.0/24,changed,2026-12-31T10:52:08Z,starlink,starlink,planned_not_announced,announced,,14593,lgosnga1,lgosnga1,BF,BF,BF-03,BF-03,Ouagadougou,Ouagadougou
-9.170.236.0/24,changed,2026-12-31T10:52:08Z,starlink,starlink,planned_not_announced,planned_not_announced,,,,sllxkor1,LB,LB,LB-BA,LB-BA,Beirut,Beirut
-9.170.237.0/24,changed,2026-12-31T10:52:08Z,starlink,starlink,planned_not_announced,planned_not_announced,,,,sllxkor1,LB,LB,LB-BA,LB-BA,Beirut,Beirut
-98.97.190.0/24,changed,2026-12-31T10:52:08Z,starlink,starlink,planned_not_announced,announced,,14593,jhngzaf1,jhngzaf1,SD,SD,SD-KH,SD-KH,Khartoum,Khartoum
-176.227.132.0/24,withdrawn,2026-12-31T10:52:08Z,eutelsat_skylogic,eutelsat_skylogic,withdrawn_recently,bgp_only,29286,29286,,,,,,,,
-2605:59c0:3780::/41,withdrawn,2026-12-31T10:52:08Z,starlink,starlink,withdrawn_recently,bgp_only,14593,14593,,,,,,,,
-2605:59c1:4400::/41,withdrawn,2026-12-31T10:52:08Z,starlink,starlink,withdrawn_recently,bgp_only,14593,14593,,,,,,,,
-2605:59c1:4700::/41,withdrawn,2026-12-31T10:52:08Z,starlink,starlink,withdrawn_recently,bgp_only,14593,14593,,,,,,,,
-74.244.88.0/24,withdrawn,2026-12-31T10:52:08Z,starlink,starlink,withdrawn_recently,bgp_only,14593,14593,,,,,,,,
+129.222.57.0/24,changed,2027-01-01T11:02:13Z,starlink,starlink,planned_not_announced,announced,,14593,sfiabgr1,sfiabgr1,GR,GR,GR-I,GR-I,Athens,Athens
+129.222.91.0/24,changed,2027-01-01T11:02:13Z,starlink,starlink,planned_not_announced,announced,,14593,qrtomex1,qrtomex1,MX,MX,MX-CMX,MX-CMX,Mexico City,Mexico City
+143.105.241.0/24,changed,2027-01-01T11:02:13Z,starlink,starlink,planned_not_announced,announced,,14593,sntochl1,sntochl1,FK,FK,,,Stanley,Stanley
+149.19.169.0/24,changed,2027-01-01T11:02:13Z,starlink,starlink,planned_not_announced,announced,,14593,qrtomex1,qrtomex1,MX,MX,MX-CMX,MX-CMX,Mexico City,Mexico City
+150.228.105.0/24,changed,2027-01-01T11:02:13Z,starlink,starlink,planned_not_announced,announced,,14593,sfiabgr1,sfiabgr1,IQ,IQ,IQ-BG,IQ-BG,Baghdad,Baghdad
+150.228.49.0/24,changed,2027-01-01T11:02:13Z,starlink,starlink,planned_not_announced,announced,,14593,sfiabgr1,sfiabgr1,GE,GE,GE-TB,GE-TB,Tbilisi,Tbilisi
+179.238.55.0/24,changed,2027-01-01T11:02:13Z,starlink,starlink,planned_not_announced,announced,,14593,qrtomex1,qrtomex1,MX,MX,MX-CMX,MX-CMX,Mexico City,Mexico City
+179.238.59.0/24,changed,2027-01-01T11:02:13Z,starlink,starlink,planned_not_announced,announced,,14593,qrtomex1,qrtomex1,MX,MX,MX-CMX,MX-CMX,Mexico City,Mexico City
+193.220.2.0/23,changed,2027-01-01T11:02:13Z,intelsat,marlink,bgp_only,bgp_only,22351,5377,,,,,,,,
+200.189.21.0/24,changed,2027-01-01T11:02:13Z,starlink,starlink,planned_not_announced,announced,,14593,limaper1,limaper1,BR,BR,BR-SP,BR-SP,Sao Paulo,Sao Paulo
+74.244.101.0/24,changed,2027-01-01T11:02:13Z,starlink,starlink,planned_not_announced,announced,,14593,qrtomex1,qrtomex1,MX,MX,MX-CMX,MX-CMX,Mexico City,Mexico City
+74.244.5.0/24,changed,2027-01-01T11:02:13Z,starlink,starlink,planned_not_announced,announced,,14593,qrtomex1,qrtomex1,MX,MX,MX-CMX,MX-CMX,Mexico City,Mexico City
+9.246.73.0/24,changed,2027-01-01T11:02:13Z,starlink,starlink,planned_not_announced,announced,,14593,nrbiken1,nrbiken1,YE,YE,YE-AD,YE-AD,Aden,Aden
+149.19.168.0/24,withdrawn,2027-01-01T11:02:13Z,starlink,starlink,withdrawn_recently,bgp_only,14593,14593,,,,,,,,
+200.189.27.0/24,withdrawn,2027-01-01T11:02:13Z,starlink,starlink,withdrawn_recently,bgp_only,14593,14593,,,,,,,,
+2605:59c0:8c80::/41,withdrawn,2027-01-01T11:02:13Z,starlink,starlink,withdrawn_recently,bgp_only,14593,14593,,,,,,,,
+2605:59c0:8e80::/41,withdrawn,2027-01-01T11:02:13Z,starlink,starlink,withdrawn_recently,bgp_only,14593,14593,,,,,,,,
+2803:9810:1880::/41,withdrawn,2027-01-01T11:02:13Z,starlink,starlink,withdrawn_recently,bgp_only,14593,14593,,,,,,,,
+2803:9810:1b80::/41,withdrawn,2027-01-01T11:02:13Z,starlink,starlink,withdrawn_recently,bgp_only,14593,14593,,,,,,,,
+2a0d:3341:e400::/41,withdrawn,2027-01-01T11:02:13Z,starlink,starlink,withdrawn_recently,bgp_only,14593,14593,,,,,,,,
+62.56.134.0/24,withdrawn,2027-01-01T11:02:13Z,gilat_telecom,gilat_telecom,withdrawn_recently,bgp_only,12491,12491,,,,,,,,
+62.56.172.0/24,withdrawn,2027-01-01T11:02:13Z,gilat_telecom,gilat_telecom,withdrawn_recently,bgp_only,12491,12491,,,,,,,,
+62.56.174.0/23,withdrawn,2027-01-01T11:02:13Z,gilat_telecom,gilat_telecom,withdrawn_recently,bgp_only,12491,12491,,,,,,,,
+62.56.174.0/24,withdrawn,2027-01-01T11:02:13Z,gilat_telecom,gilat_telecom,withdrawn_recently,bgp_only,12491,12491,,,,,,,,
+81.199.229.0/24,withdrawn,2027-01-01T11:02:13Z,gilat_telecom,gilat_telecom,withdrawn_recently,bgp_only,12491,12491,,,,,,,,
