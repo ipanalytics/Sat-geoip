@@ -1,8 +1,8 @@
 {
-  "total_prefixes": 25025,
-  "announced_prefixes": 11675,
-  "geofeed_only_prefixes": 13350,
-  "bgp_only_prefixes": 10303,
+  "total_prefixes": 25029,
+  "announced_prefixes": 11677,
+  "geofeed_only_prefixes": 13352,
+  "bgp_only_prefixes": 10307,
   "prefixes_with_pop": 4423,
   "operators": {
     "anuvu": 74,
@@ -52,14 +52,14 @@
     "telespazio": 13,
     "thales_avionics": 1,
     "thuraya": 10,
-    "turksat": 982,
+    "turksat": 986,
     "usap": 19,
     "viasat": 5050,
     "yahsat": 88
   },
   "orbit_classes": {
     "deep_space": 15,
-    "geo": 2729,
+    "geo": 2733,
     "geo_mss": 29,
     "geo_or_hybrid_satellite": 5426,
     "geo_or_multi_orbit": 95,
@@ -69,17 +69,17 @@
     "mixed_satellite": 411
   },
   "quality_flags": {
-    "bgp_announced": 11675,
-    "bgp_not_announced": 13350,
+    "bgp_announced": 11677,
+    "bgp_not_announced": 13352,
     "geoip_invalid_country_city_pair": 103,
     "geoip_valid": 14722,
-    "origin_asn_expected": 11675,
+    "origin_asn_expected": 11677,
     "pop_missing": 10299,
     "pop_present": 4423,
-    "prefix_only_in_bgp": 10303,
-    "prefix_only_in_geofeed": 13350,
+    "prefix_only_in_bgp": 10307,
+    "prefix_only_in_geofeed": 13352,
     "ptr_missing": 4423
   },
   "ground_station_claims": 0,
-  "active_user_claims": 11675
+  "active_user_claims": 11677
 }

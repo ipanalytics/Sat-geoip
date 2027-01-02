@@ -732,7 +732,7 @@ prefix,geoip_country,geoip_region,geoip_city,in_pops_csv,pop_code,bgp_announced,
 143.105.143.0/24,BR,BR-SP,Sao Paulo,true,splobra1,false,,planned_not_announced
 143.105.144.0/23,,,,false,,false,14593,bgp_only
 143.105.144.0/24,LR,LR-MO,Monrovia,true,lgosnga1,false,,planned_not_announced
-143.105.145.0/24,LR,LR-MO,Monrovia,true,lgosnga1,true,14593,announced
+143.105.145.0/24,LR,LR-MO,Monrovia,true,lgosnga1,false,,planned_not_announced
 143.105.146.0/23,,,,false,,false,14593,bgp_only
 143.105.146.0/24,,,,false,,false,14593,bgp_only
 143.105.146.0/25,VE,VE-A,Caracas,true,bgtacol1,false,,planned_not_announced
@@ -4370,7 +4370,7 @@ prefix,geoip_country,geoip_region,geoip_city,in_pops_csv,pop_code,bgp_announced,
 2605:59c0:503a::/48,US,US-WA,Seattle,true,kentwax2,false,,planned_not_announced
 2605:59c0:503b::/48,KZ,KZ-75,Almaty,true,almykaz1,true,14593,announced
 2605:59c0:503c::/48,AU,AU-NT,Darwin,true,drwnaus1,true,14593,announced
-2605:59c0:503d::/48,IN,IN-DL,Delhi,true,dlhiind1,false,,planned_not_announced
+2605:59c0:503d::/48,IN,IN-DL,Delhi,true,dlhiind1,true,14593,announced
 2605:59c0:503e::/48,IN,IN-TN,Chennai,true,chniind1,true,14593,announced
 2605:59c0:503f::/48,IN,IN-WB,Kolkata,true,klkaind1,true,14593,announced
 2605:59c0:5040::/48,VN,VN-SG,Saigon,true,sgnnvnm1,true,14593,announced

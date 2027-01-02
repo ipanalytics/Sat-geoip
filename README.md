@@ -65,10 +65,10 @@ The resolver applies fixed precedence rules:
 <!-- SAT_GEOIP_STATS_START -->
 | Dataset metric | Count |
 |---|---:|
-| Prefixes | 25025 |
-| Announced prefixes | 11675 |
-| GeoFeed-only prefixes | 13350 |
-| BGP-only prefixes | 10303 |
+| Prefixes | 25029 |
+| Announced prefixes | 11677 |
+| GeoFeed-only prefixes | 13352 |
+| BGP-only prefixes | 10307 |
 | Prefixes with PoP assignment | 4423 |
 | Ground station claims | 0 |
 
@@ -123,7 +123,7 @@ The resolver applies fixed precedence rules:
 | `telespazio` | 13 |
 | `thales_avionics` | 1 |
 | `thuraya` | 10 |
-| `turksat` | 982 |
+| `turksat` | 986 |
 | `usap` | 19 |
 | `viasat` | 5050 |
 | `yahsat` | 88 |
@@ -133,7 +133,7 @@ The resolver applies fixed precedence rules:
 | Name | Count |
 |---|---:|
 | `deep_space` | 15 |
-| `geo` | 2729 |
+| `geo` | 2733 |
 | `geo_mss` | 29 |
 | `geo_or_hybrid_satellite` | 5426 |
 | `geo_or_multi_orbit` | 95 |
